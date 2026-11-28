@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T14:00:38.286Z",
+  "generatedAt": "2026-11-28T13:17:09.760Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -8,7 +8,7 @@
   },
   "stats": {
     "total": 14,
-    "newThisRun": 7,
+    "newThisRun": 6,
     "strong": 2,
     "closingSoon": 3,
     "unresolvedOrigin": 0,
@@ -18,13 +18,13 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 125,
+      "count": 24,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 63,
+      "count": 16,
       "warnings": []
     },
     {
@@ -37,13 +37,13 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 532,
+      "count": 467,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
       "ok": true,
-      "count": 47,
+      "count": 46,
       "warnings": []
     },
     {
@@ -104,7 +104,7 @@
       "procedureType": "services, services, services, services, services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-10-27T09:54:11.118Z",
-      "lastSeenAt": "2026-11-27T14:00:38.286Z",
+      "lastSeenAt": "2026-11-28T13:17:09.760Z",
       "status": "open",
       "fingerprint": "884fc572f557f10f9e71",
       "relevance": {
@@ -184,7 +184,7 @@
       "procedureType": "services, services, services, services, services, services, services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-11-27T14:00:38.286Z",
+      "lastSeenAt": "2026-11-28T13:17:09.760Z",
       "status": "open",
       "fingerprint": "0a7ec4b57f8437e0c658",
       "relevance": {
@@ -271,7 +271,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-11-27T14:00:38.286Z",
+      "lastSeenAt": "2026-11-28T13:17:09.760Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -301,7 +301,7 @@
             "score": 25
           }
         ],
-        "deadlineDays": 24
+        "deadlineDays": 23
       },
       "assessment": {
         "status": "needs-information",
@@ -387,7 +387,7 @@
             "score": 25
           }
         ],
-        "deadlineDays": 3
+        "deadlineDays": 2
       },
       "assessment": {
         "status": "needs-information",
@@ -396,6 +396,68 @@
         "evaluation": [],
         "gaps": [
           "Rozpočet není doložený.",
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "mediaguru:https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
+      "source": "mediaguru",
+      "sourceId": "https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
+      "url": "https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
+      "title": "Pivovary Zubr hledají PR agenturu pro český a slovenský trh",
+      "buyer": "Komerční zadavatel",
+      "summary": "Pivovary Zubr vyhlásily tendr na PR agenturu, která bude zajišťovat komunikaci značek Zubr, Holba a Litovel v Česku a na Slovensku. Výběrové řízení má dvě kola, přihlášky mohou agentury podávat do 13. listopadu. Výsledek chce společnost oznámit 17. prosince 2026.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-11-06T13:05:00.000Z",
+      "deadline": null,
+      "deadlineTimeKnown": false,
+      "value": null,
+      "valueSource": null,
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewWarnings": [],
+      "cpv": [],
+      "procedureType": "Komerční výběrové řízení — mediální signál",
+      "opportunityType": "market-signal",
+      "firstSeenAt": "2026-11-07T11:11:24.717Z",
+      "lastSeenAt": "2026-11-28T13:17:09.760Z",
+      "status": "signal",
+      "fingerprint": "60494647f08012b9aa3b",
+      "relevance": {
+        "score": 60,
+        "level": "good",
+        "reasons": [
+          "PR & komunikace: přímá poptávka služby",
+          "obor potvrzuje popis zakázky",
+          "aktivní komerční výběrové řízení zachycené v médiích"
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "pr",
+            "label": "PR & komunikace",
+            "score": 28
+          }
+        ],
+        "deadlineDays": null
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Doplnit podklady pro rozhodnutí",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Rozpočet není doložený.",
+          "Lhůta pro reakci není doložená.",
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
@@ -444,14 +506,13 @@
       "status": "open",
       "fingerprint": "0a3c3234e80275616efb",
       "relevance": {
-        "score": 62,
+        "score": 58,
         "level": "good",
         "reasons": [
           "Tvorba obsahu: video, sociální sítě",
           "PR & komunikace: přímá poptávka služby",
           "obor potvrzuje ověřený výtah zadání",
-          "jde o zakázku na služby",
-          "zbývá alespoň týden na reakci"
+          "jde o zakázku na služby"
         ],
         "negativeSignals": [],
         "categories": [
@@ -466,7 +527,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 7
+        "deadlineDays": 6
       },
       "assessment": {
         "status": "needs-information",
@@ -474,68 +535,6 @@
         "requirements": [],
         "evaluation": [],
         "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "mediaguru:https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
-      "source": "mediaguru",
-      "sourceId": "https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
-      "url": "https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
-      "title": "Pivovary Zubr hledají PR agenturu pro český a slovenský trh",
-      "buyer": "Komerční zadavatel",
-      "summary": "Pivovary Zubr vyhlásily tendr na PR agenturu, která bude zajišťovat komunikaci značek Zubr, Holba a Litovel v Česku a na Slovensku. Výběrové řízení má dvě kola, přihlášky mohou agentury podávat do 13. listopadu. Výsledek chce společnost oznámit 17. prosince 2026.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-11-06T13:05:00.000Z",
-      "deadline": null,
-      "deadlineTimeKnown": false,
-      "value": null,
-      "valueSource": null,
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [],
-      "procedureType": "Komerční výběrové řízení — mediální signál",
-      "opportunityType": "market-signal",
-      "firstSeenAt": "2026-11-07T11:11:24.717Z",
-      "lastSeenAt": "2026-11-27T14:00:38.286Z",
-      "status": "signal",
-      "fingerprint": "60494647f08012b9aa3b",
-      "relevance": {
-        "score": 60,
-        "level": "good",
-        "reasons": [
-          "PR & komunikace: přímá poptávka služby",
-          "obor potvrzuje popis zakázky",
-          "aktivní komerční výběrové řízení zachycené v médiích"
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "pr",
-            "label": "PR & komunikace",
-            "score": 28
-          }
-        ],
-        "deadlineDays": null
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Doplnit podklady pro rozhodnutí",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
-          "Rozpočet není doložený.",
-          "Lhůta pro reakci není doložená.",
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
@@ -600,7 +599,7 @@
             "score": 44
           }
         ],
-        "deadlineDays": 6
+        "deadlineDays": 5
       },
       "assessment": {
         "status": "needs-information",
@@ -683,7 +682,7 @@
             "score": 11
           }
         ],
-        "deadlineDays": 10
+        "deadlineDays": 9
       },
       "assessment": {
         "status": "needs-information",
@@ -723,7 +722,7 @@
         "amount": 1300000,
         "currency": "CZK"
       },
-      "valueSource": "zakazky-gov",
+      "valueSource": "https://nen.nipez.cz/file?id=4835342845",
       "verifiedFacts": [
         {
           "text": "Celodenní záznam obecních slavností, včetně střihu a grafického zpracování, bude předán objednateli v elektronické podobě ve formátu vhodném pro archivaci a zveřejnění, a to prostřednictvím elektronického úložiště nebo na datovém nosiči dle požadavku objednatele. c.",
@@ -736,7 +735,7 @@
           "kind": "price"
         }
       ],
-      "factsReviewedAt": "2026-11-27T14:00:38.286Z",
+      "factsReviewedAt": "2026-11-28T13:17:09.760Z",
       "reviewComplete": false,
       "reviewWarnings": [
         "Příloha č_1 k ZD - Obchodní podmínky ve formě návrhu smlouvy.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
@@ -747,7 +746,7 @@
       "procedureType": "Sluzby / Otevřená výzva",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-11-27T14:00:38.286Z",
+      "lastSeenAt": "2026-11-28T13:17:09.760Z",
       "status": "open",
       "fingerprint": "f969f23a543db92d9722",
       "relevance": {
@@ -767,7 +766,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 10
+        "deadlineDays": 9
       },
       "assessment": {
         "status": "needs-information",
@@ -980,7 +979,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 17
+        "deadlineDays": 16
       },
       "assessment": {
         "status": "needs-information",
@@ -1041,7 +1040,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 40
+        "deadlineDays": 39
       },
       "assessment": {
         "status": "needs-information",
@@ -1102,7 +1101,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 49
+        "deadlineDays": 48
       },
       "assessment": {
         "status": "needs-information",
@@ -1123,21 +1122,21 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-11-27T14:00:38.286Z",
+    "updatedAt": "2026-11-28T13:17:09.760Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
-      "retry": 1,
-      "needs-review": 11,
+      "retry": 0,
+      "needs-review": 10,
       "reviewed": 6,
       "expired": 20,
-      "inactive": 5
+      "inactive": 7
     },
     "radar": {
-      "pending": 8,
-      "resolved": 16,
+      "pending": 6,
+      "resolved": 17,
       "rejected": 112,
-      "expired": 125,
+      "expired": 126,
       "needs-verification": 14
     },
     "sources": [],
@@ -1203,16 +1202,6 @@
         "published": true
       },
       {
-        "id": "ted:807233-2026",
-        "title": "KOMPLETNÍ VÝROBA REGIONÁLNÍHO ČASOPISU STOP MČ PRAHA 13 PRO OBDOBÍ 2027-2029 VČETNĚ REALIZACE JEHO MULTIMEDIÁLNÍHO OBSAHU",
-        "status": "needs-review",
-        "reason": "Zdroj nemá dostupné rozpoznané věcné přílohy. Posouzení vychází jen z popisu zadání.",
-        "url": "https://ted.europa.eu/cs/notice/-/detail/807233-2026",
-        "nextAttemptAt": null,
-        "attempts": 0,
-        "published": false
-      },
-      {
         "id": "zakazky-gov:RVZ2600301861",
         "title": "Cobrand letištního salónku na Terminálu 2 // The co-branding of the airport lounge at Terminal 2",
         "status": "needs-review",
@@ -1225,11 +1214,11 @@
       {
         "id": "nen:N006/26/V00038638",
         "title": "Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030",
-        "status": "retry",
+        "status": "needs-review",
         "reason": "Příloha č_1 k ZD - Obchodní podmínky ve formě návrhu smlouvy.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.",
         "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038638",
-        "nextAttemptAt": "2026-11-27T18:00:38.286Z",
-        "attempts": 2,
+        "nextAttemptAt": null,
+        "attempts": 3,
         "published": true
       },
       {
@@ -1241,16 +1230,6 @@
         "nextAttemptAt": null,
         "attempts": 0,
         "published": true
-      },
-      {
-        "id": "tenderarena:P26V00351640",
-        "title": "Zajištění inzertního a PR mediálního prostoru v rámci tištěných titulů MAFRA",
-        "status": "needs-review",
-        "reason": "Zdroj nemá dostupné rozpoznané věcné přílohy. Posouzení vychází jen z popisu zadání.",
-        "url": "https://tenderarena.cz/dodavatel/zakazka/929264",
-        "nextAttemptAt": null,
-        "attempts": 0,
-        "published": false
       },
       {
         "id": "ted:813301-2026",
@@ -1295,15 +1274,6 @@
         "status": "needs-verification",
         "reason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip.",
         "url": "https://www.poptavky.cz/poptavka/2150146-poptavam-reklamni-plochy-20-30-ks",
-        "attempts": 0,
-        "published": false
-      },
-      {
-        "id": "poptavky:2152136",
-        "title": "PTK Eventy - Zajištění mediálního prostoru a marketingového plnění v rámci významných sportovních a kulturních akcí v roce 2027",
-        "status": "pending",
-        "reason": "Čeká na dohledání oficiálního zadání.",
-        "url": "https://www.poptavky.cz/poptavka/2152136-ptk-eventy-zajisteni-medialniho-prostoru-a-marketingoveho-plneni-v-ramci-vyznamnych-sportovnich-a-kulturnich-akci-v-roce-2027",
         "attempts": 0,
         "published": false
       },
@@ -1403,16 +1373,7 @@
         "status": "pending",
         "reason": "Čeká na dohledání oficiálního zadání.",
         "url": "https://www.poptavky.cz/poptavka/2177655-dodavatel-zajisteni-obsahove-vizualni-a-multimedialni-komunikace",
-        "attempts": 1,
-        "published": false
-      },
-      {
-        "id": "poptavej:VZ403332",
-        "title": "Zajištění inzertního a PR mediálního prostoru v rámci tištěných titulů",
-        "status": "pending",
-        "reason": "Čeká na dohledání oficiálního zadání.",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ403332/zajisteni-inzertniho-a-pr-medialniho-prostoru-v-ramci-tistenych-titulu",
-        "attempts": 0,
+        "attempts": 2,
         "published": false
       },
       {
@@ -1421,7 +1382,7 @@
         "status": "pending",
         "reason": "Čeká na dohledání oficiálního zadání.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ233050/dodavatel-zajisteni-obsahove-vizualni-a-multimedialni-komunikace",
-        "attempts": 1,
+        "attempts": 2,
         "published": false
       },
       {
@@ -1430,7 +1391,7 @@
         "status": "pending",
         "reason": "Čeká na dohledání oficiálního zadání.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ915799/tisk-periodika-vcetne-distribuce",
-        "attempts": 1,
+        "attempts": 2,
         "published": false
       },
       {
@@ -1439,7 +1400,7 @@
         "status": "pending",
         "reason": "Čeká na dohledání oficiálního zadání.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ402973/tiskarske-a-polygraficke-sluzby",
-        "attempts": 1,
+        "attempts": 2,
         "published": false
       },
       {
@@ -1448,7 +1409,7 @@
         "status": "pending",
         "reason": "Čeká na dohledání oficiálního zadání.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ106100/monitoring-medii",
-        "attempts": 1,
+        "attempts": 2,
         "published": false
       },
       {
@@ -1457,7 +1418,7 @@
         "status": "pending",
         "reason": "Čeká na dohledání oficiálního zadání.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ781597/zavedeni-dns-nakup-medialniho-prostoru",
-        "attempts": 1,
+        "attempts": 2,
         "published": false
       }
     ],
@@ -2366,6 +2327,13 @@
         "url": "https://www.poptavky.cz/poptavka/2152604-pruzkum-trhu-dodavky-tricek"
       },
       {
+        "id": "poptavky:2152136",
+        "title": "PTK Eventy - Zajištění mediálního prostoru a marketingového plnění v rámci významných sportovních a kulturních akcí v roce 2027",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2152136-ptk-eventy-zajisteni-medialniho-prostoru-a-marketingoveho-plneni-v-ramci-vyznamnych-sportovnich-a-kulturnich-akci-v-roce-2027"
+      },
+      {
         "id": "poptavky:2152058",
         "title": "Poptávka: výroba dřevěné cedulky, Ostrava",
         "status": "rejected",
@@ -2970,8 +2938,8 @@
       {
         "id": "poptavej:VZ263145",
         "title": "Tisk letáků, plakátů, desek, vizitek",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ263145/tisk-letaku-plakatu-desek-vizitek"
       },
       {
@@ -3169,6 +3137,13 @@
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ749880/dodavka-periodickeho-tisku"
+      },
+      {
+        "id": "poptavej:VZ403332",
+        "title": "Zajištění inzertního a PR mediálního prostoru v rámci tištěných titulů",
+        "status": "resolved",
+        "reason": "Spojeno s ověřeným originálem.",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ403332/zajisteni-inzertniho-a-pr-medialniho-prostoru-v-ramci-tistenych-titulu"
       },
       {
         "id": "poptavej:VZ081943",
