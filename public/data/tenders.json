@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:17:09.760Z",
+  "generatedAt": "2026-11-29T13:34:45.182Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -18,26 +18,46 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 24,
+      "count": 1,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 16,
+      "count": 0,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 80,
-      "warnings": [],
-      "retryQueue": []
+      "count": 79,
+      "warnings": [
+        "Dotaz reklamní kampaň: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dreklamn%C3%AD%20kampa%C5%88: HTTP 503",
+        "Dotaz organizace akcí: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dorganizace%20akc%C3%AD: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00030887: HTTP 503"
+      ],
+      "retryQueue": [
+        {
+          "code": "N006/20/V00030887",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00030887",
+          "title": "Monitoring médií a analýza mediálního obsahu",
+          "summary": {
+            "kod": "N006/20/V00030887",
+            "nazev": "Monitoring médií a analýza mediálního obsahu",
+            "zadavatelNazev": "Ministerstvo spravedlnosti",
+            "podaniLhuta": "2020-11-25T11:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-11-29T13:34:45.182Z",
+          "lastAttemptAt": "2026-11-29T13:34:45.182Z",
+          "error": "HTTP 503"
+        }
+      ]
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 467,
+      "count": 369,
       "warnings": []
     },
     {
@@ -104,7 +124,7 @@
       "procedureType": "services, services, services, services, services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-10-27T09:54:11.118Z",
-      "lastSeenAt": "2026-11-28T13:17:09.760Z",
+      "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "status": "open",
       "fingerprint": "884fc572f557f10f9e71",
       "relevance": {
@@ -184,7 +204,7 @@
       "procedureType": "services, services, services, services, services, services, services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-11-28T13:17:09.760Z",
+      "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "status": "open",
       "fingerprint": "0a7ec4b57f8437e0c658",
       "relevance": {
@@ -271,7 +291,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-11-28T13:17:09.760Z",
+      "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -301,7 +321,7 @@
             "score": 25
           }
         ],
-        "deadlineDays": 23
+        "deadlineDays": 22
       },
       "assessment": {
         "status": "needs-information",
@@ -387,7 +407,7 @@
             "score": 25
           }
         ],
-        "deadlineDays": 2
+        "deadlineDays": 1
       },
       "assessment": {
         "status": "needs-information",
@@ -429,7 +449,7 @@
       "procedureType": "Komerční výběrové řízení — mediální signál",
       "opportunityType": "market-signal",
       "firstSeenAt": "2026-11-07T11:11:24.717Z",
-      "lastSeenAt": "2026-11-28T13:17:09.760Z",
+      "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "status": "signal",
       "fingerprint": "60494647f08012b9aa3b",
       "relevance": {
@@ -527,7 +547,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 6
+        "deadlineDays": 5
       },
       "assessment": {
         "status": "needs-information",
@@ -599,7 +619,7 @@
             "score": 44
           }
         ],
-        "deadlineDays": 5
+        "deadlineDays": 4
       },
       "assessment": {
         "status": "needs-information",
@@ -682,7 +702,7 @@
             "score": 11
           }
         ],
-        "deadlineDays": 9
+        "deadlineDays": 8
       },
       "assessment": {
         "status": "needs-information",
@@ -746,7 +766,7 @@
       "procedureType": "Sluzby / Otevřená výzva",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-11-28T13:17:09.760Z",
+      "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "status": "open",
       "fingerprint": "f969f23a543db92d9722",
       "relevance": {
@@ -766,7 +786,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 9
+        "deadlineDays": 8
       },
       "assessment": {
         "status": "needs-information",
@@ -844,7 +864,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 10
+        "deadlineDays": 9
       },
       "assessment": {
         "status": "needs-information",
@@ -979,7 +999,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 16
+        "deadlineDays": 15
       },
       "assessment": {
         "status": "needs-information",
@@ -1040,7 +1060,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 39
+        "deadlineDays": 38
       },
       "assessment": {
         "status": "needs-information",
@@ -1101,7 +1121,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 48
+        "deadlineDays": 47
       },
       "assessment": {
         "status": "needs-information",
@@ -1122,7 +1142,7 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-11-28T13:17:09.760Z",
+    "updatedAt": "2026-11-29T13:34:45.182Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
@@ -1133,13 +1153,18 @@
       "inactive": 7
     },
     "radar": {
-      "pending": 6,
+      "pending": 0,
       "resolved": 17,
-      "rejected": 112,
+      "rejected": 113,
       "expired": 126,
-      "needs-verification": 14
+      "needs-verification": 19
     },
-    "sources": [],
+    "sources": [
+      {
+        "id": "nen",
+        "error": "3 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+      }
+    ],
     "items": [
       {
         "id": "ted:646731-2026",
@@ -1242,6 +1267,15 @@
         "published": true
       },
       {
+        "id": "nen:N006/20/V00030887",
+        "title": "Monitoring médií a analýza mediálního obsahu",
+        "status": "retry",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00030887",
+        "attempts": 1,
+        "published": false,
+        "reason": "Detail zdroje je nedostupný. Adresa je uložená a zkusí se znovu při dalším denním sběru (1 neúspěšných běhů). HTTP 503"
+      },
+      {
         "id": "poptavky:2129927",
         "title": "Poptávka: externí marketingový manažer, Praha",
         "status": "needs-verification",
@@ -1323,15 +1357,6 @@
         "published": false
       },
       {
-        "id": "poptavej:VZ468975",
-        "title": "Grafické a ilustrační zpracování didaktických materiálů",
-        "status": "needs-verification",
-        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ468975/graficke-a-ilustracni-zpracovani-didaktickych-materialu",
-        "attempts": 3,
-        "published": false
-      },
-      {
         "id": "poptavky:2166765",
         "title": "Poptávám: výrobu barevného banneru na reklamní plochu, 110 x 220 cm",
         "status": "needs-verification",
@@ -1370,55 +1395,55 @@
       {
         "id": "poptavky:2177655",
         "title": "Dodavatel zajištění obsahové, vizuální a multimediální komunikace",
-        "status": "pending",
-        "reason": "Čeká na dohledání oficiálního zadání.",
+        "status": "needs-verification",
+        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavky.cz/poptavka/2177655-dodavatel-zajisteni-obsahove-vizualni-a-multimedialni-komunikace",
-        "attempts": 2,
+        "attempts": 3,
         "published": false
       },
       {
         "id": "poptavej:VZ233050",
         "title": "Dodavatel zajištění obsahové, vizuální a multimediální komunikace",
-        "status": "pending",
-        "reason": "Čeká na dohledání oficiálního zadání.",
+        "status": "needs-verification",
+        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ233050/dodavatel-zajisteni-obsahove-vizualni-a-multimedialni-komunikace",
-        "attempts": 2,
+        "attempts": 3,
         "published": false
       },
       {
         "id": "poptavej:VZ915799",
         "title": "Tisk periodika včetně distribuce",
-        "status": "pending",
-        "reason": "Čeká na dohledání oficiálního zadání.",
+        "status": "needs-verification",
+        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ915799/tisk-periodika-vcetne-distribuce",
-        "attempts": 2,
+        "attempts": 3,
         "published": false
       },
       {
         "id": "poptavej:VZ402973",
         "title": "Tiskařské a polygrafické služby",
-        "status": "pending",
-        "reason": "Čeká na dohledání oficiálního zadání.",
+        "status": "needs-verification",
+        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ402973/tiskarske-a-polygraficke-sluzby",
-        "attempts": 2,
+        "attempts": 3,
         "published": false
       },
       {
         "id": "poptavej:VZ106100",
         "title": "Monitoring médií",
-        "status": "pending",
-        "reason": "Čeká na dohledání oficiálního zadání.",
+        "status": "needs-verification",
+        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ106100/monitoring-medii",
-        "attempts": 2,
+        "attempts": 3,
         "published": false
       },
       {
         "id": "poptavej:VZ781597",
         "title": "Zavedení DNS – Nákup mediálního prostoru",
-        "status": "pending",
-        "reason": "Čeká na dohledání oficiálního zadání.",
+        "status": "needs-verification",
+        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ781597/zavedeni-dns-nakup-medialniho-prostoru",
-        "attempts": 2,
+        "attempts": 3,
         "published": false
       }
     ],
@@ -2766,6 +2791,13 @@
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
         "url": "https://www.poptavky.cz/poptavka/2165081-poptavam-tisk-samolepek-100-ks"
+      },
+      {
+        "id": "poptavej:VZ468975",
+        "title": "Grafické a ilustrační zpracování didaktických materiálů",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ468975/graficke-a-ilustracni-zpracovani-didaktickych-materialu"
       },
       {
         "id": "poptavej:VZ271539",
