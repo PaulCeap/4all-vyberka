@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:34:45.182Z",
+  "generatedAt": "2026-11-30T15:48:01.836Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 14,
-    "newThisRun": 6,
+    "total": 13,
+    "newThisRun": 5,
     "strong": 2,
-    "closingSoon": 3,
+    "closingSoon": 5,
     "unresolvedOrigin": 0,
     "invalidRows": 0
   },
@@ -18,38 +18,52 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 1,
+      "count": 154,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 0,
+      "count": 84,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 79,
+      "count": 78,
       "warnings": [
-        "Dotaz reklamní kampaň: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dreklamn%C3%AD%20kampa%C5%88: HTTP 503",
-        "Dotaz organizace akcí: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dorganizace%20akc%C3%AD: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00030887: HTTP 503"
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029840: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00008781: HTTP 503"
       ],
       "retryQueue": [
         {
-          "code": "N006/20/V00030887",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00030887",
-          "title": "Monitoring médií a analýza mediálního obsahu",
+          "code": "N006/26/V00029840",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029840",
+          "title": "Pronájem videostěny pro odborný útvar",
           "summary": {
-            "kod": "N006/20/V00030887",
-            "nazev": "Monitoring médií a analýza mediálního obsahu",
-            "zadavatelNazev": "Ministerstvo spravedlnosti",
-            "podaniLhuta": "2020-11-25T11:00:00"
+            "kod": "N006/26/V00029840",
+            "nazev": "Pronájem videostěny pro odborný útvar",
+            "zadavatelNazev": "Generální ředitelství cel",
+            "podaniLhuta": "2026-09-22T09:00:00"
           },
           "attempts": 1,
-          "firstFailedAt": "2026-11-29T13:34:45.182Z",
-          "lastAttemptAt": "2026-11-29T13:34:45.182Z",
+          "firstFailedAt": "2026-11-30T15:48:01.836Z",
+          "lastAttemptAt": "2026-11-30T15:48:01.836Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/25/V00008781",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00008781",
+          "title": "Pořízení produkčních skleníků společnosti TU-FLOR spol. s r.o.",
+          "summary": {
+            "kod": "N006/25/V00008781",
+            "nazev": "Pořízení produkčních skleníků společnosti TU-FLOR spol. s r.o.",
+            "zadavatelNazev": "TU-FLOR spol. s r.o.",
+            "podaniLhuta": "2025-04-29T14:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-11-30T15:48:01.836Z",
+          "lastAttemptAt": "2026-11-30T15:48:01.836Z",
           "error": "HTTP 503"
         }
       ]
@@ -57,19 +71,19 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 369,
+      "count": 447,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
       "ok": true,
-      "count": 46,
+      "count": 66,
       "warnings": []
     },
     {
       "id": "proebiz",
       "ok": true,
-      "count": 26,
+      "count": 28,
       "warnings": []
     },
     {
@@ -124,7 +138,7 @@
       "procedureType": "services, services, services, services, services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-10-27T09:54:11.118Z",
-      "lastSeenAt": "2026-11-29T13:34:45.182Z",
+      "lastSeenAt": "2026-11-30T15:48:01.836Z",
       "status": "open",
       "fingerprint": "884fc572f557f10f9e71",
       "relevance": {
@@ -204,7 +218,7 @@
       "procedureType": "services, services, services, services, services, services, services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-11-29T13:34:45.182Z",
+      "lastSeenAt": "2026-11-30T15:48:01.836Z",
       "status": "open",
       "fingerprint": "0a7ec4b57f8437e0c658",
       "relevance": {
@@ -269,7 +283,7 @@
         "amount": 40910000,
         "currency": "CZK"
       },
-      "valueSource": null,
+      "valueSource": "nen",
       "verifiedFacts": [
         {
           "text": "Zdravotní pojišťovna ministerstva vnitra České republiky sídlo Vinohradská 2577/178 | 130 00 Praha 3 | kód pojišťovny 211 | IČO 47114304 zapsána v obchodním rejstříku vedeném Městským soudem v Praze oddíl A, vložka 7216 datová schránka: 9swaix3 | infolinka: 224 211 211 | e-mail: info@zpmvcr.cz, www.zpmvcr.cz 3/26 2 PŘEDMĚT VEŘEJNÉ ZAKÁZKY a) Předmětem dílčích veřejných zakázek zadávaných v DNS je nákup mediálního prostoru a vysílacího času (dále jen „mediální prostor“) pro komunikační aktivity a kampaně Zadavatele, zejména kampaně na podporu prevence a zdravého životního stylu, informování o službách a programech Zadavatele, pozvánky na preventivní a další akce Zadavatele a komunikaci ke stávajícím klientům Zadavatele i k ostatní populaci.",
@@ -291,7 +305,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-11-29T13:34:45.182Z",
+      "lastSeenAt": "2026-11-30T15:48:01.836Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -321,7 +335,7 @@
             "score": 25
           }
         ],
-        "deadlineDays": 22
+        "deadlineDays": 21
       },
       "assessment": {
         "status": "needs-information",
@@ -329,93 +343,6 @@
         "requirements": [],
         "evaluation": [],
         "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "nen:N006/26/V00036531",
-      "source": "nen",
-      "sourceId": "N006/26/V00036531",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036531",
-      "title": "Kampaň 2027",
-      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
-      "summary": "Předmětem veřejné zakázky je vytvoření komunikační strategie Kampaně 2027 zadavatele zaměřené na prevenci. Realizace kampaně bude uskutečněna v období měsíce únor až březen 2027 a bude vycházet z podkladů zadavatele, konkrétně z Přílohy č. II Výzvy – Brief 211 Kampaň 2027, Přílohy č. III Výzvy - Výsledky výzkumu Znalost a vnímání značky ZP MV ČR - říjen 2026 a dalších materiálů poskytnutých dodavateli vzešlému z této veřejné zakázky. Dále je součástí plnění vytvoření strategického a taktického mediálního plánu podle této strategie, příprava hlavních sdělení kampaně, kreativní návrhy kampaně a vytvoření kompletních reklamních materiálů pro online prostor, sociální sítě, rozhlas a tisk podle vytvořené komunikační strategie. Součástí plnění je také kontrola a průběžný monitoring probíhající kampaně a její optimalizace vedoucí k dosažení stanovených cílů. Dodavatel zajistí po ukončení kampaně závěrečné vyhodnocení v rozsahu stanoveném Přílohou č. II Výzvy. Předmětem veřejné zakázky není zajištění nákupu mediálního a reklamního prostoru. Nákup médií podle taktického mediálního plánu zajistí zadavatel samostatně. Bližší popis je uveden ve Výzvě k předložení nabídky a jejích přílohách.",
-      "country": "CZ",
-      "region": "Česká republika",
-      "publishedAt": "2026-11-06T16:33:00.000Z",
-      "deadline": "2026-11-30T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": null,
-      "valueSource": null,
-      "verifiedFacts": [
-        {
-          "text": "Nákup mediálního prostoru není předmětem plnění této veřejné zakázky.",
-          "url": "https://nen.nipez.cz/file?id=4830480531",
-          "kind": "scope"
-        },
-        {
-          "text": "Dotaz č. 4 – Ceny médií a obsah mediálního rozpočtu 3 300 000 Kč (brief, str. 19 a 23; formulář, list „Specifikace produkce“, položka P09) a) Z jakých cen má uchazeč při výpočtu parametrů B2 vycházet: z ceníkových cen provozovatelů médií, nebo z odhadu reálně dosažitelných cen po slevách? b) Zahrnuje mediální rozpočet 3 300 000 Kč bez DPH i odměnu a poplatky dodavatele médií (agenturní odměna, ad serving, technologické poplatky, verifikace viditelnosti a bezpečnosti značky)? c) Zahrnuje tento rozpočet i poplatky vydavatelů za nativní a obsahové formáty (formulář uvádí u položky P09, že je „zajišťuje dodavatel médií“)? d) Smlouva (Příloha č. 1, část D) nezapočítává do tolerance „prokázanou změnu ceníků provozovatelů médií mezi podáním nabídky a vyhlášením dílčí zakázky“.",
-          "url": "https://nen.nipez.cz/file?id=4832759144",
-          "kind": "price"
-        }
-      ],
-      "factsReviewedAt": "2026-11-24T14:59:57.100Z",
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "79341000"
-      ],
-      "procedureType": "Sluzby / Otevřená výzva",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-07T11:11:24.717Z",
-      "lastSeenAt": "2026-11-07T11:11:24.717Z",
-      "status": "open",
-      "fingerprint": "84575d4a330ea20091cb",
-      "relevance": {
-        "score": 63,
-        "level": "good",
-        "reasons": [
-          "Marketing & eventy: mediálního prostoru, nákup médií",
-          "PR & komunikace: komunikační strategie",
-          "obor potvrzuje ověřený výtah zadání",
-          "jde o zakázku na služby"
-        ],
-        "negativeSignals": [
-          "velmi krátká lhůta"
-        ],
-        "categories": [
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 36
-          },
-          {
-            "id": "pr",
-            "label": "PR & komunikace",
-            "score": 28
-          },
-          {
-            "id": "content",
-            "label": "Tvorba obsahu",
-            "score": 25
-          }
-        ],
-        "deadlineDays": 1
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Doplnit podklady pro rozhodnutí",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
-          "Rozpočet není doložený.",
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
@@ -449,7 +376,7 @@
       "procedureType": "Komerční výběrové řízení — mediální signál",
       "opportunityType": "market-signal",
       "firstSeenAt": "2026-11-07T11:11:24.717Z",
-      "lastSeenAt": "2026-11-29T13:34:45.182Z",
+      "lastSeenAt": "2026-11-30T15:48:01.836Z",
       "status": "signal",
       "fingerprint": "60494647f08012b9aa3b",
       "relevance": {
@@ -547,78 +474,6 @@
             "score": 28
           }
         ],
-        "deadlineDays": 5
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Doplnit podklady pro rozhodnutí",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "official-profile:P26V00000072",
-      "source": "official-profile",
-      "sourceId": "P26V00000072",
-      "url": "https://www.e-zakazky.cz/profil-zadavatele/01d47fe3-916b-4869-bc75-c097dc0eefe1/zakazka/P26V00000072",
-      "title": "Zajištění realizace marketingové strategie pro rok 2027",
-      "buyer": "Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví",
-      "summary": "Předmětem plnění této veřejné zakázky je poskytování služeb souvisejících s realizací marketingové strategie objednatele, zejména nákup a administrace reklamy, tvorba mediálních plánů, tisk reklamních a propagačních materiálů, zajištění cen do soutěží, realizace kampaňových průzkumů a poskytování kreativních, produkčních a dalších souvisejících marketingových služeb.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-09-29T10:00:00.000Z",
-      "deadline": "2026-12-03T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": null,
-      "valueSource": null,
-      "verifiedFacts": [
-        {
-          "text": "Předmětem plnění této veřejné zakázky je poskytování služeb souvisejících s realizací marketingové strategie objednatele, zejména nákup a administrace reklamy, tvorba mediálních plánů, tisk reklamních a propagačních materiálů, zajištění cen do soutěží, realizace kampaňových průzkumů a poskytování kreativních, produkčních a dalších souvisejících marketingových služeb.",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c",
-          "kind": "scope"
-        },
-        {
-          "text": "Kč bez DPH v rámci jedné objednávky a současně souhrnná hodnota plnění požadovaného v rámci postupu bez obnovení soutěže nesmí přesáhnout 2 mil.",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c",
-          "kind": "price"
-        }
-      ],
-      "factsReviewedAt": "2026-10-24T09:34:04.116Z",
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "79340000"
-      ],
-      "procedureType": "Otevřené řízení",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-09-28T11:02:59.792Z",
-      "lastSeenAt": "2026-10-17T22:29:26.802Z",
-      "status": "open",
-      "fingerprint": "f08c89c0a081eed6226d",
-      "relevance": {
-        "score": 56,
-        "level": "good",
-        "reasons": [
-          "Marketing & eventy: marketingové strategie, marketingových služeb",
-          "obor potvrzuje ověřený výtah zadání"
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 44
-          }
-        ],
         "deadlineDays": 4
       },
       "assessment": {
@@ -627,7 +482,6 @@
         "requirements": [],
         "evaluation": [],
         "gaps": [
-          "Rozpočet není doložený.",
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
@@ -702,7 +556,7 @@
             "score": 11
           }
         ],
-        "deadlineDays": 8
+        "deadlineDays": 7
       },
       "assessment": {
         "status": "needs-information",
@@ -766,7 +620,7 @@
       "procedureType": "Sluzby / Otevřená výzva",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-11-29T13:34:45.182Z",
+      "lastSeenAt": "2026-11-30T15:48:01.836Z",
       "status": "open",
       "fingerprint": "f969f23a543db92d9722",
       "relevance": {
@@ -786,7 +640,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 8
+        "deadlineDays": 7
       },
       "assessment": {
         "status": "needs-information",
@@ -864,7 +718,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 9
+        "deadlineDays": 7
       },
       "assessment": {
         "status": "needs-information",
@@ -878,6 +732,81 @@
         ],
         "evaluation": [],
         "gaps": [
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "official-profile:P26V00000072",
+      "source": "official-profile",
+      "sourceId": "P26V00000072",
+      "url": "https://www.e-zakazky.cz/profil-zadavatele/01d47fe3-916b-4869-bc75-c097dc0eefe1/zakazka/P26V00000072",
+      "title": "Zajištění realizace marketingové strategie pro rok 2027",
+      "buyer": "Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví",
+      "summary": "Předmětem plnění této veřejné zakázky je poskytování služeb souvisejících s realizací marketingové strategie objednatele, zejména nákup a administrace reklamy, tvorba mediálních plánů, tisk reklamních a propagačních materiálů, zajištění cen do soutěží, realizace kampaňových průzkumů a poskytování kreativních, produkčních a dalších souvisejících marketingových služeb.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-09-29T10:00:00.000Z",
+      "deadline": "2026-12-03T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": null,
+      "valueSource": null,
+      "verifiedFacts": [
+        {
+          "text": "Předmětem plnění této veřejné zakázky je poskytování služeb souvisejících s realizací marketingové strategie objednatele, zejména nákup a administrace reklamy, tvorba mediálních plánů, tisk reklamních a propagačních materiálů, zajištění cen do soutěží, realizace kampaňových průzkumů a poskytování kreativních, produkčních a dalších souvisejících marketingových služeb.",
+          "url": "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c",
+          "kind": "scope"
+        },
+        {
+          "text": "Kč bez DPH v rámci jedné objednávky a současně souhrnná hodnota plnění požadovaného v rámci postupu bez obnovení soutěže nesmí přesáhnout 2 mil.",
+          "url": "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c",
+          "kind": "price"
+        }
+      ],
+      "factsReviewedAt": "2026-10-24T09:34:04.116Z",
+      "reviewComplete": true,
+      "reviewWarnings": [],
+      "cpv": [
+        "79340000"
+      ],
+      "procedureType": "Otevřené řízení",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-09-28T11:02:59.792Z",
+      "lastSeenAt": "2026-10-17T22:29:26.802Z",
+      "status": "open",
+      "fingerprint": "f08c89c0a081eed6226d",
+      "relevance": {
+        "score": 48,
+        "level": "watch",
+        "reasons": [
+          "Marketing & eventy: marketingové strategie, marketingových služeb",
+          "obor potvrzuje ověřený výtah zadání"
+        ],
+        "negativeSignals": [
+          "velmi krátká lhůta"
+        ],
+        "categories": [
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 44
+          }
+        ],
+        "deadlineDays": 3
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Doplnit podklady pro rozhodnutí",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Rozpočet není doložený.",
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
         "internalChecks": [
@@ -999,7 +928,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 15
+        "deadlineDays": 14
       },
       "assessment": {
         "status": "needs-information",
@@ -1060,7 +989,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 38
+        "deadlineDays": 37
       },
       "assessment": {
         "status": "needs-information",
@@ -1121,7 +1050,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 47
+        "deadlineDays": 46
       },
       "assessment": {
         "status": "needs-information",
@@ -1142,27 +1071,27 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-11-29T13:34:45.182Z",
+    "updatedAt": "2026-11-30T15:48:01.836Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
       "retry": 0,
       "needs-review": 10,
-      "reviewed": 6,
-      "expired": 20,
-      "inactive": 7
+      "reviewed": 5,
+      "expired": 23,
+      "inactive": 5
     },
     "radar": {
-      "pending": 0,
-      "resolved": 17,
-      "rejected": 113,
-      "expired": 126,
+      "pending": 1,
+      "resolved": 19,
+      "rejected": 118,
+      "expired": 131,
       "needs-verification": 19
     },
     "sources": [
       {
         "id": "nen",
-        "error": "3 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+        "error": "2 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
       }
     ],
     "items": [
@@ -1267,10 +1196,19 @@
         "published": true
       },
       {
-        "id": "nen:N006/20/V00030887",
-        "title": "Monitoring médií a analýza mediálního obsahu",
+        "id": "nen:N006/26/V00029840",
+        "title": "Pronájem videostěny pro odborný útvar",
         "status": "retry",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00030887",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029840",
+        "attempts": 1,
+        "published": false,
+        "reason": "Detail zdroje je nedostupný. Adresa je uložená a zkusí se znovu při dalším denním sběru (1 neúspěšných běhů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/25/V00008781",
+        "title": "Pořízení produkčních skleníků společnosti TU-FLOR spol. s r.o.",
+        "status": "retry",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00008781",
         "attempts": 1,
         "published": false,
         "reason": "Detail zdroje je nedostupný. Adresa je uložená a zkusí se znovu při dalším denním sběru (1 neúspěšných běhů). HTTP 503"
@@ -1444,6 +1382,15 @@
         "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ781597/zavedeni-dns-nakup-medialniho-prostoru",
         "attempts": 3,
+        "published": false
+      },
+      {
+        "id": "poptavky:2179113",
+        "title": "Zajištění inzertního a PR mediálního prostoru",
+        "status": "pending",
+        "reason": "Čeká na dohledání oficiálního zadání.",
+        "url": "https://www.poptavky.cz/poptavka/2179113-zajisteni-inzertniho-a-pr-medialniho-prostoru",
+        "attempts": 1,
         "published": false
       }
     ],
@@ -2711,8 +2658,8 @@
       {
         "id": "poptavky:2161230",
         "title": "Komplexní realizace a správa akviziční kampaně přes digitální kanály",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavky.cz/poptavka/2161230-komplexni-realizace-a-sprava-akvizicni-kampane-pres-digitalni-kanaly"
       },
       {
@@ -2725,8 +2672,8 @@
       {
         "id": "poptavky:2161088",
         "title": "Marketingová kampaň",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavky.cz/poptavka/2161088-marketingova-kampan"
       },
       {
@@ -2760,8 +2707,8 @@
       {
         "id": "poptavky:2164051",
         "title": "Tiskopisy pro poštovní provoz",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavky.cz/poptavka/2164051-tiskopisy-pro-postovni-provoz"
       },
       {
@@ -3019,8 +2966,8 @@
       {
         "id": "poptavky:2170935",
         "title": "Poptávkové řízení - Reklamní předměty ÚVN II",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavky.cz/poptavka/2170935-poptavkove-rizeni-reklamni-predmety-uvn-ii"
       },
       {
@@ -3239,6 +3186,90 @@
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ243242/kompletni-vyroba-a-dodavka-zbozi-s-nazvem-body-sitotisk"
+      },
+      {
+        "id": "poptavky:2180255",
+        "title": "Expozice na zahraniční veletrh APAIE 2027",
+        "status": "resolved",
+        "reason": "Spojeno s ověřeným originálem.",
+        "url": "https://www.poptavky.cz/poptavka/2180255-expozice-na-zahranicni-veletrh-apaie-2027"
+      },
+      {
+        "id": "poptavky:2179203",
+        "title": "Realizace výstavy",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2179203-realizace-vystavy"
+      },
+      {
+        "id": "poptavky:2179185",
+        "title": "Dodávka a instalace prvků pro orientační systém",
+        "status": "resolved",
+        "reason": "Spojeno s ověřeným originálem.",
+        "url": "https://www.poptavky.cz/poptavka/2179185-dodavka-a-instalace-prvku-pro-orientacni-system"
+      },
+      {
+        "id": "poptavky:2179371",
+        "title": "Samolepicí štítky na nebezpečný odpad",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2179371-samolepici-stitky-na-nebezpecny-odpad"
+      },
+      {
+        "id": "poptavky:2179297",
+        "title": "Poptávám: reklamní textil",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2179297-poptavam-reklamni-textil"
+      },
+      {
+        "id": "poptavky:2179641",
+        "title": "Poptávám: 3D tisk kláves, 68 kusů",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2179641-poptavam-3d-tisk-klaves-68-kusu"
+      },
+      {
+        "id": "poptavky:2179109",
+        "title": "Orientační systém a značení",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2179109-orientacni-system-a-znaceni"
+      },
+      {
+        "id": "poptavky:2179807",
+        "title": "Poptávka: výroba cedule, Dobrá",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2179807-poptavka-vyroba-cedule-dobra"
+      },
+      {
+        "id": "poptavky:2179261",
+        "title": "Dodávka periodického tisku",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2179261-dodavka-periodickeho-tisku"
+      },
+      {
+        "id": "poptavej:VZ539304",
+        "title": "Interpretace produktu",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ539304/interpretace-produktu"
+      },
+      {
+        "id": "poptavej:VZ886348",
+        "title": "Tisk a vazba knihy Premia bohemica: Joanna Czaplinski",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ886348/tisk-a-vazba-knihy-premia-bohemica-joanna-czaplinski"
+      },
+      {
+        "id": "poptavej:VZ880547",
+        "title": "Expozice na zahraniční veletrh",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ880547/expozice-na-zahranicni-veletrh"
       }
     ]
   }
