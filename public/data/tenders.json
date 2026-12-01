@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T15:48:01.836Z",
+  "generatedAt": "2026-12-01T22:52:24.746Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 13,
-    "newThisRun": 5,
+    "total": 12,
+    "newThisRun": 4,
     "strong": 2,
-    "closingSoon": 5,
+    "closingSoon": 4,
     "unresolvedOrigin": 0,
     "invalidRows": 0
   },
@@ -18,72 +18,38 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 154,
+      "count": 174,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 84,
+      "count": 108,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 78,
-      "warnings": [
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029840: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00008781: HTTP 503"
-      ],
-      "retryQueue": [
-        {
-          "code": "N006/26/V00029840",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029840",
-          "title": "Pronájem videostěny pro odborný útvar",
-          "summary": {
-            "kod": "N006/26/V00029840",
-            "nazev": "Pronájem videostěny pro odborný útvar",
-            "zadavatelNazev": "Generální ředitelství cel",
-            "podaniLhuta": "2026-09-22T09:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-11-30T15:48:01.836Z",
-          "lastAttemptAt": "2026-11-30T15:48:01.836Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/25/V00008781",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00008781",
-          "title": "Pořízení produkčních skleníků společnosti TU-FLOR spol. s r.o.",
-          "summary": {
-            "kod": "N006/25/V00008781",
-            "nazev": "Pořízení produkčních skleníků společnosti TU-FLOR spol. s r.o.",
-            "zadavatelNazev": "TU-FLOR spol. s r.o.",
-            "podaniLhuta": "2025-04-29T14:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-11-30T15:48:01.836Z",
-          "lastAttemptAt": "2026-11-30T15:48:01.836Z",
-          "error": "HTTP 503"
-        }
-      ]
+      "count": 80,
+      "warnings": [],
+      "retryQueue": []
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 447,
+      "count": 535,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
       "ok": true,
-      "count": 66,
+      "count": 72,
       "warnings": []
     },
     {
       "id": "proebiz",
       "ok": true,
-      "count": 28,
+      "count": 27,
       "warnings": []
     },
     {
@@ -138,7 +104,7 @@
       "procedureType": "services, services, services, services, services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-10-27T09:54:11.118Z",
-      "lastSeenAt": "2026-11-30T15:48:01.836Z",
+      "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "status": "open",
       "fingerprint": "884fc572f557f10f9e71",
       "relevance": {
@@ -218,7 +184,7 @@
       "procedureType": "services, services, services, services, services, services, services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-11-30T15:48:01.836Z",
+      "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "status": "open",
       "fingerprint": "0a7ec4b57f8437e0c658",
       "relevance": {
@@ -305,7 +271,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-11-30T15:48:01.836Z",
+      "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -335,7 +301,7 @@
             "score": 25
           }
         ],
-        "deadlineDays": 21
+        "deadlineDays": 20
       },
       "assessment": {
         "status": "needs-information",
@@ -376,7 +342,7 @@
       "procedureType": "Komerční výběrové řízení — mediální signál",
       "opportunityType": "market-signal",
       "firstSeenAt": "2026-11-07T11:11:24.717Z",
-      "lastSeenAt": "2026-11-30T15:48:01.836Z",
+      "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "status": "signal",
       "fingerprint": "60494647f08012b9aa3b",
       "relevance": {
@@ -405,83 +371,6 @@
         "gaps": [
           "Rozpočet není doložený.",
           "Lhůta pro reakci není doložená.",
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "nen:N006/26/V00038439",
-      "source": "nen",
-      "sourceId": "N006/26/V00038439",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038439",
-      "title": "Poptávkové řízení - Monitoring médií",
-      "buyer": "Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha",
-      "summary": "Předmětem plnění poptávkového řízení je průběžný monitoring médií pro zadavatele v kalendářním roce 2027 a 2028 po dobu 24 měsíců.",
-      "country": "CZ",
-      "region": "Hlavní město Praha",
-      "publishedAt": "2026-11-24T13:56:00.000Z",
-      "deadline": "2026-12-04T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 100000,
-        "currency": "CZK"
-      },
-      "valueSource": "nen",
-      "verifiedFacts": [
-        {
-          "text": "Indikativní cenový průzkum na poskytování služeb monitoringu médií požadavek Poskytuje ano/ne Čas dodání od zveřejnění v médiích Cena Kč bez DPH/ 1měsíc Poznámka (počty zdrojů, Pravidelný denní monitoring médií Neomezený počet vyhledávání dle klíčových slov Neomezený počet uživatelů Okamžité alerty/reporty, exporty článků dle klíčových slov Online aplikace, včetně zaškolení uživatelů Zde uveďte výčet funkcí aplikace Kompletní mediální archiv (i mimo klíčová slova) Možnost individuálního nastavení systému dle zadání Možnost analýz Prostor pro upřesnění Sociální sítě Prosím upřesněte rozsah monitoringu sociálních sítí Možnost úprav mediálních výstupů (lze-li např. zpracovat části reportáží – střih audio/video) Dle možností upřesněte Sledování aktivity autorů dle klíčových slov Automatické přepisy audiozáznamů Zahrnuje monitoring i výstupy ČTK?",
-          "url": "https://nen.nipez.cz/file?id=4833916405",
-          "kind": "scope"
-        }
-      ],
-      "factsReviewedAt": "2026-11-24T14:59:57.100Z",
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "72310000"
-      ],
-      "procedureType": "Sluzby / Otevřená výzva",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-24T14:59:57.100Z",
-      "lastSeenAt": "2026-11-24T14:59:57.100Z",
-      "status": "open",
-      "fingerprint": "0a3c3234e80275616efb",
-      "relevance": {
-        "score": 58,
-        "level": "good",
-        "reasons": [
-          "Tvorba obsahu: video, sociální sítě",
-          "PR & komunikace: přímá poptávka služby",
-          "obor potvrzuje ověřený výtah zadání",
-          "jde o zakázku na služby"
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "content",
-            "label": "Tvorba obsahu",
-            "score": 28
-          },
-          {
-            "id": "pr",
-            "label": "PR & komunikace",
-            "score": 28
-          }
-        ],
-        "deadlineDays": 4
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Doplnit podklady pro rozhodnutí",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
@@ -535,13 +424,12 @@
       "status": "open",
       "fingerprint": "a5c599e69d58c05f3b21",
       "relevance": {
-        "score": 54,
+        "score": 50,
         "level": "watch",
         "reasons": [
           "Školení & media training: moderování",
           "obor potvrzuje ověřený výtah zadání",
-          "jde o zakázku na služby",
-          "zbývá alespoň týden na reakci"
+          "jde o zakázku na služby"
         ],
         "negativeSignals": [],
         "categories": [
@@ -556,7 +444,7 @@
             "score": 11
           }
         ],
-        "deadlineDays": 7
+        "deadlineDays": 6
       },
       "assessment": {
         "status": "needs-information",
@@ -571,168 +459,6 @@
         ],
         "gaps": [
           "Kvalifikační požadavky nejsou ve výtahu ověřené."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "nen:N006/26/V00038638",
-      "source": "nen",
-      "sourceId": "N006/26/V00038638",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038638",
-      "title": "Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030",
-      "buyer": "Obec Petrovice u Karviné",
-      "summary": "Předmětem veřejné zakázky je uzavření smlouvy na výrobu zpravodajských videoreportáží, diskusních pořadů, celodenních záznamů obecních slavností a fotodokumentace významných akcí obce Petrovice u Karviné, včetně zřízení a provozování zpravodajského televizního portálu a výroby a vysílání Petrovického magazínu, v období od 1. 1. 2027 do 31. 12. 2030. Část předmětu veřejné zakázky, spočívající ve výrobě 16 kusů videoreportáží a související fotodokumentace z projektových akcí realizovaných v roce 2027, bude spolufinancována z programu Interreg Česko–Polsko 2021–2027 v rámci projektu „Sousedská setkání napříč generacemi“, registrační číslo CZ.11.04.02/00/23_003/0000151.",
-      "country": "CZ",
-      "region": "Moravskoslezský kraj",
-      "publishedAt": "2026-11-25T20:40:00.000Z",
-      "deadline": "2026-12-07T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 1300000,
-        "currency": "CZK"
-      },
-      "valueSource": "https://nen.nipez.cz/file?id=4835342845",
-      "verifiedFacts": [
-        {
-          "text": "Celodenní záznam obecních slavností, včetně střihu a grafického zpracování, bude předán objednateli v elektronické podobě ve formátu vhodném pro archivaci a zveřejnění, a to prostřednictvím elektronického úložiště nebo na datovém nosiči dle požadavku objednatele. c.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "scope"
-        },
-        {
-          "text": "Předpokládaná hodnota zakázky činí cca 1 300 000 Kč bez DPH.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "price"
-        }
-      ],
-      "factsReviewedAt": "2026-11-28T13:17:09.760Z",
-      "reviewComplete": false,
-      "reviewWarnings": [
-        "Příloha č_1 k ZD - Obchodní podmínky ve formě návrhu smlouvy.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
-      ],
-      "cpv": [
-        "92100000"
-      ],
-      "procedureType": "Sluzby / Otevřená výzva",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-11-30T15:48:01.836Z",
-      "status": "open",
-      "fingerprint": "f969f23a543db92d9722",
-      "relevance": {
-        "score": 49,
-        "level": "watch",
-        "reasons": [
-          "Tvorba obsahu: video",
-          "obor potvrzuje ověřený výtah zadání",
-          "jde o zakázku na služby",
-          "zbývá alespoň týden na reakci"
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "content",
-            "label": "Tvorba obsahu",
-            "score": 28
-          }
-        ],
-        "deadlineDays": 7
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Doplnit podklady pro rozhodnutí",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená.",
-          "Část podkladů se zatím nepodařilo přečíst."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "nen:N006/26/V00036742",
-      "source": "nen",
-      "sourceId": "N006/26/V00036742",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036742",
-      "title": "Městský zpravodaj Jílovská sova, grafické zpracování, tisk a dodávání",
-      "buyer": "Město Jílové",
-      "summary": "Předmětem veřejné zakázky v tomto zadávacím řízení je: a) zpracování prvotního grafického návrhu periodika z podkladů předložených zadavatelem (redakční radou zpravodaje Jílovská sova) ve formátech WORD, EXCEL, PDF, JPG, aj. (zahrnuje třídění a uspořádání článků do „matrice“, úpravy formátů, výběr typu, velikosti, barvy písma, posouzení kvality a výběr fotografií, aj.), b) předložení prvotního grafického návrhu k úpravám a korekcím redakční radě, c) provedení (zapracování) změn, připomínek, doplnění do původního návrhu, d) předložení upraveného prvotního návrhu redakční radě ke konečnému odsouhlasení, e) vytvoření finálních tiskových dat (= souboru finální grafické verze aktuálního vydání zpravodaje pro tisk ve formátu PDF) a jejich předání redakční radě (+ současně předání určenému zástupci tiskárny zodpovědnému za tisk), f) vytvoření finální webové podoby periodika a její předání redakční radě zpravodaje, -------------------------------------------------------------------------------------------------------- g) provedení tisku (z finálního datového a grafického souboru předaného tiskárně zadavatelem) a h) dodání nákladu jednotlivých vydání městského zpravodaje Jílovská sova, požadováno je dodávání celého měsíčního nákladu zpravodaje zadavateli na místa plnění dle této zadávací dokumentace, shodně specifikováno v ustanovení příslušného článku návrhu Smlouvy o dílo, viz příloha č. 3 této zadávací dokumentace Zadavatel dle ustanovení § 35 ZZVZ č. 134/2016 Sb., rozdělil předmětnou VZ na dvě části. Výsledkem může být uzavření 2 smluv se dvěma dodavateli.",
-      "country": "CZ",
-      "region": "Ústecký kraj",
-      "publishedAt": "2026-11-19T06:48:00.000Z",
-      "deadline": "2026-12-07T14:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 520000,
-        "currency": "CZK"
-      },
-      "valueSource": "nen",
-      "verifiedFacts": [
-        {
-          "text": "b) zpravodaj je dlouhodobě vydáván ve čtenářsky ustáleném formátu, grafické podobě, a s tradičním řazením rubrik, zadavatel připouští pro oblast grafického zpracování možnost návrhu určitých úprav a odlišností v průběhu zpracování až prvních 3 vydání zpravodaje zhotovitelem, a to v úvodu předmětného období plnění VZ, navržené změny budou se zadavatelem v dostatečném předstihu konzultovány a předloženy zadavateli k odsouhlasení.",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "scope"
-        },
-        {
-          "text": "U každé referenční zakázky bude minimálně uvedeno: • název referenční zakázky • hodnota referenční zakázky bez DPH • termín realizace referenční zakázky • jednoduchý popis referenční zakázky • aktuální kontakt na objednatele uvedené referenční zakázky",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "qualification"
-        }
-      ],
-      "factsReviewedAt": "2026-11-19T13:33:00.018Z",
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "79800000"
-      ],
-      "procedureType": "Sluzby / Otevřená výzva",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-19T13:33:00.018Z",
-      "lastSeenAt": "2026-11-19T13:33:00.018Z",
-      "status": "open",
-      "fingerprint": "9dc5160cfc180d7c98a6",
-      "relevance": {
-        "score": 49,
-        "level": "watch",
-        "reasons": [
-          "Tvorba obsahu: fotograf, redakční",
-          "obor potvrzuje ověřený výtah zadání",
-          "jde o zakázku na služby",
-          "zbývá alespoň týden na reakci"
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "content",
-            "label": "Tvorba obsahu",
-            "score": 28
-          }
-        ],
-        "deadlineDays": 7
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Doplnit podklady pro rozhodnutí",
-        "requirements": [
-          {
-            "text": "U každé referenční zakázky bude minimálně uvedeno: • název referenční zakázky • hodnota referenční zakázky bez DPH • termín realizace referenční zakázky • jednoduchý popis referenční zakázky • aktuální kontakt na objednatele uvedené referenční zakázky",
-            "url": "https://nen.nipez.cz/file?id=4828543721",
-            "kind": "qualification"
-          }
-        ],
-        "evaluation": [],
-        "gaps": [
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
@@ -797,7 +523,7 @@
             "score": 44
           }
         ],
-        "deadlineDays": 3
+        "deadlineDays": 2
       },
       "assessment": {
         "status": "needs-information",
@@ -887,6 +613,166 @@
       }
     },
     {
+      "id": "nen:N006/26/V00038638",
+      "source": "nen",
+      "sourceId": "N006/26/V00038638",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038638",
+      "title": "Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030",
+      "buyer": "Obec Petrovice u Karviné",
+      "summary": "Předmětem veřejné zakázky je uzavření smlouvy na výrobu zpravodajských videoreportáží, diskusních pořadů, celodenních záznamů obecních slavností a fotodokumentace významných akcí obce Petrovice u Karviné, včetně zřízení a provozování zpravodajského televizního portálu a výroby a vysílání Petrovického magazínu, v období od 1. 1. 2027 do 31. 12. 2030. Část předmětu veřejné zakázky, spočívající ve výrobě 16 kusů videoreportáží a související fotodokumentace z projektových akcí realizovaných v roce 2027, bude spolufinancována z programu Interreg Česko–Polsko 2021–2027 v rámci projektu „Sousedská setkání napříč generacemi“, registrační číslo CZ.11.04.02/00/23_003/0000151.",
+      "country": "CZ",
+      "region": "Moravskoslezský kraj",
+      "publishedAt": "2026-11-25T20:40:00.000Z",
+      "deadline": "2026-12-07T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 1300000,
+        "currency": "CZK"
+      },
+      "valueSource": "https://nen.nipez.cz/file?id=4835342845",
+      "verifiedFacts": [
+        {
+          "text": "Celodenní záznam obecních slavností, včetně střihu a grafického zpracování, bude předán objednateli v elektronické podobě ve formátu vhodném pro archivaci a zveřejnění, a to prostřednictvím elektronického úložiště nebo na datovém nosiči dle požadavku objednatele. c.",
+          "url": "https://nen.nipez.cz/file?id=4835342845",
+          "kind": "scope"
+        },
+        {
+          "text": "Předpokládaná hodnota zakázky činí cca 1 300 000 Kč bez DPH.",
+          "url": "https://nen.nipez.cz/file?id=4835342845",
+          "kind": "price"
+        }
+      ],
+      "factsReviewedAt": "2026-12-01T22:52:24.746Z",
+      "reviewComplete": false,
+      "reviewWarnings": [
+        "Příloha č_1 k ZD - Obchodní podmínky ve formě návrhu smlouvy.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
+      ],
+      "cpv": [
+        "92100000"
+      ],
+      "procedureType": "Sluzby / Otevřená výzva",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-11-26T14:02:01.324Z",
+      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "status": "open",
+      "fingerprint": "f969f23a543db92d9722",
+      "relevance": {
+        "score": 45,
+        "level": "watch",
+        "reasons": [
+          "Tvorba obsahu: video",
+          "obor potvrzuje ověřený výtah zadání",
+          "jde o zakázku na služby"
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "content",
+            "label": "Tvorba obsahu",
+            "score": 28
+          }
+        ],
+        "deadlineDays": 6
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Doplnit podklady pro rozhodnutí",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená.",
+          "Část podkladů se zatím nepodařilo přečíst."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "nen:N006/26/V00036742",
+      "source": "nen",
+      "sourceId": "N006/26/V00036742",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036742",
+      "title": "Městský zpravodaj Jílovská sova, grafické zpracování, tisk a dodávání",
+      "buyer": "Město Jílové",
+      "summary": "Předmětem veřejné zakázky v tomto zadávacím řízení je: a) zpracování prvotního grafického návrhu periodika z podkladů předložených zadavatelem (redakční radou zpravodaje Jílovská sova) ve formátech WORD, EXCEL, PDF, JPG, aj. (zahrnuje třídění a uspořádání článků do „matrice“, úpravy formátů, výběr typu, velikosti, barvy písma, posouzení kvality a výběr fotografií, aj.), b) předložení prvotního grafického návrhu k úpravám a korekcím redakční radě, c) provedení (zapracování) změn, připomínek, doplnění do původního návrhu, d) předložení upraveného prvotního návrhu redakční radě ke konečnému odsouhlasení, e) vytvoření finálních tiskových dat (= souboru finální grafické verze aktuálního vydání zpravodaje pro tisk ve formátu PDF) a jejich předání redakční radě (+ současně předání určenému zástupci tiskárny zodpovědnému za tisk), f) vytvoření finální webové podoby periodika a její předání redakční radě zpravodaje, -------------------------------------------------------------------------------------------------------- g) provedení tisku (z finálního datového a grafického souboru předaného tiskárně zadavatelem) a h) dodání nákladu jednotlivých vydání městského zpravodaje Jílovská sova, požadováno je dodávání celého měsíčního nákladu zpravodaje zadavateli na místa plnění dle této zadávací dokumentace, shodně specifikováno v ustanovení příslušného článku návrhu Smlouvy o dílo, viz příloha č. 3 této zadávací dokumentace Zadavatel dle ustanovení § 35 ZZVZ č. 134/2016 Sb., rozdělil předmětnou VZ na dvě části. Výsledkem může být uzavření 2 smluv se dvěma dodavateli.",
+      "country": "CZ",
+      "region": "Ústecký kraj",
+      "publishedAt": "2026-11-19T06:48:00.000Z",
+      "deadline": "2026-12-07T14:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 520000,
+        "currency": "CZK"
+      },
+      "valueSource": "nen",
+      "verifiedFacts": [
+        {
+          "text": "b) zpravodaj je dlouhodobě vydáván ve čtenářsky ustáleném formátu, grafické podobě, a s tradičním řazením rubrik, zadavatel připouští pro oblast grafického zpracování možnost návrhu určitých úprav a odlišností v průběhu zpracování až prvních 3 vydání zpravodaje zhotovitelem, a to v úvodu předmětného období plnění VZ, navržené změny budou se zadavatelem v dostatečném předstihu konzultovány a předloženy zadavateli k odsouhlasení.",
+          "url": "https://nen.nipez.cz/file?id=4828543721",
+          "kind": "scope"
+        },
+        {
+          "text": "U každé referenční zakázky bude minimálně uvedeno: • název referenční zakázky • hodnota referenční zakázky bez DPH • termín realizace referenční zakázky • jednoduchý popis referenční zakázky • aktuální kontakt na objednatele uvedené referenční zakázky",
+          "url": "https://nen.nipez.cz/file?id=4828543721",
+          "kind": "qualification"
+        }
+      ],
+      "factsReviewedAt": "2026-11-19T13:33:00.018Z",
+      "reviewComplete": true,
+      "reviewWarnings": [],
+      "cpv": [
+        "79800000"
+      ],
+      "procedureType": "Sluzby / Otevřená výzva",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-11-19T13:33:00.018Z",
+      "lastSeenAt": "2026-11-19T13:33:00.018Z",
+      "status": "open",
+      "fingerprint": "9dc5160cfc180d7c98a6",
+      "relevance": {
+        "score": 45,
+        "level": "watch",
+        "reasons": [
+          "Tvorba obsahu: fotograf, redakční",
+          "obor potvrzuje ověřený výtah zadání",
+          "jde o zakázku na služby"
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "content",
+            "label": "Tvorba obsahu",
+            "score": 28
+          }
+        ],
+        "deadlineDays": 6
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Doplnit podklady pro rozhodnutí",
+        "requirements": [
+          {
+            "text": "U každé referenční zakázky bude minimálně uvedeno: • název referenční zakázky • hodnota referenční zakázky bez DPH • termín realizace referenční zakázky • jednoduchý popis referenční zakázky • aktuální kontakt na objednatele uvedené referenční zakázky",
+            "url": "https://nen.nipez.cz/file?id=4828543721",
+            "kind": "qualification"
+          }
+        ],
+        "evaluation": [],
+        "gaps": [
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
       "id": "zakazky-gov:RVZ2600302572",
       "source": "zakazky-gov",
       "sourceId": "RVZ2600302572",
@@ -928,7 +814,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 14
+        "deadlineDays": 13
       },
       "assessment": {
         "status": "needs-information",
@@ -989,7 +875,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 37
+        "deadlineDays": 36
       },
       "assessment": {
         "status": "needs-information",
@@ -1050,7 +936,7 @@
             "score": 28
           }
         ],
-        "deadlineDays": 46
+        "deadlineDays": 45
       },
       "assessment": {
         "status": "needs-information",
@@ -1071,29 +957,24 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-11-30T15:48:01.836Z",
+    "updatedAt": "2026-12-01T22:52:24.746Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
-      "retry": 0,
-      "needs-review": 10,
-      "reviewed": 5,
+      "retry": 1,
+      "needs-review": 9,
+      "reviewed": 4,
       "expired": 23,
-      "inactive": 5
+      "inactive": 6
     },
     "radar": {
       "pending": 1,
-      "resolved": 19,
+      "resolved": 18,
       "rejected": 118,
-      "expired": 131,
-      "needs-verification": 19
+      "expired": 140,
+      "needs-verification": 16
     },
-    "sources": [
-      {
-        "id": "nen",
-        "error": "2 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
-      }
-    ],
+    "sources": [],
     "items": [
       {
         "id": "ted:646731-2026",
@@ -1168,11 +1049,11 @@
       {
         "id": "nen:N006/26/V00038638",
         "title": "Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030",
-        "status": "needs-review",
+        "status": "retry",
         "reason": "Příloha č_1 k ZD - Obchodní podmínky ve formě návrhu smlouvy.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.",
         "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038638",
-        "nextAttemptAt": null,
-        "attempts": 3,
+        "nextAttemptAt": "2026-12-02T00:52:24.746Z",
+        "attempts": 1,
         "published": true
       },
       {
@@ -1194,24 +1075,6 @@
         "nextAttemptAt": null,
         "attempts": 0,
         "published": true
-      },
-      {
-        "id": "nen:N006/26/V00029840",
-        "title": "Pronájem videostěny pro odborný útvar",
-        "status": "retry",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029840",
-        "attempts": 1,
-        "published": false,
-        "reason": "Detail zdroje je nedostupný. Adresa je uložená a zkusí se znovu při dalším denním sběru (1 neúspěšných běhů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/25/V00008781",
-        "title": "Pořízení produkčních skleníků společnosti TU-FLOR spol. s r.o.",
-        "status": "retry",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00008781",
-        "attempts": 1,
-        "published": false,
-        "reason": "Detail zdroje je nedostupný. Adresa je uložená a zkusí se znovu při dalším denním sběru (1 neúspěšných běhů). HTTP 503"
       },
       {
         "id": "poptavky:2129927",
@@ -1268,29 +1131,11 @@
         "published": false
       },
       {
-        "id": "poptavej:VZ422905",
-        "title": "Kampaň - vytvoření komunikační strategie",
-        "status": "needs-verification",
-        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ422905/kampan-vytvoreni-komunikacni-strategie",
-        "attempts": 3,
-        "published": false
-      },
-      {
         "id": "poptavej:VZ790724",
         "title": "Dodání AV obsahu pro stálou expozici",
         "status": "needs-verification",
         "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ790724/dodani-av-obsahu-pro-stalou-expozici",
-        "attempts": 3,
-        "published": false
-      },
-      {
-        "id": "poptavej:VZ451105",
-        "title": "Marketingová kampaň - přeshraniční projekt",
-        "status": "needs-verification",
-        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ451105/marketingova-kampan-preshranicni-projekt",
         "attempts": 3,
         "published": false
       },
@@ -1318,15 +1163,6 @@
         "status": "needs-verification",
         "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
         "url": "https://www.poptavky.cz/poptavka/2170471-graficke-zpracovani-tisk-a-dodavani",
-        "attempts": 3,
-        "published": false
-      },
-      {
-        "id": "poptavky:2175289",
-        "title": "Monitoring médií",
-        "status": "needs-verification",
-        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
-        "url": "https://www.poptavky.cz/poptavka/2175289-monitoring-medii",
         "attempts": 3,
         "published": false
       },
@@ -1390,7 +1226,7 @@
         "status": "pending",
         "reason": "Čeká na dohledání oficiálního zadání.",
         "url": "https://www.poptavky.cz/poptavka/2179113-zajisteni-inzertniho-a-pr-medialniho-prostoru",
-        "attempts": 1,
+        "attempts": 2,
         "published": false
       }
     ],
@@ -2301,8 +2137,8 @@
       {
         "id": "poptavky:2152136",
         "title": "PTK Eventy - Zajištění mediálního prostoru a marketingového plnění v rámci významných sportovních a kulturních akcí v roce 2027",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavky.cz/poptavka/2152136-ptk-eventy-zajisteni-medialniho-prostoru-a-marketingoveho-plneni-v-ramci-vyznamnych-sportovnich-a-kulturnich-akci-v-roce-2027"
       },
       {
@@ -2544,6 +2380,13 @@
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ073197/ramcova-dohoda-na-tisk-radnicnich-novin"
       },
       {
+        "id": "poptavej:VZ422905",
+        "title": "Kampaň - vytvoření komunikační strategie",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ422905/kampan-vytvoreni-komunikacni-strategie"
+      },
+      {
         "id": "poptavky:2158700",
         "title": "Kampaň 2027",
         "status": "resolved",
@@ -2686,8 +2529,8 @@
       {
         "id": "poptavej:VZ121484",
         "title": "Komplexní realizace a správa akviziční kampaně přes digitální kanály",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ121484/komplexni-realizace-a-sprava-akvizicni-kampane-pres-digitalni-kanaly"
       },
       {
@@ -2703,6 +2546,13 @@
         "status": "expired",
         "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ631092/tiskoviny-priprava-grafiky-a-tisk"
+      },
+      {
+        "id": "poptavej:VZ451105",
+        "title": "Marketingová kampaň - přeshraniční projekt",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ451105/marketingova-kampan-preshranicni-projekt"
       },
       {
         "id": "poptavky:2164051",
@@ -2749,22 +2599,22 @@
       {
         "id": "poptavej:VZ271539",
         "title": "Tiskopisy pro poštovní provoz",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ271539/tiskopisy-pro-postovni-provoz"
       },
       {
         "id": "poptavej:VZ294347",
         "title": "Výběr klimatologa pro stálou expozici",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ294347/vyber-klimatologa-pro-stalou-expozici"
       },
       {
         "id": "poptavky:2165819",
         "title": "Grafické a ilustrační zpracování didaktických materiálů",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavky.cz/poptavka/2165819-graficke-a-ilustracni-zpracovani-didaktickych-materialu"
       },
       {
@@ -2854,8 +2704,8 @@
       {
         "id": "poptavej:VZ265032",
         "title": "Reklamní předměty",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ265032/reklamni-predmety"
       },
       {
@@ -2938,8 +2788,8 @@
       {
         "id": "poptavky:2170617",
         "title": "Nový informační a orientační systém",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "status": "expired",
+        "reason": "Lhůta již uplynula.",
         "url": "https://www.poptavky.cz/poptavka/2170617-novy-informacni-a-orientacni-system"
       },
       {
@@ -3053,6 +2903,13 @@
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
         "url": "https://www.poptavky.cz/poptavka/2175303-poptavam-vyrobu-a-dodani-medaili-1000-ks"
+      },
+      {
+        "id": "poptavky:2175289",
+        "title": "Monitoring médií",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2175289-monitoring-medii"
       },
       {
         "id": "poptavky:2175283",
@@ -3190,8 +3047,8 @@
       {
         "id": "poptavky:2180255",
         "title": "Expozice na zahraniční veletrh APAIE 2027",
-        "status": "resolved",
-        "reason": "Spojeno s ověřeným originálem.",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
         "url": "https://www.poptavky.cz/poptavka/2180255-expozice-na-zahranicni-veletrh-apaie-2027"
       },
       {
@@ -3270,6 +3127,41 @@
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ880547/expozice-na-zahranicni-veletrh"
+      },
+      {
+        "id": "poptavky:2181559",
+        "title": "Ttisk periodika včetně distribuce",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2181559-ttisk-periodika-vcetne-distribuce"
+      },
+      {
+        "id": "poptavky:2181035",
+        "title": "Knihy odborné české - lékařské",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2181035-knihy-odborne-ceske-lekarske"
+      },
+      {
+        "id": "poptavky:2181357",
+        "title": "Poptávám: tisk etiket, 100 ks",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2181357-poptavam-tisk-etiket-100-ks"
+      },
+      {
+        "id": "poptavky:2180963",
+        "title": "Poptávám: kulichy v barvách rakouské vlajky se striktně dodrženými pruhy, 20 ks",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavky.cz/poptavka/2180963-poptavam-kulichy-v-barvach-rakouske-vlajky-se-striktne-dodrzenymi-pruhy-20-ks"
+      },
+      {
+        "id": "poptavej:VZ140565",
+        "title": "Zajištění realizace výstavní expozice na veletrhu",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ140565/zajisteni-realizace-vystavni-expozice-na-veletrhu"
       }
     ]
   }
