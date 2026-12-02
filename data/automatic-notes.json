@@ -40,14 +40,14 @@
     ]
   },
   "official-profile:P26V00000072": {
-    "reviewedAt": "2026-10-24T09:34:04.116Z",
+    "reviewedAt": "2026-12-02T22:41:09.378Z",
     "documentSnapshot": [
       "https://www.e-zakazky.cz/stazenisouboru/a9cd3950-7ce6-41a0-bfb3-05096e1ba5c9",
       "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c",
       "https://www.e-zakazky.cz/stazenisouboru/e6fa8036-ba19-488a-b9e5-0e28aaf5e874"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
+    "reviewVersion": "2026-12-02-1",
     "summary": "Předmětem plnění této veřejné zakázky je poskytování služeb souvisejících s realizací marketingové strategie objednatele, zejména nákup a administrace reklamy, tvorba mediálních plánů, tisk reklamních a propagačních materiálů, zajištění cen do soutěží, realizace kampaňových průzkumů a poskytování kreativních, produkčních a dalších souvisejících marketingových služeb.",
     "facts": [
       {
@@ -273,14 +273,14 @@
     "warnings": []
   },
   "nen:N006/26/V00021404": {
-    "reviewedAt": "2026-11-05T12:32:36.236Z",
+    "reviewedAt": "2026-12-02T22:41:09.378Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4774320163",
       "https://nen.nipez.cz/file?id=4813573675",
       "https://nen.nipez.cz/file?id=4813573682"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
+    "reviewVersion": "2026-12-02-1",
     "summary": "Předmětem veřejné zakázky je zajištění technické a organizační podpory při přípravě a realizaci akcí pořádaných za účelem implementace Operačního programu Životní prostředí 2021–2027 (dále „OPŽP“) a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034 a Operačního programu Spravedlivá transformace (dále „OPST“) 2021–2027 a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028- 2034.",
     "facts": [
       {
@@ -352,12 +352,12 @@
     "warnings": []
   },
   "nen:N006/26/V00036742": {
-    "reviewedAt": "2026-11-19T13:33:00.018Z",
+    "reviewedAt": "2026-12-02T22:41:09.378Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4828543721"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
+    "reviewVersion": "2026-12-02-1",
     "summary": "b) zpravodaj je dlouhodobě vydáván ve čtenářsky ustáleném formátu, grafické podobě, a s tradičním řazením rubrik, zadavatel připouští pro oblast grafického zpracování možnost návrhu určitých úprav a odlišností v průběhu zpracování až prvních 3 vydání zpravodaje zhotovitelem, a to v úvodu předmětného období plnění VZ, navržené změny budou se zadavatelem v dostatečném předstihu konzultovány a předloženy zadavateli k odsouhlasení.",
     "facts": [
       {
@@ -375,14 +375,14 @@
     "warnings": []
   },
   "nen:N006/26/V00037809": {
-    "reviewedAt": "2026-11-27T14:00:38.286Z",
+    "reviewedAt": "2026-12-02T22:41:09.378Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4837280408",
       "https://nen.nipez.cz/file?id=4837280430",
       "https://nen.nipez.cz/file?id=4837280442"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
+    "reviewVersion": "2026-12-02-1",
     "summary": "Zdravotní pojišťovna ministerstva vnitra České republiky sídlo Vinohradská 2577/178 | 130 00 Praha 3 | kód pojišťovny 211 | IČO 47114304 zapsána v obchodním rejstříku vedeném Městským soudem v Praze oddíl A, vložka 7216 datová schránka: 9swaix3 | infolinka: 224 211 211 | e-mail: info@zpmvcr.cz, www.zpmvcr.cz 3/26 2 PŘEDMĚT VEŘEJNÉ ZAKÁZKY a) Předmětem dílčích veřejných zakázek zadávaných v DNS je nákup mediálního prostoru a vysílacího času (dále jen „mediální prostor“) pro komunikační aktivity a kampaně Zadavatele, zejména kampaně na podporu prevence a zdravého životního stylu, informování o službách a programech Zadavatele, pozvánky na preventivní a další akce Zadavatele a komunikaci ke stávajícím klientům Zadavatele i k ostatní populaci.",
     "facts": [
       {
@@ -419,14 +419,14 @@
     "warnings": []
   },
   "nen:N006/26/V00038638": {
-    "reviewedAt": "2026-12-01T22:52:24.746Z",
+    "reviewedAt": "2026-12-02T22:41:09.378Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4835342845",
       "https://nen.nipez.cz/file?id=4835342854",
       "https://nen.nipez.cz/file?id=4841830477"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
+    "reviewVersion": "2026-12-02-1",
     "summary": "Celodenní záznam obecních slavností, včetně střihu a grafického zpracování, bude předán objednateli v elektronické podobě ve formátu vhodném pro archivaci a zveřejnění, a to prostřednictvím elektronického úložiště nebo na datovém nosiči dle požadavku objednatele. c.",
     "facts": [
       {
@@ -449,5 +449,30 @@
     "warnings": [
       "Příloha č_1 k ZD - Obchodní podmínky ve formě návrhu smlouvy.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
     ]
+  },
+  "nen:N006/26/V00038139": {
+    "reviewedAt": "2026-12-02T22:41:09.378Z",
+    "documentSnapshot": [
+      "https://nen.nipez.cz/file?id=4843596885",
+      "https://nen.nipez.cz/file?id=4843596891",
+      "https://nen.nipez.cz/file?id=4843600021"
+    ],
+    "method": "automatic-extraction",
+    "reviewVersion": "2026-12-02-1",
+    "summary": "Kreativní koncept a vizuální styl dodává zadavatel, zpravidla prostřednictvím dodavatele jiné rámcové dohody zadavatele na komunikační strategii a kreativu; dodavatel je adaptuje pro akce.",
+    "facts": [
+      {
+        "text": "Kreativní koncept a vizuální styl dodává zadavatel, zpravidla prostřednictvím dodavatele jiné rámcové dohody zadavatele na komunikační strategii a kreativu; dodavatel je adaptuje pro akce.",
+        "url": "https://nen.nipez.cz/file?id=4843596885",
+        "kind": "scope"
+      },
+      {
+        "text": "Placenou podporu návštěvnosti v médiích v rozsahu přibližně 300 000 Kč bez DPH na sérii zajistí zadavatel prostřednictvím svého mediálního dodavatele; není součástí rozpočtu série.",
+        "url": "https://nen.nipez.cz/file?id=4843596885",
+        "kind": "price"
+      }
+    ],
+    "complete": true,
+    "warnings": []
   }
 }

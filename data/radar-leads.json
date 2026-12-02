@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T22:52:24.746Z",
+  "updatedAt": "2026-12-02T22:41:09.378Z",
   "counts": {
-    "pending": 1,
+    "pending": 12,
     "resolved": 18,
-    "rejected": 118,
-    "expired": 140,
-    "needs-verification": 16
+    "rejected": 47,
+    "expired": 221,
+    "needs-verification": 0
   },
   "leads": [
     {
@@ -37,7 +37,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -68,7 +68,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -98,8 +98,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -130,7 +130,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -160,8 +160,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -192,7 +192,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -222,8 +222,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -254,7 +254,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -284,8 +284,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 42,
-      "processingStatus": "needs-verification",
-      "processingReason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -316,7 +316,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -346,8 +346,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -377,8 +377,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -409,7 +409,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -440,7 +440,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -470,8 +470,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -492,13 +492,13 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -526,7 +526,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -554,7 +554,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -582,7 +582,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -610,7 +610,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -641,7 +641,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -662,13 +662,13 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -696,7 +696,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -727,7 +727,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -758,7 +758,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -789,7 +789,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -820,7 +820,7 @@
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -881,8 +881,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -912,8 +912,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -941,7 +941,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -968,8 +968,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 42,
-      "processingStatus": "needs-verification",
-      "processingReason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -997,7 +997,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1025,7 +1025,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1055,8 +1055,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1086,8 +1086,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1117,8 +1117,8 @@
       "originConfidence": 0,
       "processingVersion": "2026-10-24-2",
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1146,7 +1146,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1174,7 +1174,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1202,7 +1202,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1230,7 +1230,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 41,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1258,7 +1258,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1286,7 +1286,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1311,7 +1311,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1339,7 +1339,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1367,7 +1367,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 18,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1395,7 +1395,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1420,7 +1420,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1448,7 +1448,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1476,7 +1476,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 43,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1504,7 +1504,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1532,7 +1532,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1559,8 +1559,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 21,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1587,8 +1587,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1616,7 +1616,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1644,7 +1644,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1671,8 +1671,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1700,7 +1700,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 18,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1728,7 +1728,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1756,7 +1756,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1781,7 +1781,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 45,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1805,7 +1805,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1830,7 +1830,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1857,8 +1857,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -1885,7 +1885,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1912,7 +1912,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1939,7 +1939,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -1967,7 +1967,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2078,7 +2078,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2105,8 +2105,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2133,8 +2133,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2162,7 +2162,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2190,7 +2190,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2218,7 +2218,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2246,7 +2246,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -2273,7 +2273,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -2300,7 +2300,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -2324,7 +2324,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -2349,7 +2349,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2376,8 +2376,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2405,7 +2405,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2432,8 +2432,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2460,8 +2460,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2488,8 +2488,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2517,7 +2517,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2544,8 +2544,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2573,7 +2573,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2601,7 +2601,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -2626,7 +2626,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2654,7 +2654,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2681,8 +2681,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2710,7 +2710,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2737,8 +2737,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -2766,7 +2766,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -2822,7 +2822,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2850,7 +2850,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2877,8 +2877,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -2930,8 +2930,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 53,
-      "processingStatus": "needs-verification",
-      "processingReason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2958,8 +2958,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -2986,8 +2986,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3015,7 +3015,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3042,8 +3042,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3071,7 +3071,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3098,8 +3098,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3126,7 +3126,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -3153,7 +3153,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -3181,7 +3181,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -3205,7 +3205,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -3232,7 +3232,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -3260,7 +3260,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -3287,7 +3287,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -3311,7 +3311,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -3338,7 +3338,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3365,8 +3365,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3394,7 +3394,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3421,8 +3421,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 48,
-      "processingStatus": "needs-verification",
-      "processingReason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3449,8 +3449,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3506,7 +3506,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3561,8 +3561,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3589,8 +3589,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3618,7 +3618,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3646,7 +3646,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3673,8 +3673,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3701,8 +3701,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3729,8 +3729,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3758,7 +3758,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3786,7 +3786,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3813,8 +3813,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3842,7 +3842,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3869,8 +3869,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3891,7 +3891,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-04T12:18:28.304Z",
       "lastSeenAt": "2026-11-09T13:03:43.749Z",
       "lastOriginCheckAt": null,
@@ -3926,7 +3926,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -3982,7 +3982,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4010,7 +4010,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4037,8 +4037,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4065,8 +4065,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4094,7 +4094,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4122,7 +4122,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4150,7 +4150,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4177,8 +4177,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4206,7 +4206,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4256,7 +4256,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4284,7 +4284,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4308,7 +4308,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4332,7 +4332,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4356,7 +4356,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4383,7 +4383,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4411,7 +4411,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4438,8 +4438,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4467,7 +4467,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4494,8 +4494,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4523,7 +4523,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4551,7 +4551,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 34,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4576,7 +4576,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4603,8 +4603,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 42,
-      "processingStatus": "needs-verification",
-      "processingReason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4632,7 +4632,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 18,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4659,8 +4659,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4687,8 +4687,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4715,8 +4715,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -4737,14 +4737,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-09T13:03:43.749Z",
       "lastSeenAt": "2026-11-18T13:13:07.148Z",
-      "lastOriginCheckAt": "2026-11-11T11:58:07.364Z",
-      "originCheckAttempts": 3,
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
       "preliminaryScore": 46,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -4765,12 +4765,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-18T13:13:07.148Z",
       "lastSeenAt": "2026-11-18T13:13:07.148Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 9,
+      "preliminaryScore": 5,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -4800,7 +4800,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 44,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4855,8 +4855,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4883,7 +4883,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4910,8 +4910,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4939,7 +4939,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -4967,7 +4967,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5016,14 +5016,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-10T12:48:31.920Z",
       "lastSeenAt": "2026-11-18T13:13:07.148Z",
-      "lastOriginCheckAt": "2026-11-12T12:57:06.623Z",
-      "originCheckAttempts": 3,
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
       "preliminaryScore": 51,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -5048,7 +5048,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5073,7 +5073,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5100,7 +5100,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5128,7 +5128,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5155,7 +5155,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5182,8 +5182,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5204,14 +5204,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-11T11:58:07.364Z",
       "lastSeenAt": "2026-11-18T13:13:07.148Z",
-      "lastOriginCheckAt": null,
-      "originCheckAttempts": 0,
-      "preliminaryScore": 9,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
+      "preliminaryScore": 51,
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -5239,7 +5239,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5267,7 +5267,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5295,7 +5295,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5322,7 +5322,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5350,7 +5350,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5374,7 +5374,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5399,7 +5399,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5427,7 +5427,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5454,7 +5454,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5482,7 +5482,7 @@
       "originCheckAttempts": 3,
       "preliminaryScore": 57,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5510,7 +5510,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5528,12 +5528,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-14T11:37:20.835Z",
       "lastSeenAt": "2026-11-22T12:42:20.190Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 5,
+      "preliminaryScore": 0,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -5562,8 +5562,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5591,7 +5591,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5618,8 +5618,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5646,8 +5646,8 @@
       "lastOriginCheckAt": "2026-11-19T13:33:00.018Z",
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5675,7 +5675,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -5703,7 +5703,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5731,7 +5731,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5758,8 +5758,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5786,8 +5786,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5814,8 +5814,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5842,8 +5842,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 42,
-      "processingStatus": "needs-verification",
-      "processingReason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5870,8 +5870,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5898,7 +5898,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5925,8 +5925,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5953,8 +5953,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -5981,8 +5981,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6009,8 +6009,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6037,8 +6037,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6065,8 +6065,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 61,
-      "processingStatus": "needs-verification",
-      "processingReason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6093,8 +6093,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6115,14 +6115,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-22T12:42:20.190Z",
       "lastSeenAt": "2026-11-24T14:59:57.100Z",
-      "lastOriginCheckAt": "2026-11-24T14:59:57.100Z",
-      "originCheckAttempts": 3,
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
       "preliminaryScore": 47,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -6146,7 +6146,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -6174,7 +6174,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -6198,7 +6198,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -6247,7 +6247,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-22T12:42:20.190Z",
       "lastSeenAt": "2026-11-22T12:42:20.190Z",
       "lastOriginCheckAt": null,
@@ -6275,7 +6275,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-22T12:42:20.190Z",
       "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "lastOriginCheckAt": null,
@@ -6309,8 +6309,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -6337,7 +6337,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -6361,8 +6361,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -6389,7 +6389,7 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -6417,7 +6417,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -6435,7 +6435,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-22T12:42:20.190Z",
       "lastSeenAt": "2026-11-22T12:42:20.190Z",
       "lastOriginCheckAt": null,
@@ -6469,8 +6469,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 5,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6498,7 +6498,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6519,7 +6519,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
       "lastSeenAt": "2026-11-24T14:59:57.100Z",
       "lastOriginCheckAt": null,
@@ -6553,8 +6553,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6575,7 +6575,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
       "lastSeenAt": "2026-11-25T14:38:40.534Z",
       "lastOriginCheckAt": null,
@@ -6610,7 +6610,7 @@
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6631,7 +6631,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
       "lastSeenAt": "2026-11-25T14:38:40.534Z",
       "lastOriginCheckAt": null,
@@ -6665,8 +6665,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6693,8 +6693,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6721,8 +6721,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6749,8 +6749,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6771,12 +6771,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-24T14:59:57.100Z",
       "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 9,
+      "preliminaryScore": 5,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -6861,8 +6861,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6889,8 +6889,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6911,7 +6911,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-25T14:38:40.534Z",
       "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "lastOriginCheckAt": null,
@@ -6945,8 +6945,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -6967,11 +6967,11 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-25T14:38:40.534Z",
       "lastSeenAt": "2026-11-30T15:48:01.836Z",
       "lastOriginCheckAt": "2026-11-27T14:00:38.286Z",
-      "originCheckAttempts": 3,
+      "originCheckAttempts": 0,
       "preliminaryScore": 39,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
@@ -7001,8 +7001,8 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavky",
@@ -7023,7 +7023,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-25T14:38:40.534Z",
       "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "lastOriginCheckAt": null,
@@ -7051,7 +7051,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-25T14:38:40.534Z",
       "lastSeenAt": "2026-11-29T13:34:45.182Z",
       "lastOriginCheckAt": null,
@@ -7079,9 +7079,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 9,
@@ -7107,7 +7107,7 @@
       "opportunityType": "commercial-demand",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
       "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "lastOriginCheckAt": null,
@@ -7135,7 +7135,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
       "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "lastOriginCheckAt": null,
@@ -7163,7 +7163,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
       "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "lastOriginCheckAt": null,
@@ -7191,9 +7191,9 @@
       "opportunityType": "commercial-demand",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -7219,14 +7219,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastOriginCheckAt": "2026-11-29T13:34:45.182Z",
-      "originCheckAttempts": 3,
-      "preliminaryScore": 57,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
+      "preliminaryScore": 53,
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -7247,9 +7247,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 4,
@@ -7272,9 +7272,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "resolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "resolvedId": "zakazky-gov:RVZ2600302572",
@@ -7300,9 +7300,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "resolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "resolvedId": "proebiz:6363",
@@ -7325,14 +7325,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastOriginCheckAt": "2026-11-29T13:34:45.182Z",
-      "originCheckAttempts": 3,
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
       "preliminaryScore": 85,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -7353,14 +7353,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastOriginCheckAt": "2026-11-29T13:34:45.182Z",
-      "originCheckAttempts": 3,
-      "preliminaryScore": 51,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
+      "preliminaryScore": 47,
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -7381,14 +7381,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastOriginCheckAt": "2026-11-29T13:34:45.182Z",
-      "originCheckAttempts": 3,
-      "preliminaryScore": 51,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
+      "preliminaryScore": 47,
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -7409,12 +7409,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 30,
+      "preliminaryScore": 26,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -7437,12 +7437,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 4,
+      "preliminaryScore": 0,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -7462,12 +7462,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 4,
+      "preliminaryScore": 0,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -7490,14 +7490,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastOriginCheckAt": "2026-11-29T13:34:45.182Z",
-      "originCheckAttempts": 3,
-      "preliminaryScore": 52,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
+      "preliminaryScore": 44,
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavej",
@@ -7518,12 +7518,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 5,
+      "preliminaryScore": 0,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -7546,7 +7546,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
       "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "lastOriginCheckAt": null,
@@ -7574,9 +7574,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -7602,7 +7602,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
       "lastSeenAt": "2026-12-01T22:52:24.746Z",
       "lastOriginCheckAt": null,
@@ -7630,7 +7630,7 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
       "lastSeenAt": "2026-11-30T15:48:01.836Z",
       "lastOriginCheckAt": null,
@@ -7658,14 +7658,14 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-27T14:00:38.286Z",
       "lastSeenAt": "2026-11-29T13:34:45.182Z",
-      "lastOriginCheckAt": "2026-11-29T13:34:45.182Z",
-      "originCheckAttempts": 3,
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
       "preliminaryScore": 68,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
     },
     {
       "source": "poptavky",
@@ -7686,9 +7686,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 9,
@@ -7714,9 +7714,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 5,
@@ -7742,9 +7742,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "resolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "resolvedId": "ezak-sz:P26V00000930",
@@ -7770,11 +7770,11 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastOriginCheckAt": "2026-12-01T22:52:24.746Z",
-      "originCheckAttempts": 2,
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
       "preliminaryScore": 51,
       "processingStatus": "pending",
       "processingReason": "Čeká na dohledání oficiálního zadání."
@@ -7798,12 +7798,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 9,
+      "preliminaryScore": 5,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -7826,9 +7826,9 @@
       "opportunityType": "commercial-demand",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -7854,9 +7854,9 @@
       "opportunityType": "commercial-demand",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -7882,9 +7882,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 9,
@@ -7910,9 +7910,9 @@
       "opportunityType": "commercial-demand",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -7938,12 +7938,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 9,
+      "preliminaryScore": 5,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -7966,9 +7966,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 30,
@@ -7991,13 +7991,13 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
-      "processingReason": "Lhůta již uplynula."
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
     },
     {
       "source": "poptavej",
@@ -8018,9 +8018,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-11-30T15:48:01.836Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 4,
@@ -8046,9 +8046,9 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 5,
@@ -8074,12 +8074,12 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 9,
+      "preliminaryScore": 5,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
     },
@@ -8102,9 +8102,9 @@
       "opportunityType": "commercial-demand",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -8130,9 +8130,9 @@
       "opportunityType": "commercial-demand",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -8158,9 +8158,143 @@
       "opportunityType": "public-tender",
       "candidateOriginUrls": [],
       "originStatus": "unresolved",
-      "processingVersion": "2026-10-24-2",
+      "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 9,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+    },
+    {
+      "source": "poptavky",
+      "sourceId": "2183579",
+      "url": "https://www.poptavky.cz/poptavka/2183579-poptavam-upgrade-informacniho-systemu-zdravotnickeho-zarizeni",
+      "title": "Poptávám: upgrade informačního systému zdravotnického zařízení",
+      "buyer": "Zadavatel z Poptávky.cz",
+      "summary": "Poptávám: informační systém Popis: - poptávám upgrade informačního systému zdravotnického zařízení - preferováno je zásuvné lamelové označení provozoven, případně jiný způsob - součástí je odstranění stávajícího informačního systému Množství/rozměr: - velká tabule u vchodu - tabule v jednotlivých podlažích (7 podlaží) - označení výtahu Lokalita: - Plzeň Termín: - leden 2027",
+      "region": "Plzeň",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "deadline": null,
+      "deadlineTimeKnown": false,
+      "value": {
+        "amount": 125000,
+        "currency": "CZK"
+      },
+      "procedureType": "Komerční poptávka",
+      "opportunityType": "commercial-demand",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 0,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+    },
+    {
+      "source": "poptavky",
+      "sourceId": "2182609",
+      "url": "https://www.poptavky.cz/poptavka/2182609-poptavam-projektanta-pro-zpracovani-projektove-dokumentace-k-umisteni-a-instalaci-svetelneho-loga-na-strese-administrativni-budovy",
+      "title": "Poptávám: projektanta pro zpracování projektové dokumentace k umístění a instalaci světelného loga na střeše administrativní budovy",
+      "buyer": "Zadavatel z Poptávky.cz",
+      "summary": "Poptávám: projekční práce Popis: - poptávám projektanta pro zpracování projektové dokumentace k umístění a instalaci světelného loga na střeše administrativní budovy Předmětem projekce je zejména: - návrh umístění světelného loga na střeše administrativní budovy - posouzení technických možností uchycení konstrukce loga - návrh nosné a kotevní konstrukce - posouzení zatížení konstrukce, zejména vlivem větru - návrh elektroinstalace a napájení světelného loga - zpracování potřebné projektové dokumentace pro realizaci Množství/rozměr: - 7 x 2 m - 1 logo Lokalita: - Praha 5 Termín: - dle domluvy",
+      "region": "Praha 5",
+      "publishedAt": "2026-12-02T08:15:00.000Z",
+      "deadline": null,
+      "deadlineTimeKnown": false,
+      "value": {
+        "amount": 12500,
+        "currency": "CZK"
+      },
+      "procedureType": "Komerční poptávka",
+      "opportunityType": "commercial-demand",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 0,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+    },
+    {
+      "source": "poptavky",
+      "sourceId": "2182475",
+      "url": "https://www.poptavky.cz/poptavka/2182475-zajisteni-realizace-vystavni-expozice",
+      "title": "Zajištění realizace výstavní expozice",
+      "buyer": "Zadavatel z Poptávky.cz",
+      "summary": "Podrobný popis: - předmětem veřejné zakázky je zajištění realizace výstavní expozice (výstavba stánku) na veletrhu PLMA 2027 v Nizozemsku, Amsterdam - celková plocha expozice bude mít rozlohu 270 m2 Lokalita: - Hlavní město Praha Termín pro podání nabídek: - 14. 12. 2026 15:00",
+      "region": "Hlavní město Praha",
+      "publishedAt": "2026-12-02T07:27:00.000Z",
+      "deadline": "2026-12-14T14:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 3000000,
+        "currency": "CZK"
+      },
+      "procedureType": "Veřejná zakázka na služby",
+      "opportunityType": "public-tender",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 9,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+    },
+    {
+      "source": "poptavej",
+      "sourceId": "VZ791698",
+      "url": "https://www.poptavej.cz/verejna-zakazka/VZ791698/vydavani-informacnich-novin",
+      "title": "Vydávání informačních novin",
+      "buyer": "Zadavatel z Poptávej.cz",
+      "summary": "Předmět plnění: - zajištění vydávání informačních novin pro občany městského obvodu - rozsah 12 celobarevných stran A 4 či podobný novinový formát - křídový papír 90 g/m2 - vazba V 1 šitá ve hřbetu - min. 4 x ročně v počtu 8.000 ks za jedno číslo - redakční úprava, grafické zpracování, jazyková korektura, sazba a úprava fotografií a obrázků - tisk vč. pre-press přípravy, produkce, dodávky - zhotovení a dodání elektronické verze informační tiskoviny ve formátu PDF s textovou vrstvou, tagovaném podle PDF/UA - jedna velkoformátová fotografie na titulní stranu v každém čísle pořízená na území MO atd. - podrobná specifikace je v příloze Hodnotící kritéria: - nabídkové ceny - 60 % - návrh grafické podoby titulní strany a vnitřní dvoustrany informačních novin - 40 % Lokalita: - okres Pardubice Termín: - od března 2027 do 31. 12. 2028",
+      "region": "okres Pardubice",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "deadline": "2027-01-11T22:59:00.000Z",
+      "deadlineTimeKnown": false,
+      "value": null,
+      "procedureType": "Zakázka na služby",
+      "opportunityType": "public-tender",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastOriginCheckAt": "2026-12-02T22:41:09.378Z",
+      "originCheckAttempts": 1,
+      "preliminaryScore": 51,
+      "processingStatus": "pending",
+      "processingReason": "Čeká na dohledání oficiálního zadání."
+    },
+    {
+      "source": "poptavej",
+      "sourceId": "VZ903584",
+      "url": "https://www.poptavej.cz/verejna-zakazka/VZ903584/tisk-digitalizace-a-automatizovane-vyhodnoceni-odpovednich-formularu-pro-prijimaci-rizeni",
+      "title": "Tisk, digitalizace a automatizované vyhodnocení odpovědních formulářů pro přijímací řízení",
+      "buyer": "Zadavatel z Poptávej.cz",
+      "summary": "Předmět plnění: - tisk, digitalizace a automatizované vyhodnocení odpovědních formulářů pro přijímací řízení - tisk cca 20 000 až 25 000 odpovědních formulářů - předání vytištěných formulářů do 15. 5. 2027 - digitalizace a vyhodnocení cca 20 000 vyplněných formulářů - zpracování přibližně 4 000 až 5 000 formulářů v jednotlivých dnech přijímacích zkoušek - třídění a předávání formulářů v samostatných označených balíčcích podle předmětů a variant testů - Požadavky na dodavatele: - vysoká spolehlivost digitalizace a vyhodnocení formulářů - dodržení GDPR a ochrany osobních údajů - podpis dohody o mlčenlivosti a závazek nešířit žádné informace související s přijímacím řízením, - doložení minimálně tří referenčních zakázek obdobného charakteru zahrnujících zpracování alespoň 15 000 formulářů v rámci jedné zakázky - dostatečné technické a personální kapacity pro realizaci zakázky v požadovaném rozsahu a termínech Hodnotící kritéria: - neuvedena Lokalita: - okres Brno-město Termín: - od 15. 5. 2027 do 23. 6. 2027",
+      "region": "okres Brno-město",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "deadline": "2026-12-22T22:59:00.000Z",
+      "deadlineTimeKnown": false,
+      "value": null,
+      "procedureType": "Zakázka na služby",
+      "opportunityType": "public-tender",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastSeenAt": "2026-12-02T22:41:09.378Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 9,
