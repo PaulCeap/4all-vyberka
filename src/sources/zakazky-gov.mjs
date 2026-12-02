@@ -22,7 +22,8 @@ export async function fetchZakazkyGov({ fetchImpl = fetch } = {}) {
     deadline: row.lhuta_pro_podani,
     deadlineTimeKnown: /T\d{2}:\d{2}/.test(String(row.lhuta_pro_podani || "")),
     procedureType: row.typ_zadavaciho_postupu?.replaceAll("_", " ") || "Veřejná zakázka",
-    status: row.stav?.includes("AKTIVNI") ? "open" : "unknown",
+    status: row.stav === "AKTIVNI_NEUKONCEN" ? "open" :
+      /^(?:NEAKTIVNI|UKONCEN|ZRUSEN)|_UKONCEN|_ZRUSEN/.test(row.stav || "") ? "closed" : "unknown",
     cpv: [],
     originStatus: "verified",
   }));

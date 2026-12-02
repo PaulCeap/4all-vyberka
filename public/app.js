@@ -31,7 +31,12 @@ const formatDate = (value, includeTime = false) => {
 };
 
 const daysUntil = (value) => value ? Math.ceil((new Date(value).valueOf() - Date.now()) / 86_400_000) : null;
-const isActive = (tender) => !tender.deadline || new Date(tender.deadline).valueOf() > Date.now();
+function isActive(tender) {
+  if (tender.status === "closed") return false;
+  if (tender.deadline) return new Date(tender.deadline).valueOf() > Date.now();
+  const published = new Date(tender.publishedAt || tender.firstSeenAt).valueOf();
+  return Number.isFinite(published) && Date.now() - published <= 14 * 86_400_000;
+}
 const localDay = (value) => new Intl.DateTimeFormat("en-CA", {
   timeZone: "Europe/Prague", year: "numeric", month: "2-digit", day: "2-digit",
 }).format(value);

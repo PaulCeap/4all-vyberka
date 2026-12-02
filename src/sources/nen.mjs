@@ -74,7 +74,8 @@ export function parseNenDetail(html, url, summary = {}) {
       : null,
     cpv: [item.cpvPredmetuKod || item.nipezPredmetuKod].filter(Boolean),
     procedureType: [item.druhVZ, item.druhZRNazev].filter(Boolean).join(" / "),
-    status: item.stavZP === "neukoncena" ? "open" : "unknown",
+    status: item.stavZP === "neukoncena" ? "open" :
+      /^(?:ukoncen|zrusen|zadana)/.test(item.stavZP || "") ? "closed" : "unknown",
     originStatus: "verified",
   };
 }

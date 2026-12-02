@@ -1,4 +1,5 @@
 import { PROJECT } from "./config.mjs";
+import { searchable } from "./model.mjs";
 
 export const DAY = 86_400_000;
 export const RADAR_DAYS = 7;
@@ -7,6 +8,9 @@ export function opportunityState(row, now, project = PROJECT) {
   if (row.status === "closed") return ["expired", "Zdroj oznámil ukončení nebo zrušení."];
   if (row.deadline) return new Date(row.deadline) > now
     ? ["current", ""] : ["expired", "Lhůta již uplynula."];
+  if (/\b(?:dns|dynamick\w* nakupn\w* system\w*)\b/.test(searchable(row.title))) {
+    return ["inactive", "Rámec DNS bez doložené otevřené lhůty. Samostatnou výzvu posuzujeme zvlášť."];
+  }
   if (row.source === "nen") return ["inactive", "NEN nedokládá otevřenou lhůtu pro podání."];
   const since = new Date(row.publishedAt || row.firstSeenAt || 0);
   const maxDays = row.opportunityType === "market-signal" ? project.signalHistoryDays :

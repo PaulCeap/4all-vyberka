@@ -255,6 +255,12 @@ if (!fixturesMode) {
 const currentPrevious = { ...previous, tenders: previous.tenders.filter((row) => !supersededIds.has(row.id)) };
 const { dataset, invalidRows, evaluated } = buildDataset({ rows: enrichedRows, sources, previous: currentPrevious, now, fixturesMode });
 const radarState = radarDataset(pendingLeads, previousRadar, now);
+const reviewById = new Map(reviewQueue.tenders.map((row) => [row.id, row]));
+for (const tender of dataset.tenders) {
+  const review = reviewById.get(tender.id);
+  if (!review?.error || tender.reviewWarnings.length) continue;
+  tender.reviewWarnings.push(review.error);
+}
 dataset.processing = processingOverview(reviewQueue, radarState, sources, dataset.tenders, now, evaluated, previous.processing?.history);
 await mkdir("public/data", { recursive: true });
 await writeFile(OUTPUT, `${JSON.stringify(publicDataset(dataset), null, 2)}\n`);

@@ -48,13 +48,13 @@ const SERVICES = [
   },
   {
     id: "ai",
-    patterns: [/\b(?:automatizac\w* marketing\w*|automatizac\w* obsahu)\b/],
+    patterns: [/\b(?:automatizac\w* marketing\w*|automatizac\w* obsahu|skolen\w* (?:generativn\w* )?ai|tvorb\w* ai vide\w*)\b/],
   },
 ];
 
 const creativeAction = String.raw`(?:vyrob\w*|tvorb\w*|produk\w*|natac\w*|nahrav\w*|strih\w*|postproduk\w*|poriz\w*)`;
 const genericAction = String.raw`(?:zajist\w*|zpracov\w*|dodavk\w*|realizac\w*)`;
-const productionOutput = String.raw`(?:video|videa|videi|videu|videem|videoklip\w*|videospot\w*|film\w*|spot|spoty|spotu|podcast\w*|fotograf\w*|fotek|fotka\w*|grafick\w* vystup\w*)`;
+const productionOutput = String.raw`(?:video|videa|videi|videu|videem|videoklip\w*|videoreportaz\w*|videospot\w*|film\w*|spot|spoty|spotu|podcast\w*|fotograf\w*|fotek|fotka\w*|grafick\w* vystup\w*)`;
 const PRODUCTION = [
   new RegExp(String.raw`\b${creativeAction}\b[^.!?;]{0,55}\b${productionOutput}\b`),
   new RegExp(String.raw`\b${genericAction}\b[^.!?;]{0,16}\b${productionOutput}\b`),

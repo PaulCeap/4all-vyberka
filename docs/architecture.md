@@ -60,7 +60,7 @@ První klíč je `source + sourceId`. Druhý, mezizdrojový klíč je SHA-256 fi
 
 ## Vyhodnocení a životní cyklus
 
-- Zařazení vyžaduje ověřený zdroj, známého zadavatele a doložený poptávaný výstup. Název nebo CPV slouží k nalezení kandidáta. Příležitost po lhůtě končí. Běžné položky bez doložené lhůty mají nejvýš 14 dní od zveřejnění nebo prvního nalezení, NEN bez lhůty se nepovažuje za aktivní.
+- Zařazení vyžaduje ověřený zdroj, známého zadavatele a doložený poptávaný výstup. Název nebo CPV slouží k nalezení kandidáta. Příležitost po lhůtě končí. Běžné položky bez doložené lhůty mají nejvýš 14 dní od zveřejnění nebo prvního nalezení, NEN a rámce DNS bez otevřené lhůty se nepovažují za aktivní.
 - Oborové skóre 80 označuje hlavní službu 4all v názvu i při doloženém věcném obsahu, 65 doloženou službu v širším plnění, 55 dílčí roli nebo spolupráci, 42 zřejmé omezení (např. prostor jmenovitého vlastníka). Termín, rozpočet, hodnocení a kvalifikace se uvádějí samostatně.
 - Dokumenty všech vhodných kandidátů se zkoušejí v témže běhu, ve skupinách po čtyřech. Pokud část zdroje chybí, zachovají se doložená fakta. Interní dočasné pokusy mají odstup a u stejné přílohy končí po třech neúspěších. Oznámení TED poskytuje vlastní PDF, pokud je zveřejněné v češtině.
 - Pro tipy bez potvrzeného originálu se eviduje výsledek v historii. Agregátorové položky bez lhůty mají 7 dní od zveřejnění nebo prvního nalezení. Opakované objevení čas neobnovuje. Technické detaily NEN bez výsledku se zkoušejí také mimo seznam hledání po dobu nejvýš 7 dní, nejdéle do známé lhůty.
