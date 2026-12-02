@@ -58,50 +58,11 @@ První klíč je `source + sourceId`. Druhý, mezizdrojový klíč je SHA-256 fi
 - sběr z placeného zdroje přes nový adaptér v `src/sources/`,
 - zpětná vazba z vyhraných/prohraných příležitostí pro kalibraci vah.
 
-## Zpracování a diagnostika od 24. 10. 2026
+## Vyhodnocení a životní cyklus
 
-- `data/radar-leads.json` uchovává také výsledky dohledání: `pending`, `resolved`,
-  `rejected`, `expired`, `needs-verification`. Vyřazení má důvod a není čekáním.
-  Relevantní komerční tip bez ověřeného zadavatele je viditelný k doplnění zdroje;
-  agregátor se tím nestává autoritou a tip se nezveřejní jako ověřená zakázka.
-- `data/review-queue.json` uchovává kandidáty, historii pokusů, otisk podkladů,
-  další termín pokusu a jednoznačné stavy. Úspěch uzavírá čekání. Po třech
-  neúspěšných pokusech následuje věcná kontrola; změna podkladů/pravidel dovolí
-  nový pokus. Nejdéle nezkoušené položky mají přednost, limit je osm za běh.
-- Platná ruční kontrola má přednost. Stará ruční kontrola jiných příloh nesmí
-  přepsat novější automatický výsledek. Verze extrakce umožňuje přehodnocení
-  po opravě pravidel. Částečná extrakce zachová doložená fakta i upozornění,
-  ale neuzavírá kontrolu chybějících podkladů.
-- PDF, DOCX, XLSX a ZIP se čtou bez spouštění obsahu; tabulky používají jen
-  uložené hodnoty, nikdy nepočítají makra ani externí odkazy. Starý DOC/RTF
-  a obrazové PDF bez textu vyžadují doplnění čitelného podkladu. Administrativní
-  formuláře a duplicitní podepsané kopie nespotřebovávají limit věcných příloh.
-- NEN a stahování příloh opakují přechodné síťové chyby s odstupem. Dílčí
-  výpadky NEN jsou vidět ve výsledku. Vyčerpané pokusy označí workflow chybou
-  až po uložení úspěšně zpracovaných dat. Záznamy Zakázky GOV se z fronty
-  nezkoušejí číst čtečkou NEN: jejich oficiální souhrn zůstává v přehledu,
-  chybějící věcné přílohy jsou stavem k redakční kontrole, nikoli selháním běhu.
-- `processing` v publikovaném JSON zpřístupňuje stav v obou webových přehledech.
-  Ukazuje i rozdíl mezi novým tipem a aktualizací zveřejněné zakázky. Výpadek
-  sběru nelze zaměnit za aktuální prázdný seznam; web upozorní i na stáří dat.
-- `assessment` odděluje oborové skóre od podkladů pro obchodní rozhodnutí:
-  doložený rozpočet, kvalifikaci, hodnocení a chybějící informace. Náklady,
-  marže, kapacity a vlastní reference se bez interních dat neodhadují.
-  Rozporuplné rozpočty se automaticky neslučují.
-- Denní rozvrh zůstává 04:20 UTC. E-mailový digest stále vyžaduje vlastní
-  nastavení Resend a adresátů; nová diagnostika je dostupná přímo na webu
-  a v souhrnu běhu GitHub Actions i bez této integrace.
-
-### Trvalé opakování nedostupných detailů NEN (25. 10. 2026)
-
-`sources[nen].retryQueue` v uloženém `tender-state.json` uchovává kód,
-název, základní údaje z vyhledávání, první chybu, poslední pokus a počet
-neúspěšných běhů. Další sběr načítá tyto detaily přímo; nemusí se znovu
-objevit mezi prvními 80 výsledky hledání. Zkouší až 20 uložených adres navíc,
-nejdéle nezkoušené mají přednost. Adresy se sestavují z validovaného kódu NEN.
-Úspěšně přečtený detail pokračuje běžným vyhodnocováním a z fronty zmizí;
-neúspěšné i dosud nezkoušené adresy zůstávají uložené. Technické výpadky NEN
-se zkoušejí i po třetím neúspěšném běhu. Limit tří pokusů při věcném čtení
-příloh je od této fronty oddělený. Starší chyby uložené jen jako varování se
-jednorázově převedou do fronty. Ve webovém přehledu má každý takový detail
-svůj stav, odkaz, počet pokusů a důvod; výpadek NEN neblokuje ostatní zdroje.
+- Zařazení vyžaduje ověřený zdroj, známého zadavatele a doložený poptávaný výstup. Název nebo CPV slouží k nalezení kandidáta. Příležitost po lhůtě končí. Běžné položky bez doložené lhůty mají nejvýš 14 dní od zveřejnění nebo prvního nalezení, NEN bez lhůty se nepovažuje za aktivní.
+- Oborové skóre 80 označuje hlavní službu 4all v názvu i při doloženém věcném obsahu, 65 doloženou službu v širším plnění, 55 dílčí roli nebo spolupráci, 42 zřejmé omezení (např. prostor jmenovitého vlastníka). Termín, rozpočet, hodnocení a kvalifikace se uvádějí samostatně.
+- Dokumenty všech vhodných kandidátů se zkoušejí v témže běhu, ve skupinách po čtyřech. Pokud část zdroje chybí, zachovají se doložená fakta. Interní dočasné pokusy mají odstup a u stejné přílohy končí po třech neúspěších. Oznámení TED poskytuje vlastní PDF, pokud je zveřejněné v češtině.
+- Pro tipy bez potvrzeného originálu se eviduje výsledek v historii. Agregátorové položky bez lhůty mají 7 dní od zveřejnění nebo prvního nalezení. Opakované objevení čas neobnovuje. Technické detaily NEN bez výsledku se zkoušejí také mimo seznam hledání po dobu nejvýš 7 dní, nejdéle do známé lhůty.
+- Export obsahuje výsledky a historii s důvody. Chybný či nedostupný jednotlivý zdroj se zaznamená. Úplný výpadek oficiálních zdrojů nezveřejní prázdný přehled místo posledních platných dat. Kontrola GitHub Actions hlídá, že výsledný export nemá otevřenou frontu.
+- Soukromá Redakce může doplnit česky formulované výtahy s doslovnými úryvky zdrojů. Tato část používá OpenAI klíč jen na VPS a běží nezávisle na veřejném GitHubu.

@@ -1,5 +1,5 @@
 import { searchable } from "./model.mjs";
-export const REVIEW_VERSION = "2026-10-24-2";
+export const REVIEW_VERSION = "2026-12-02-1";
 
 function reviewPriority(document) {
   const name = searchable(document.name).replace(/[_-]+/g, " ");
@@ -9,11 +9,11 @@ function reviewPriority(document) {
   if (/smlouv|ramcov.*dohod/.test(name)) return 55;
   if (/cenov.*kalkulac|rozpocet/.test(name)) return 65;
   if (/priloh/.test(name)) return 60;
-  if (/zadavaci dokumentace|(^|\W)zd(\W|$)/.test(name)) return 100;
+  if (/zadavaci dokumentace|zadavaci oznameni|(^|\W)zd(\W|$)/.test(name)) return 100;
   if (/pozadavky.*kvalifikac|kvalifikac.*pozadavky/.test(name)) return 90;
-  if (/soupis plneni|technick.*specifikac|libreto|vyzva/.test(name)) return 70;
+  if (/soupis plneni|technick.*specifikac|libreto|vyzva|predmet plneni|popis plneni/.test(name)) return 70;
   if (/smlouv|zadani|cenov.*kalkulac|rozpocet/.test(name)) return 55;
-  return -1;
+  return /\.(pdf|docx|xlsx|zip)$/.test(name) ? 10 : -1;
 }
 
 function documentKey(document) {

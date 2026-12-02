@@ -51,7 +51,7 @@ test("TED vrátí profil zadavatele a přesný čas lhůty", () => {
     "deadline-receipt-tender-time-lot": ["10:00:00+01:00"],
     "document-url-lot": ["https://www.e-zakazky.cz/profil-zadavatele/01d47fe3-916b-4869-bc75-c097dc0eefe1"],
   });
-  assert.equal(tender.deadline, "2026-11-02T10:00:00+01:00");
+  assert.equal(tender.deadline, "2026-11-02T09:00:00.000Z");
   assert.equal(tender.deadlineTimeKnown, true);
   assert.equal(tender.candidateProfileUrls.length, 1);
 });

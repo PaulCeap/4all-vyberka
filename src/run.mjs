@@ -19,7 +19,9 @@ import { attachVerifiedNotes, currentNotes } from "./verified-notes.mjs";
 import { publicDataset } from "./publication.mjs";
 import { normalizeTender } from "./model.mjs";
 import { scoreTender } from "./scoring.mjs";
+import { assessScope } from "./scope.mjs";
 import { PROJECT } from "./config.mjs";
+import { opportunityState, radarIsStale, DAY } from "./lifecycle.mjs";
 import { removeRefreshedNenRetries } from "./nen-retries.mjs";
 import { PROCESSING_VERSION, canRecoverQueuedOriginal, dueReviews, buildReviewState, classifyLead, radarDataset, processingOverview } from "./processing-state.mjs";
 
@@ -111,13 +113,14 @@ async function collect(previous = { tenders: [] }, previousRadar = { leads: [] }
   if (nenSource?.retryQueue) Object.assign(nenSource, removeRefreshedNenRetries(nenSource, refreshedNen));
   const queueOnly = (previousReview.tenders || []).filter((item) => {
     if (currentIds.has(item.id) || previous.tenders.some((row) => row.id === item.id)) return false;
-    if (item.deadline && new Date(item.deadline) <= now) return false;
-    return true;
+    if (item.source) return opportunityState(item, now)[0] === "current";
+    return now - new Date(item.firstQueuedAt || 0) <= 7 * DAY;
   });
   // Keep official Zakázky GOV summaries visible while their supporting documents
   // await editorial review. Their portal URLs are not NEN detail URLs.
   const carriedGov = queueOnly.filter((item) => item.source === "zakazky-gov" && item.url);
   const recoveryItems = queueOnly.filter((item) => {
+    if ((item.attempts || 0) >= 3) return false;
     // Only NEN has a detail reader for records that exist solely in the review queue.
     // Trying the GOV portal with that reader creates a false failure every day.
     if (!canRecoverQueuedOriginal(item)) return false;
@@ -148,23 +151,21 @@ async function collect(previous = { tenders: [] }, previousRadar = { leads: [] }
   const previousUnresolved = [
     ...previousRadar.leads.filter((lead) => lead.originStatus !== "resolved"),
     ...previous.tenders.filter((tender) => isAggregatorSource(tender.source) && tender.originStatus !== "resolved"),
-  ].filter((lead) => {
-    if (lead.deadline && new Date(lead.deadline) <= now) return false;
-    return new Date(lead.lastSeenAt || lead.firstSeenAt || 0) >= new Date(now.valueOf() - 45 * 86_400_000);
-  });
+  ].filter((lead) => !radarIsStale(lead, now));
   const leadMap = new Map();
   for (const lead of previousUnresolved) leadMap.set(`${lead.source}:${lead.sourceId}`, lead);
+  const radarById = new Map(previousRadar.leads.map((lead) => [`${lead.source}:${lead.sourceId}`, lead]));
   for (const lead of radar.rows.filter(Boolean)) {
     const key = `${lead.source}:${lead.sourceId}`;
-    const old = leadMap.get(key);
+    const old = radarById.get(key) || leadMap.get(key);
     const unchanged = old && old.processingVersion === PROCESSING_VERSION &&
       old.title === lead.title && old.summary === lead.summary && old.deadline === lead.deadline;
     leadMap.set(key, {
       ...lead,
       processingVersion: PROCESSING_VERSION,
-      firstSeenAt: leadMap.get(key)?.firstSeenAt || now.toISOString(),
+      firstSeenAt: old?.firstSeenAt || now.toISOString(),
       lastSeenAt: now.toISOString(),
-      lastOriginCheckAt: leadMap.get(key)?.lastOriginCheckAt || null,
+      lastOriginCheckAt: old?.lastOriginCheckAt || null,
       originCheckAttempts: unchanged ? old.originCheckAttempts || 0 : 0,
     });
   }
@@ -229,7 +230,7 @@ if (!fixturesMode) {
     try {
       const candidate = normalizeTender(row, now);
       if (!isCurrentReviewCandidate(candidate, now, PROJECT.historyDays, PROJECT.openNoDeadlineDays)) continue;
-      if (scoreTender(candidate, now, { preliminary: true }).score < PROJECT.minimumScore) continue;
+      if (!assessScope(candidate).eligible && scoreTender(candidate, now, { preliminary: true }).score < PROJECT.minimumScore) continue;
       if (!candidates.has(candidate.id) || (candidate.documents?.length || 0) > (candidates.get(candidate.id)?.documents?.length || 0)) {
         candidates.set(candidate.id, candidate);
       }
@@ -252,9 +253,9 @@ if (!fixturesMode) {
     results: reviewResult.results, sourceErrors, previous: previousReview, now });
 }
 const currentPrevious = { ...previous, tenders: previous.tenders.filter((row) => !supersededIds.has(row.id)) };
-const { dataset, invalidRows } = buildDataset({ rows: enrichedRows, sources, previous: currentPrevious, now, fixturesMode });
+const { dataset, invalidRows, evaluated } = buildDataset({ rows: enrichedRows, sources, previous: currentPrevious, now, fixturesMode });
 const radarState = radarDataset(pendingLeads, previousRadar, now);
-dataset.processing = processingOverview(reviewQueue, radarState, sources, dataset.tenders, now);
+dataset.processing = processingOverview(reviewQueue, radarState, sources, dataset.tenders, now, evaluated, previous.processing?.history);
 await mkdir("public/data", { recursive: true });
 await writeFile(OUTPUT, `${JSON.stringify(publicDataset(dataset), null, 2)}\n`);
 if (!fixturesMode) {
@@ -264,7 +265,7 @@ if (!fixturesMode) {
   await writeFile(REVIEW_QUEUE, `${JSON.stringify(reviewQueue, null, 2)}\n`);
 }
 console.log(`Uloženo ${dataset.tenders.length} relevantních zakázek (${dataset.stats.newThisRun} nových).`);
-if (!fixturesMode) console.log(`Podklady: ${reviewQueue.reviewedCount} přečteno, ${reviewQueue.pendingCount} čeká, ${reviewQueue.failedCount} chyb.`);
+if (!fixturesMode) console.log(`Podklady: ${reviewQueue.reviewedCount} přečteno, ${reviewQueue.pendingCount} technických opakování, ${reviewQueue.attentionCount} vyhodnocení s omezenými podklady.`);
 if (invalidRows.length) console.warn(`Přeskočeno ${invalidRows.length} neplatných položek: ${JSON.stringify(invalidRows.slice(0, 5))}`);
 for (const source of sources) {
   console.log(`${source.ok ? "✓" : "!"} ${source.id}: ${source.count || 0}${source.error ? ` — ${source.error}` : ""}`);

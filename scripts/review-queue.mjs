@@ -10,11 +10,9 @@ if (process.env.GITHUB_STEP_SUMMARY && !process.argv.includes("--check")) {
   const rows = (processing.items || []).map((item) =>
     `| ${clean(item.title)} | ${clean(item.status)} | ${clean(item.reason)} |`).join("\n");
   await appendFile(process.env.GITHUB_STEP_SUMMARY,
-    `## Zpracování zakázek\n\nPublikováno: ${dataset.tenders.length}. Čeká na automatický pokus: ${queue.pendingCount || 0}. Vyžaduje kontrolu: ${queue.attentionCount || 0}.\n\n| Zakázka | Stav | Důvod |\n|---|---|---|\n${rows}\n`);
+    `## Zpracování zakázek\n\nPublikováno: ${dataset.tenders.length}. Interní technická opakování: ${queue.pendingCount || 0}. Omezené podklady: ${queue.attentionCount || 0}.\n\n| Zakázka | Stav | Důvod |\n|---|---|---|\n${rows}\n`);
 }
-// Publish good results before surfacing exhausted automatic retries.
-const stuck = (queue.tenders || []).filter((item) => item.status === "needs-review" && item.attempts >= 3);
-if (process.argv.includes("--check") && stuck.length) {
-  console.error(`${stuck.length} zakázek vyčerpalo automatické pokusy. Důvody jsou v přehledu zpracování.`);
+if (process.argv.includes("--check") && (processing.items || []).length) {
+  console.error("Přehled obsahuje položky bez výsledku zpracování.");
   process.exitCode = 1;
 }

@@ -13,6 +13,9 @@ export function restoreNenRetries(source = {}, now = new Date()) {
   for (const entry of source.retryQueue || []) {
     const url = nenDetailUrl(entry.code);
     if (!url) continue;
+    const expires = new Date(entry.summary?.podaniLhuta || 0);
+    if (expires > new Date(0) && expires <= now) continue;
+    if (now - new Date(entry.firstFailedAt || now) > 7 * 86_400_000) continue;
     queue.set(entry.code, { ...entry, url });
   }
   // One-time migration of failures saved by the previous collector version.

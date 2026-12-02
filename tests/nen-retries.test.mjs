@@ -65,7 +65,7 @@ test("bounded retry batches retain unattempted addresses and prefer the oldest n
     fetchImpl: mockNen({ searchRows: [row(4)], failed: [row(1).kod], calls }) });
   assert.equal(first.retryQueue.length, 3);
   assert.equal(calls.filter((u) => u.includes("detail-zakazky")).length, 2);
-  assert.equal(selectNenRetries(restoreNenRetries(persisted(first)), 1)[0].code, row(2).kod);
+  assert.equal(selectNenRetries(restoreNenRetries(persisted(first), tomorrow), 1)[0].code, row(2).kod);
 });
 
 test("the same queued and searched address is fetched once per run", async () => {
@@ -89,9 +89,9 @@ test("processing overview exposes failed details independently of document revie
   const overview = processingOverview({ tenders: [], counts: {} }, { leads: [], counts: {} },
     [{ id: "nen", ok: true, warnings: [], retryQueue: [failed] }], [], now);
   assert.equal(overview.status, "attention");
-  assert.equal(overview.items[0].status, "retry");
-  assert.equal(overview.items[0].url, failed.url);
-  assert.match(overview.items[0].reason, /při dalším denním sběru/);
+  assert.deepEqual(overview.items, []);
+  assert.equal(overview.history[0].status, "unverified");
+  assert.equal(overview.history[0].url, failed.url);
 });
 
 test("a successful later profile refresh clears its retry, but a cached stale row does not", () => {

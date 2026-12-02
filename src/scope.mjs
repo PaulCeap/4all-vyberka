@@ -59,7 +59,7 @@ const PRODUCTION = [
   new RegExp(String.raw`\b${creativeAction}\b[^.!?;]{0,55}\b${productionOutput}\b`),
   new RegExp(String.raw`\b${genericAction}\b[^.!?;]{0,16}\b${productionOutput}\b`),
   /\bprodukcn\w* zajisten\w* (?:natacen\w*|focen\w*|fotografovan\w*|podcast\w*|film\w*|vide\w*)\b/,
-  /\b(?:videoprodukc\w*|podcastov\w* produkc\w*|audiovizualn\w* produkc\w*|audiovizualn\w* obsah\w*|fotografick\w* sluzb\w*|fotografovan\w*|focen\w*|videospot\w*|reklamn\w* spot\w*)\b/,
+  /\b(?:videoprodukc\w*|podcastov\w* produkc\w*|audiovizualn\w* produkc\w*|audiovizualn\w* obsah\w*|av obsah\w*|fotografick\w* sluzb\w*|fotografovan\w*|focen\w*|videospot\w*|reklamn\w* spot\w*)\b/,
   new RegExp(String.raw`\b${productionOutput}\b[^.!?;]{0,25}\b${creativeAction}\b`),
 ];
 

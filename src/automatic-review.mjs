@@ -2,21 +2,18 @@ import { spawn } from "node:child_process";
 import { assessScope } from "./scope.mjs";
 import { cleanText, searchable } from "./model.mjs";
 import { extractBudget } from "./assessment.mjs";
+import { opportunityState } from "./lifecycle.mjs";
+import { PROJECT } from "./config.mjs";
 import { REVIEW_VERSION } from "./document-review.mjs";
 
-const MAX_BATCH = 8;
+const REVIEW_CONCURRENCY = 4;
 const ADMIN = /cestne prohlasen|kryci list|osobni udaj|obchodni rejstrik|podpisove pravo|elektronick[a-z]* podpis|bankovni spojeni|zadavatel si vyhrazuje|je opravnen predlozit|rovnocenny doklad|referencni.{0,20}prostredi|nen-ref\.nipez/i;
 const PRICE = /(?:cen|hodnot).{0,90}\d[\d\s.,]*\s*(?:kc|eur|milion|mil\.)/i;
 const QUALIFICATION = /(?:minimalne|alespon|nejmene|pozadovan).{0,90}(?:referenc|vyznamn.{0,12}zakazk|obrat)/i;
 const EVALUATION = /(?:hodnotic.{0,20}kriter|vah.{0,20}kriter).{0,90}\d{1,3}\s*%/i;
 
-export function isCurrentReviewCandidate(tender, now, historyDays = 45, openNoDeadlineDays = 365) {
-  if (tender.status === "closed") return false;
-  if (tender.deadline) return new Date(tender.deadline) > now;
-  const published = new Date(tender.publishedAt || tender.firstSeenAt || 0);
-  const allowedDays = tender.status === "open" ? openNoDeadlineDays : historyDays;
-  return Number.isFinite(published.valueOf()) &&
-    published <= now && published >= new Date(now.valueOf() - allowedDays * 86_400_000);
+export function isCurrentReviewCandidate(tender, now, historyDays = PROJECT.historyDays, openNoDeadlineDays = PROJECT.openNoDeadlineDays) {
+  return opportunityState(tender, now, { ...PROJECT, historyDays, openNoDeadlineDays })[0] === "current";
 }
 
 export function buildExtractiveNote(tender, extracted, now = new Date()) {
@@ -55,7 +52,7 @@ export function buildExtractiveNote(tender, extracted, now = new Date()) {
     selected.push(choice);
     if (selected.length === 4) break;
   }
-  if (!selected.some((choice) => choice.service)) return null;
+  if (!selected.length) return null;
   const subject = selected.find((choice) => choice.service);
   const budget = extractBudget(extracted);
   return {
@@ -63,10 +60,14 @@ export function buildExtractiveNote(tender, extracted, now = new Date()) {
     documentSnapshot: extracted.filter((item) => item.text).map((item) => item.url).sort(),
     method: "automatic-extraction",
     reviewVersion: REVIEW_VERSION,
-    summary: subject.text,
+    summary: subject?.text || tender.summary,
     facts: selected.map(({ text, url, kind }) => ({ text, url, kind })),
     ...(budget || {}),
   };
+}
+
+function isPermanentDocumentError(message) {
+  return /starý DOC\/RTF|nemá dost strojově|nepodporovaný formát|velikostní limit|HTTP Error (401|403|404|410)\b/i.test(message || "");
 }
 
 function extractDocuments(tender) {
@@ -94,28 +95,37 @@ function extractDocuments(tender) {
   });
 }
 
-export async function reviewPendingDocuments(pending, candidates, now = new Date(), { extract = extractDocuments, limit = MAX_BATCH } = {}) {
+export async function reviewPendingDocuments(pending, candidates, now = new Date(), { extract = extractDocuments } = {}) {
   const byId = new Map(candidates.map((candidate) => [candidate.id, candidate]));
   const results = [];
   const notes = {};
-  for (const item of pending.slice(0, limit)) {
+  async function review(item) {
     try {
       const extracted = await extract(item);
       const candidate = byId.get(item.id);
       const note = buildExtractiveNote(candidate, extracted.documents || [], now);
       const failed = (extracted.documents || []).filter((document) => !document.text);
       const warnings = failed.map((document) => `${document.name || document.url}: ${document.error || "Nelze přečíst"}`);
-      if (!note) throw new Error(failed.length ? warnings.join("; ") : "Z přečtených podkladů se nepodařilo potvrdit předmět služby; vyžaduje věcnou kontrolu.");
+      if (!note) {
+        const warning = warnings.join("; ").slice(0, 350);
+        results.push({ id: item.id, status: failed.length ? "failed" : "insufficient",
+          error: warning || "Čitelné podklady nedokládají poptávanou službu ani další rozhodující údaje.",
+          permanent: !failed.length || failed.every((d) => isPermanentDocumentError(d.error)) });
+        return;
+      }
       // Keep sourced facts from readable documents, but never label an
       // incomplete set as completely reviewed or remove its retry.
       notes[item.id] = { ...note, documentSnapshot: item.documents.map((d) => d.url).sort(),
         complete: failed.length === 0, warnings };
       results.push({ id: item.id, status: failed.length ? "partial" : "reviewed", facts: note.facts.length,
-        error: warnings.length ? warnings.join("; ").slice(0, 350) : null });
+        error: warnings.length ? warnings.join("; ").slice(0, 350) : null,
+        permanent: failed.length > 0 && failed.every((d) => isPermanentDocumentError(d.error)) });
     } catch (error) {
       results.push({ id: item.id, status: "failed", error: String(error.message || error).slice(0, 350) });
     }
   }
-  for (const item of pending.slice(limit)) results.push({ id: item.id, status: "next-run" });
+  for (let i = 0; i < pending.length; i += REVIEW_CONCURRENCY) {
+    await Promise.all(pending.slice(i, i + REVIEW_CONCURRENCY).map(review));
+  }
   return { notes, results };
 }

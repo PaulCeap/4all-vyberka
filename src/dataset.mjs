@@ -1,7 +1,8 @@
 import { PROJECT } from "./config.mjs";
 import { deduplicateTenders } from "./deduplicate.mjs";
 import { normalizeTender, validateDataset } from "./model.mjs";
-import { scoreTender } from "./scoring.mjs";
+import { assessAgencyFit } from "./agency-fit.mjs";
+import { opportunityState } from "./lifecycle.mjs";
 import { isAggregatorSource, sourceFromOfficialUrl } from "./origin-resolver.mjs";
 import { assessOpportunity } from "./assessment.mjs";
 
@@ -38,19 +39,13 @@ export function buildDataset({ rows, sources, previous, now, fixturesMode = fals
       (sourceFromOfficialUrl(tender.url) && !/^(neuveden|zadavatel z)/i.test(tender.buyer || "")))
     .filter((tender) => !currentKeys.has(tender.id))
     .map((tender) => normalizeTender(tender, now));
-  const tenders = deduplicateTenders([...previousNormalized, ...normalized])
-    .map((tender) => ({ ...tender, relevance: scoreTender(tender, now) }))
+  const evaluated = deduplicateTenders([...previousNormalized, ...normalized]).map((tender) => ({
+    ...tender,
+    relevance: assessAgencyFit(tender, now),
+  }));
+  const tenders = evaluated
     .filter((tender) => tender.relevance.score >= project.minimumScore)
-    .filter((tender) => {
-      if (tender.status === "closed") return false;
-      // NEN's "unfinished" procedure does not prove new suppliers can still apply.
-      if (tender.source === "nen" && !tender.deadline) return false;
-      if (tender.deadline) return new Date(tender.deadline).valueOf() > now.valueOf();
-      const historyDays = tender.opportunityType === "market-signal" ? project.signalHistoryDays :
-        tender.status === "open" ? project.openNoDeadlineDays : project.historyDays;
-      const itemCutoff = now.valueOf() - historyDays * 86_400_000;
-      return new Date(tender.publishedAt || tender.firstSeenAt).valueOf() >= itemCutoff;
-    })
+    .filter((tender) => opportunityState(tender, now, project)[0] === "current")
     .sort((a, b) => b.relevance.score - a.relevance.score || String(a.deadline).localeCompare(String(b.deadline)))
     .slice(0, 400)
     .map((tender) => ({ ...tender, assessment: assessOpportunity(tender) }));
@@ -76,5 +71,5 @@ export function buildDataset({ rows, sources, previous, now, fixturesMode = fals
   };
 
   validateDataset(dataset);
-  return { dataset, invalidRows };
+  return { dataset, invalidRows, evaluated };
 }

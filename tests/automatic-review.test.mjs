@@ -17,7 +17,7 @@ test("fronta vyloučí uzavřené, prošlé a staré zakázky bez termínu", () 
   assert.equal(isCurrentReviewCandidate({ ...candidate, status: "closed" }, now), false);
   assert.equal(isCurrentReviewCandidate({ ...candidate, deadline: "2026-10-17T10:00:00Z" }, now), false);
   assert.equal(isCurrentReviewCandidate({ ...candidate, deadline: null, publishedAt: "2021-10-18T10:00:00Z" }, now), false);
-  assert.equal(isCurrentReviewCandidate({ ...candidate, deadline: null, publishedAt: "2026-03-04T10:00:00Z" }, now), true);
+  assert.equal(isCurrentReviewCandidate({ ...candidate, deadline: null, publishedAt: "2026-03-04T10:00:00Z" }, now), false);
   assert.equal(isCurrentReviewCandidate({ ...candidate, status: "unknown", deadline: null, publishedAt: "2026-03-04T10:00:00Z" }, now), false);
 });
 

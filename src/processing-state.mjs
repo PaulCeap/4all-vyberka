@@ -2,8 +2,9 @@ import { createHash } from "node:crypto";
 import { reviewSnapshot } from "./document-review.mjs";
 import { scoreTender } from "./scoring.mjs";
 import { normalizeTender } from "./model.mjs";
+import { opportunityState, radarIsStale } from "./lifecycle.mjs";
 
-export const PROCESSING_VERSION = "2026-10-24-2";
+export const PROCESSING_VERSION = "2026-12-02-1";
 const timestamp = (now) => now.toISOString();
 const later = (now, hours) => new Date(now.valueOf() + hours * 3600_000).toISOString();
 const key = (row) => row.id || `${row.source}:${row.sourceId}`;
@@ -43,24 +44,24 @@ export function buildReviewState({ candidates, remaining, results, sourceErrors 
     let attempts = same ? saved.attempts || 0 : 0;
     let status = "reviewed", error = null, nextAttemptAt = null;
     let lastAttemptAt = same ? saved.lastAttemptAt || null : null;
-    if (outstanding.has(id) || sourceError) {
-      if (result && result.status !== "next-run" || sourceError) { attempts += 1; lastAttemptAt = timestamp(now); }
-      error = [result?.error, sourceError?.error].filter(Boolean).join("; ") || (same ? saved.error : null);
-      if (error) {
-        status = attempts >= 3 ? "needs-review" : "retry";
-        nextAttemptAt = status === "retry" ? later(now, Math.min(24, 2 ** attempts)) : null;
-        if (!result && !sourceError && same) nextAttemptAt = saved.nextAttemptAt;
-      } else status = "pending";
-    } else if (current.has(id) && !reviewSnapshot(candidate.documents).length && !candidate.factsReviewedAt) {
+    if (!current.has(id) && !sourceError) {
+      [status, error] = candidate.source ? opportunityState(candidate, now) : ["inactive", null];
+      if (status === "current") [status, error] = ["inactive", "Zdroj zakázku v aktuálním sběru nepotvrdil."];
+    } else if (outstanding.has(id) || sourceError || result?.permanent) {
+      if (result || sourceError) {
+        attempts += 1;
+        lastAttemptAt = timestamp(now);
+      }
+      error = [result?.error, sourceError?.error].filter(Boolean).join("; ") ||
+        (same ? saved.error : null) || "Rozsah dostupných podkladů je omezený.";
+      status = result?.permanent || attempts >= 3 || same && saved.status === "needs-review" ? "needs-review" : "retry";
+      if (status === "retry") nextAttemptAt = !result && !sourceError && same
+        ? saved.nextAttemptAt : later(now, Math.min(24, 2 ** attempts));
+    } else if (!reviewSnapshot(candidate.documents).length && !candidate.factsReviewedAt) {
       status = "needs-review";
-      error = "Zdroj nemá dostupné rozpoznané věcné přílohy. Posouzení vychází jen z popisu zadání.";
-      // A missing attachment is an editorial review state, not an exhausted
-      // network retry. Clear stale counts from earlier failed detail requests.
+      error = "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné.";
       attempts = 0;
       lastAttemptAt = null;
-    } else if (!current.has(id)) {
-      status = candidate.deadline && new Date(candidate.deadline) <= now ? "expired" : "inactive";
-      error = status === "inactive" ? "Zakázka není v aktuálním seznamu kandidátů; předchozí stav zůstal uložený." : null;
     }
     entries.push({ ...candidate, id, signature: sig, status, error, attempts,
       firstQueuedAt: saved.firstQueuedAt || timestamp(now), lastAttemptAt, nextAttemptAt,
@@ -75,10 +76,8 @@ export function buildReviewState({ candidates, remaining, results, sourceErrors 
 
 export function classifyLead(lead, now) {
   if (lead.originStatus === "resolved") return { ...lead, processingStatus: "resolved", processingReason: "Spojeno s ověřeným originálem." };
-  if (lead.deadline && new Date(lead.deadline) <= now) return { ...lead, processingStatus: "expired", processingReason: "Lhůta již uplynula." };
-  if (new Date(lead.lastSeenAt || lead.firstSeenAt || 0) < new Date(now.valueOf() - 45 * 86400_000)) {
-    return { ...lead, processingStatus: "expired", processingReason: "Zdroj tip více než 45 dní nepotvrdil." };
-  }
+  if (radarIsStale(lead, now)) return { ...lead, processingStatus: "expired",
+    processingReason: "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní." };
   let score = 0;
   try { score = scoreTender(normalizeTender(lead, now), now, { preliminary: true }).score; } catch { /* invalid tip */ }
   if (score < 42) return { ...lead, preliminaryScore: score, processingStatus: "rejected", processingReason: "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel." };
@@ -97,27 +96,42 @@ export function radarDataset(leads, previous, now) {
   return { updatedAt: timestamp(now), counts, leads: classified };
 }
 
-export function processingOverview(review, radar, sources, published, now) {
-  const sourceRetries = sources.flatMap((source) => (source.retryQueue || []).map((entry) => ({
-    id: `${source.id}:${entry.code}`, title: entry.title, status: "retry", url: entry.url,
-    attempts: entry.attempts, published: published.some((t) => t.id === `${source.id}:${entry.code}`),
-    reason: `Detail zdroje je nedostupný. Adresa je uložená a zkusí se znovu při dalším denním sběru (${entry.attempts} neúspěšných běhů). ${entry.error}`,
-  })));
-  const issues = review.tenders.filter((r) => ["pending", "retry", "needs-review"].includes(r.status)).map((r) => ({
-    id: r.id, title: r.title, status: r.status, reason: r.error || "Čeká na přečtení podkladů.",
-    url: r.url || null, nextAttemptAt: r.nextAttemptAt, attempts: r.attempts,
-    published: published.some((t) => t.id === r.id),
-  }));
-  const tips = radar.leads.filter((r) => ["pending", "needs-verification"].includes(r.processingStatus)).map((r) => ({
-    id: key(r), title: r.title, status: r.processingStatus, reason: r.processingReason,
-    url: r.url, attempts: r.originCheckAttempts || 0, published: false,
-  }));
-  return { updatedAt: timestamp(now), status: issues.length || tips.length || sourceRetries.length || sources.some((s) => !s.ok || s.warnings?.length) ? "attention" : "ok",
+export function processingOverview(review, radar, sources, published, now, evaluated = [], previousHistory = []) {
+  const active = new Set(published.map((row) => row.id));
+  const assessed = new Map(evaluated.map((row) => [row.id, row]));
+  const archive = new Map(previousHistory.filter((row) => row.id && !active.has(row.id))
+    .reverse().map((row) => [row.id, row]));
+  for (const row of review.tenders) {
+    if (active.has(row.id)) continue;
+    const candidate = assessed.get(row.id);
+    const [life, reason] = opportunityState(row, now);
+    archive.set(row.id, {
+      id: row.id, title: row.title, url: row.url, deadline: row.deadline,
+      status: life !== "current" ? life : candidate?.relevance.score < 42 ? "rejected" : "limited",
+      reason: life !== "current" ? reason : candidate?.relevance.reasons[0] || row.error ||
+        "Z dostupných podkladů se nepodařilo ověřit aktuální příležitost.",
+    });
+  }
+  for (const row of radar.leads) {
+    archive.set(key(row), {
+      id: key(row), title: row.title, url: row.url, deadline: row.deadline,
+      status: row.processingStatus === "pending" || row.processingStatus === "needs-verification"
+        ? "unverified" : row.processingStatus,
+      reason: row.processingStatus === "pending" ? "Původní zadání se zatím nepodařilo ověřit." : row.processingReason,
+    });
+  }
+  for (const source of sources) for (const entry of source.retryQueue || []) {
+    const id = `${source.id}:${entry.code}`;
+    if (active.has(id)) continue;
+    archive.set(id, { id, title: entry.title, url: entry.url, status: "unverified",
+      reason: `Zdroj neposkytl detail (${entry.attempts} pokusů). ${entry.error}` });
+  }
+  return { updatedAt: timestamp(now),
+    status: sources.some((source) => !source.ok || source.warnings?.length || source.retryQueue?.length) ? "attention" : "ok",
     reviews: review.counts || {}, radar: radar.counts || {},
     sources: sources.filter((s) => !s.ok || s.warnings?.length).map((s) => ({ id: s.id,
       error: s.error || `${s.warnings.length} dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány.` })),
-    items: [...issues, ...sourceRetries, ...tips],
-    history: radar.leads.filter((r) => ["rejected", "expired", "resolved"].includes(r.processingStatus)).map((r) => ({
-      id: key(r), title: r.title, status: r.processingStatus, reason: r.processingReason, url: r.url,
-    })) };
+    items: [],
+    history: [...archive.values()].reverse().slice(0, 1000),
+  };
 }

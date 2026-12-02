@@ -19,6 +19,8 @@ function mergeTender(primary, secondary) {
     documents: (primary.documents?.length ? primary.documents : secondary.documents) || [],
     verifiedFacts: reviewed?.verifiedFacts || [],
     factsReviewedAt: reviewed?.factsReviewedAt || null,
+    reviewComplete: reviewed?.reviewComplete ?? primary.reviewComplete,
+    reviewWarnings: reviewed?.reviewWarnings || primary.reviewWarnings || [],
     deadline: deadlineSource.deadline || null,
     deadlineTimeKnown: Boolean(deadlineSource.deadlineTimeKnown),
     publishedAt: primary.publishedAt || secondary.publishedAt,

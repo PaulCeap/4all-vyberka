@@ -19,12 +19,26 @@ const FIELDS = [
     "contract-nature", "procedure-type",
 ];
 
+function noticeDate(value) {
+  // TED returns xs:date values such as 2026-11-23+01:00.
+  return String(value || "").match(/^\d{4}-\d{2}-\d{2}/)?.[0] || null;
+}
+
 function deadlineFromNotice(row) {
-  const date = (row["deadline-receipt-tender-date-lot"] || []).filter(Boolean).sort()[0];
-  const time = (row["deadline-receipt-tender-time-lot"] || []).filter(Boolean).sort()[0];
-  if (!date) return null;
-  if (!time) return date;
-  return `${date.slice(0, 10)}T${time}`;
+  const dates = row["deadline-receipt-tender-date-lot"] || [];
+  const times = row["deadline-receipt-tender-time-lot"] || [];
+  const deadlines = dates.flatMap((raw, index) => {
+    const date = noticeDate(raw);
+    if (!date) return [];
+    const offset = String(raw).slice(10);
+    const time = dates.length === times.length ? times[index] : null;
+    const value = time
+      ? `${date}T${time}${/[Z+-]/.test(time) ? "" : offset || "Z"}`
+      : `${date}T23:59:59${offset || "Z"}`;
+    const parsed = new Date(value);
+    return Number.isFinite(parsed.valueOf()) ? [parsed.toISOString()] : [];
+  });
+  return deadlines.sort()[0] || null;
 }
 
 export function parseTedNotice(row) {
@@ -40,10 +54,11 @@ export function parseTedNotice(row) {
     summary: [...new Set(descriptions)].join(" "),
     country: "CZ",
     region: "Česko",
-    publishedAt: row["publication-date"],
+    publishedAt: noticeDate(row["publication-date"]),
+    documents: row.links?.pdf?.CES === `https://ted.europa.eu/cs/notice/${row["publication-number"]}/pdf`
+      ? [{ name: "Zadávací oznámení TED.pdf", url: row.links.pdf.CES }] : [],
     deadline,
-    deadlineTimeKnown: Boolean((row["deadline-receipt-tender-time-lot"] || []).length ||
-      /T\d{2}:\d{2}/.test(String(deadline || ""))),
+    deadlineTimeKnown: Boolean((row["deadline-receipt-tender-time-lot"] || []).length),
     value: Number.isFinite(value) && value > 0
       ? { amount: value, currency: row["estimated-value-cur-proc"] || "CZK" }
       : null,

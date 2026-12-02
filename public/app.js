@@ -59,7 +59,7 @@ const sourceLabel = (source) => ({
   "official-profile": "Profil zadavatele", "official-web": "Web zadavatele",
 }[source] || source);
 const processingLabel = (status) => ({ pending: "Čeká na zpracování", retry: "Automaticky zopakujeme",
-  "needs-review": "Vyžaduje kontrolu", "needs-verification": "Doplnit původní zadání",
+  "needs-review": "Vyžaduje kontrolu", "unverified": "Neověřený tip", limited: "Omezené podklady", inactive: "Mimo aktivní přehled", "needs-verification": "Doplnit původní zadání",
   rejected: "Vyřazeno", expired: "Po termínu / zastaralé", resolved: "Originál ověřen" }[status] || "Ke kontrole");
 function processingRows(items = []) {
   return items.map((item) => `<div class="processing-item"><strong>${escapeHtml(item.title)}</strong>
@@ -71,10 +71,10 @@ function renderProcessing(processing) {
   const panel = $("#processing");
   if (!processing || !panel) return;
   panel.hidden = false;
-  panel.innerHTML = `<summary>Zpracování zdrojů · ${(processing.items || []).length} k dořešení · ${(processing.history || []).length} uzavřených tipů</summary>
-    <p>Ověřené zakázky jsou níže. Zde vidíte další pokusy, chybějící podklady a důvody vyřazení. Opakování proběhne při nejbližším denním sběru po uvedeném čase.</p>
+  panel.innerHTML = `<summary>Zpracování zdrojů · ${(processing.history || []).length} tipů v historii</summary>
+    <p>Historie uchovává stav a důvod, proč se tip nezobrazuje mezi aktivními zakázkami.</p>
     ${(processing.sources || []).map((item) => `<p>${escapeHtml(item.id)}: ${escapeHtml(item.error)}</p>`).join("")}
-    <div class="processing-items">${processingRows(processing.items) || "Žádné nevyřízené položky."}</div>
+    <div class="processing-items">${processingRows(processing.items)}</div>
     <details><summary>Vyřízené a vyřazené tipy</summary><div class="processing-items">${processingRows(processing.history)}</div></details>`;
 }
 const typeLabel = (type) => ({

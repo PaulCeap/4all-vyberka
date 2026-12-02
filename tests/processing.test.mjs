@@ -159,9 +159,16 @@ test("dočasné chyby se opakují, chybné oprávnění se neopakuje", async () 
   assert.equal(calls, 1);
 });
 
-test("upozornění rozlišuje aktualizaci zveřejněné zakázky", () => {
+test("technický problém přílohy nevytvoří druhou kartu zveřejněné zakázky", () => {
   const state = buildReviewState({ candidates: [row], remaining: pendingDocumentReviews([row]),
     results: [{ id: row.id, status: "failed", error: "503" }], now });
   const overview = processingOverview(state, { leads: [], counts: {} }, [], [row], now);
-  assert.equal(overview.items[0].published, true);
+  assert.deepEqual(overview.items, []);
+  assert.deepEqual(overview.history, []);
+});
+
+test("opakovaný výskyt v agregátoru neomladí starou položku bez lhůty", () => {
+  const lead = { ...row, source: "poptavej", deadline: null, publishedAt: "2026-09-10",
+    firstSeenAt: "2026-09-10", lastSeenAt: now.toISOString(), originStatus: "unresolved" };
+  assert.equal(classifyLead(lead, now).processingStatus, "expired");
 });
