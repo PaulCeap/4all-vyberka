@@ -47,6 +47,7 @@ jobs:
           git commit -m "data: denní aktualizace zakázek"
           git push
       - name: Upozornit e-mailem na nové příležitosti
+        if: github.event_name == 'schedule'
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           ALERT_EMAILS: ${{ secrets.ALERT_EMAILS }}
