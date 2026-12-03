@@ -11,13 +11,15 @@ import unicodedata
 import urllib.error
 import urllib.request
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlparse
 from xml.etree import ElementTree
 
 MAX_DOWNLOAD = 16 * 1024 * 1024
 MAX_MEMBER = 8 * 1024 * 1024
-MAX_TEXT = 75_000
+MAX_TEXT = 180_000
+MAX_DOCUMENTS = 8
 USER_AGENT = "4ALL-vyberka/1.0 (hello@4all.cz)"
 
 
@@ -94,6 +96,7 @@ def xlsx_text(archive):
         strings = [''.join(node.itertext()) for node in xml('xl/sharedStrings.xml').iter(ns + 'si')]
     lines = []
     sheets = sorted(n for n in archive.namelist() if re.fullmatch(r'xl/worksheets/sheet\d+\.xml', n))[:12]
+    total = 0
     for sheet in sheets:
         for row in xml(sheet).iter(ns + 'row'):
             cells = []
@@ -107,8 +110,8 @@ def xlsx_text(archive):
                     cells.append(value)
             if cells:
                 lines.append(' | '.join(cells))
-            if sum(map(len, lines)) > MAX_TEXT:
-                return '\n'.join(lines)[:MAX_TEXT]
+            if total > MAX_TEXT + 1:
+                return '\n'.join(lines)[:MAX_TEXT + 1]
     return '\n'.join(lines)
 
 
@@ -146,22 +149,28 @@ def extract(payload, depth=0):
     raise ValueError('Nepodporovaný formát přílohy.')
 
 
+def read_document(document):
+    result = {"name": str(document.get("name", "")), "url": str(document.get("url", ""))}
+    try:
+        text = extract(read_url(result["url"]))
+        text = re.sub(r"[ \t]+", " ", text).replace("\r", "\n")
+        text = re.sub(r"\n{3,}", "\n\n", text).strip()
+        if len(text) < 80:
+            raise ValueError("Dokument nemá dost strojově čitelného textu.")
+        result["text"] = text[:MAX_TEXT]
+        if len(text) > MAX_TEXT:
+            result["truncated"] = True
+    except (OSError, ValueError, urllib.error.URLError, zipfile.BadZipFile,
+            subprocess.TimeoutExpired, ElementTree.ParseError) as error:
+        result["error"] = str(error)[:180]
+    return result
+
+
 def main():
     tender = json.load(sys.stdin)
-    results = []
-    for document in tender.get("documents", [])[:3]:
-        result = {"name": str(document.get("name", "")), "url": str(document.get("url", ""))}
-        try:
-            text = extract(read_url(result["url"]))
-            text = re.sub(r"[ \t]+", " ", text).replace("\r", "\n")
-            text = re.sub(r"\n{3,}", "\n\n", text).strip()
-            if len(text) < 80:
-                raise ValueError("Dokument nemá dost strojově čitelného textu.")
-            result["text"] = text[:MAX_TEXT]
-        except (OSError, ValueError, urllib.error.URLError, zipfile.BadZipFile,
-                subprocess.TimeoutExpired) as error:
-            result["error"] = str(error)[:180]
-        results.append(result)
+    # A slow download should not block all the other attachments of this tender.
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results = list(pool.map(read_document, tender.get("documents", [])[:MAX_DOCUMENTS]))
     print(json.dumps({"documents": results}, ensure_ascii=False))
 
 

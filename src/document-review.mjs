@@ -1,5 +1,6 @@
 import { searchable } from "./model.mjs";
-export const REVIEW_VERSION = "2026-12-02-1";
+export const REVIEW_VERSION = "2026-12-03-1";
+const DOCUMENT_LIMIT = 8;
 
 function reviewPriority(document) {
   const name = searchable(document.name).replace(/[_-]+/g, " ");
@@ -25,7 +26,7 @@ function documentKey(document) {
     .replace(/\s+/g, " ").trim();
 }
 
-export function reviewDocuments(documents = [], limit = 3) {
+export function reviewDocuments(documents = [], limit = DOCUMENT_LIMIT) {
   const ranked = documents
     .map((document, index) => ({ document, index, priority: reviewPriority(document) }))
     .filter(({ priority }) => priority >= 0)

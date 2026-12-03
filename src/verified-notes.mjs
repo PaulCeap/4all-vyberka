@@ -35,6 +35,7 @@ export function attachVerifiedNotes(rows, notes = {}) {
       factsReviewedAt: note.reviewedAt,
       reviewComplete: note.complete !== false,
       reviewWarnings: note.warnings || [],
+      reviewCoverage: note.coverage || null,
     };
   });
 }

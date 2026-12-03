@@ -3,6 +3,13 @@ import { searchable } from "./model.mjs";
 
 export const DAY = 86_400_000;
 export const RADAR_DAYS = 7;
+export const HISTORY_RETENTION_DAYS = 30;
+
+export function retainHistory(date, now) {
+  const age = now - new Date(date || 0);
+  return Number.isFinite(age) && age < HISTORY_RETENTION_DAYS * DAY;
+}
+
 
 export function opportunityState(row, now, project = PROJECT) {
   if (row.status === "closed") return ["expired", "Zdroj oznámil ukončení nebo zrušení."];

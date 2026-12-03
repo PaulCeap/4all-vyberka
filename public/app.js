@@ -74,13 +74,11 @@ function processingRows(items = []) {
 }
 function renderProcessing(processing) {
   const panel = $("#processing");
-  if (!processing || !panel) return;
+  if (!processing || !panel || !processing.sources?.length && !processing.items?.length) return;
   panel.hidden = false;
-  panel.innerHTML = `<summary>Zpracování zdrojů · ${(processing.history || []).length} tipů v historii</summary>
-    <p>Historie uchovává stav a důvod, proč se tip nezobrazuje mezi aktivními zakázkami.</p>
+  panel.innerHTML = `<summary>Stav zdrojů</summary>
     ${(processing.sources || []).map((item) => `<p>${escapeHtml(item.id)}: ${escapeHtml(item.error)}</p>`).join("")}
-    <div class="processing-items">${processingRows(processing.items)}</div>
-    <details><summary>Vyřízené a vyřazené tipy</summary><div class="processing-items">${processingRows(processing.history)}</div></details>`;
+    <div class="processing-items">${processingRows(processing.items)}</div>`;
 }
 const typeLabel = (type) => ({
   "public-tender": "Veřejná zakázka", "commercial-demand": "Poptávka", "market-signal": "Komerční tendr",

@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { reviewSnapshot } from "./document-review.mjs";
 import { scoreTender } from "./scoring.mjs";
 import { normalizeTender } from "./model.mjs";
-import { opportunityState, radarIsStale } from "./lifecycle.mjs";
+import { opportunityState, radarIsStale, retainHistory, DAY, RADAR_DAYS } from "./lifecycle.mjs";
 
 export const PROCESSING_VERSION = "2026-12-02-1";
 const timestamp = (now) => now.toISOString();
@@ -63,9 +63,16 @@ export function buildReviewState({ candidates, remaining, results, sourceErrors 
       attempts = 0;
       lastAttemptAt = null;
     }
-    entries.push({ ...candidate, id, signature: sig, status, error, attempts,
+    const archived = ["expired", "inactive"].includes(status);
+    const deadline = new Date(candidate.deadline || 0);
+    const lastKnown = candidate.lastSeenAt || candidate.firstQueuedAt || saved.updatedAt || timestamp(now);
+    const archivedAt = archived ? saved.archivedAt ||
+      (deadline.valueOf() > 0 && deadline <= now ? deadline.toISOString() : lastKnown) : null;
+    if (archived && !retainHistory(archivedAt, now)) continue;
+    entries.push({ ...candidate, id, signature: sig, status, error, attempts, archivedAt,
       firstQueuedAt: saved.firstQueuedAt || timestamp(now), lastAttemptAt, nextAttemptAt,
       updatedAt: timestamp(now), documents: candidate.documents || outstanding.get(id)?.documents || [] });
+
   }
   const counts = Object.fromEntries(["pending", "retry", "needs-review", "reviewed", "expired", "inactive"].map((s) => [s, entries.filter((item) => item.status === s).length]));
   return { updatedAt: timestamp(now), counts, reviewedCount: results.filter((r) => r.status === "reviewed").length,
@@ -91,7 +98,16 @@ export function classifyLead(lead, now) {
 export function radarDataset(leads, previous, now) {
   const all = new Map((previous.leads || []).map((row) => [key(row), row]));
   for (const row of leads) all.set(key(row), row);
-  const classified = [...all.values()].map((lead) => classifyLead(lead, now));
+  const classified = [...all.values()].flatMap((lead) => {
+    const classified = classifyLead(lead, now);
+    const base = new Date(lead.publishedAt || lead.firstSeenAt || 0);
+    const deadline = new Date(lead.deadline || 0);
+    const archiveDate = classified.processingStatus === "expired" && deadline > new Date(0) && deadline <= now
+      ? deadline : classified.processingStatus === "expired" && Number.isFinite(base.valueOf())
+        ? new Date(base.valueOf() + RADAR_DAYS * DAY) : base;
+    if (classified.processingStatus !== "pending" && !retainHistory(archiveDate, now)) return [];
+    return [{ ...classified, archivedAt: Number.isFinite(archiveDate.valueOf()) ? archiveDate.toISOString() : null }];
+  });
   const counts = Object.fromEntries(["pending", "resolved", "rejected", "expired", "needs-verification"].map((s) => [s, classified.filter((item) => item.processingStatus === s).length]));
   return { updatedAt: timestamp(now), counts, leads: classified };
 }
@@ -99,14 +115,17 @@ export function radarDataset(leads, previous, now) {
 export function processingOverview(review, radar, sources, published, now, evaluated = [], previousHistory = []) {
   const active = new Set(published.map((row) => row.id));
   const assessed = new Map(evaluated.map((row) => [row.id, row]));
-  const archive = new Map(previousHistory.filter((row) => row.id && !active.has(row.id))
+  const archive = new Map(previousHistory.filter((row) => row.id && !active.has(row.id) && retainHistory(row.archivedAt || row.deadline, now))
     .reverse().map((row) => [row.id, row]));
   for (const row of review.tenders) {
     if (active.has(row.id)) continue;
     const candidate = assessed.get(row.id);
     const [life, reason] = opportunityState(row, now);
+    const archivedAt = row.archivedAt || previousHistory.find((old) => old.id === row.id)?.archivedAt ||
+      row.firstQueuedAt || timestamp(now);
+    if (!retainHistory(archivedAt, now)) continue;
     archive.set(row.id, {
-      id: row.id, title: row.title, url: row.url, deadline: row.deadline,
+      id: row.id, title: row.title, url: row.url, deadline: row.deadline, archivedAt,
       status: life !== "current" ? life : candidate?.relevance.score < 42 ? "rejected" : "limited",
       reason: life !== "current" ? reason : candidate?.relevance.reasons[0] || row.error ||
         "Z dostupných podkladů se nepodařilo ověřit aktuální příležitost.",
@@ -114,7 +133,7 @@ export function processingOverview(review, radar, sources, published, now, evalu
   }
   for (const row of radar.leads) {
     archive.set(key(row), {
-      id: key(row), title: row.title, url: row.url, deadline: row.deadline,
+      id: key(row), title: row.title, url: row.url, deadline: row.deadline, archivedAt: row.archivedAt,
       status: row.processingStatus === "pending" || row.processingStatus === "needs-verification"
         ? "unverified" : row.processingStatus,
       reason: row.processingStatus === "pending" ? "Původní zadání se zatím nepodařilo ověřit." : row.processingReason,
@@ -124,6 +143,7 @@ export function processingOverview(review, radar, sources, published, now, evalu
     const id = `${source.id}:${entry.code}`;
     if (active.has(id)) continue;
     archive.set(id, { id, title: entry.title, url: entry.url, status: "unverified",
+      archivedAt: entry.firstFailedAt || timestamp(now),
       reason: `Zdroj neposkytl detail (${entry.attempts} pokusů). ${entry.error}` });
   }
   return { updatedAt: timestamp(now),
@@ -132,6 +152,6 @@ export function processingOverview(review, radar, sources, published, now, evalu
     sources: sources.filter((s) => !s.ok || s.warnings?.length).map((s) => ({ id: s.id,
       error: s.error || `${s.warnings.length} dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány.` })),
     items: [],
-    history: [...archive.values()].reverse().slice(0, 1000),
+    history: [...archive.values()].sort((a, b) => String(b.archivedAt).localeCompare(String(a.archivedAt))),
   };
 }

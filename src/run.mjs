@@ -21,7 +21,7 @@ import { normalizeTender } from "./model.mjs";
 import { scoreTender } from "./scoring.mjs";
 import { assessScope } from "./scope.mjs";
 import { PROJECT } from "./config.mjs";
-import { opportunityState, radarIsStale, DAY } from "./lifecycle.mjs";
+import { opportunityState, radarIsStale, retainHistory, DAY } from "./lifecycle.mjs";
 import { removeRefreshedNenRetries } from "./nen-retries.mjs";
 import { PROCESSING_VERSION, canRecoverQueuedOriginal, dueReviews, buildReviewState, classifyLead, radarDataset, processingOverview } from "./processing-state.mjs";
 
@@ -156,6 +156,8 @@ async function collect(previous = { tenders: [] }, previousRadar = { leads: [] }
   for (const lead of previousUnresolved) leadMap.set(`${lead.source}:${lead.sourceId}`, lead);
   const radarById = new Map(previousRadar.leads.map((lead) => [`${lead.source}:${lead.sourceId}`, lead]));
   for (const lead of radar.rows.filter(Boolean)) {
+    // Without a source date, repeatedly discovered aggregator items cannot be aged safely.
+    if (!lead.publishedAt && !lead.deadline) continue;
     const key = `${lead.source}:${lead.sourceId}`;
     const old = radarById.get(key) || leadMap.get(key);
     const unchanged = old && old.processingVersion === PROCESSING_VERSION &&
@@ -241,7 +243,7 @@ if (!fixturesMode) {
   reviewResult = await reviewPendingDocuments(due, [...candidates.values()], now);
   const updatedNotes = { ...automaticNotes, ...reviewResult.notes };
   enrichedRows = attachVerifiedNotes(rows, currentNotes(rows, updatedNotes, manualNotes));
-  await writeFile(AUTOMATIC_NOTES, `${JSON.stringify(updatedNotes, null, 2)}\n`);
+
   const remaining = pendingDocumentReviews([...candidates.values()], currentNotes([...candidates.values()], updatedNotes, manualNotes));
   const sourceErrors = [...new Map([...reviewSourceErrors, ...rows.filter((row) => row.documentsFetchError || row.profileFetchError).flatMap((row) => {
     try {
@@ -251,6 +253,10 @@ if (!fixturesMode) {
   })].map((item) => [item.id, item])).values()];
   reviewQueue = buildReviewState({ candidates: [...candidates.values()], remaining,
     results: reviewResult.results, sourceErrors, previous: previousReview, now });
+  const retained = new Set([...reviewQueue.tenders, ...previous.tenders].map((row) => row.id));
+  const recentNotes = Object.fromEntries(Object.entries(updatedNotes).filter(([id, note]) =>
+    retained.has(id) || retainHistory(note.reviewedAt, now)));
+  await writeFile(AUTOMATIC_NOTES, `${JSON.stringify(recentNotes, null, 2)}\n`);
 }
 const currentPrevious = { ...previous, tenders: previous.tenders.filter((row) => !supersededIds.has(row.id)) };
 const { dataset, invalidRows, evaluated } = buildDataset({ rows: enrichedRows, sources, previous: currentPrevious, now, fixturesMode });

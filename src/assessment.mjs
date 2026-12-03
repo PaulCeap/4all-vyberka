@@ -29,7 +29,7 @@ export function assessOpportunity(tender) {
   if (!tender.deadline) gaps.push("Lhůta pro reakci není doložená.");
   if (!requirements.length) gaps.push("Kvalifikační požadavky nejsou ve výtahu ověřené.");
   if (!evaluation.length) gaps.push("Pravidla hodnocení nabídek nejsou ve výtahu ověřená.");
-  if (tender.reviewComplete === false) gaps.push("Část příloh nebyla čitelná.");
+  if (tender.reviewComplete === false) gaps.push("Část příloh nebyla čitelná nebo byla zkrácená.");
   return {
     status: gaps.length ? "needs-information" : "ready-for-decision",
     label: gaps.length ? "Posouzeno s omezenými podklady" : "Podklady připravené k rozhodnutí",

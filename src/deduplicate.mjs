@@ -3,7 +3,8 @@ function richness(tender) {
 }
 
 function mergeTender(primary, secondary) {
-  const reviewed = [primary, secondary].find((tender) => tender.factsReviewedAt && tender.verifiedFacts?.length);
+  const reviewed = [primary, secondary].find((tender) => tender.factsReviewedAt && tender.verifiedFacts?.length) ||
+    [primary, secondary].find((tender) => tender.reviewCoverage);
   const richer = reviewed || (richness(secondary) > richness(primary) ? secondary : primary);
   const deadlineSource = secondary.deadline && (!primary.deadline ||
     secondary.deadlineTimeKnown && !primary.deadlineTimeKnown &&
@@ -21,6 +22,7 @@ function mergeTender(primary, secondary) {
     factsReviewedAt: reviewed?.factsReviewedAt || null,
     reviewComplete: reviewed?.reviewComplete ?? primary.reviewComplete,
     reviewWarnings: reviewed?.reviewWarnings || primary.reviewWarnings || [],
+    reviewCoverage: reviewed?.reviewCoverage || primary.reviewCoverage || null,
     deadline: deadlineSource.deadline || null,
     deadlineTimeKnown: Boolean(deadlineSource.deadlineTimeKnown),
     publishedAt: primary.publishedAt || secondary.publishedAt,

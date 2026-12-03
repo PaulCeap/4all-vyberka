@@ -123,7 +123,7 @@ test("radar rozliší vyřazení, ověření komerčního zdroje a skutečné č
   assert.equal(classifyLead({ ...lead, opportunityType: "commercial-demand" }, now).processingStatus, "needs-verification");
   assert.equal(classifyLead({ ...lead, title: "Tisk triček", summary: "Potisk 200 triček.", cpv: [] }, now).processingStatus, "rejected");
   assert.equal(classifyLead({ ...lead, originCheckAttempts: 3 }, now).processingStatus, "needs-verification");
-  const radar = radarDataset([], { leads: [{ ...lead, deadline: "2020-01-01" }] }, now);
+  const radar = radarDataset([], { leads: [{ ...lead, deadline: "2026-10-15" }] }, now);
   assert.equal(radar.leads.length, 1);
   assert.equal(radar.counts.expired, 1);
 });
@@ -171,4 +171,16 @@ test("opakovaný výskyt v agregátoru neomladí starou položku bez lhůty", ()
   const lead = { ...row, source: "poptavej", deadline: null, publishedAt: "2026-09-10",
     firstSeenAt: "2026-09-10", lastSeenAt: now.toISOString(), originStatus: "unresolved" };
   assert.equal(classifyLead(lead, now).processingStatus, "expired");
+});
+
+test("historie po 30 dnech mizí ze stavu i při opakovaném nalezení stejného tipu", () => {
+  const lead = { ...row, source: "poptavej", deadline: "2026-09-10", publishedAt: "2026-08-20",
+    firstSeenAt: "2026-08-23", lastSeenAt: now.toISOString(), originStatus: "unresolved" };
+  assert.deepEqual(radarDataset([lead], { leads: [lead] }, now).leads, []);
+  const previous = { tenders: [{ ...lead, id: "nen:old", status: "expired" }] };
+  const blank = buildReviewState({ candidates: [], remaining: [], results: [], previous, now });
+  assert.deepEqual(blank.tenders, []);
+  const overview = processingOverview(blank, { leads: [] }, [], [], now, [],
+    [{ id: "old", archivedAt: "2026-09-10" }, { id: "recent", archivedAt: "2026-10-22" }]);
+  assert.deepEqual(overview.history.map((item) => item.id), ["recent"]);
 });

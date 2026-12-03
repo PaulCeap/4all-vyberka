@@ -50,3 +50,14 @@ test("automatický úryvek nesmaže širší popis původního zadání", () => 
   assert.equal(row.summary, original);
   assert.equal(row.verifiedFacts.length, 1);
 });
+
+test("výtah dohledá kvalifikaci i hodnocení za dlouhým úvodem dokumentu", () => {
+  const text = `${"Úřední text zadavatele bez věcného obsahu. ".repeat(2300)}
+
+  Dodavatel předloží seznam významných služeb zahrnující nejméně 3 reference v hodnotě 500 000 Kč.
+
+  Kritériem hodnocení nabídek je nabídková cena s vahou 60 % a kvalita s vahou 40 %.`;
+  const note = buildExtractiveNote(candidate, [{ url: document.url, text }], now);
+  assert.match(note.facts.find((fact) => fact.kind === "qualification").text, /nejméně 3/);
+  assert.match(note.facts.find((fact) => fact.kind === "evaluation").text, /60 %/);
+});
