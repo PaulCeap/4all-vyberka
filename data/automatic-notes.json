@@ -1,44 +1,4 @@
 {
-  "nen:N006/26/V00017937": {
-    "reviewedAt": "2026-10-18T11:10:46.262Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4503999530",
-      "https://nen.nipez.cz/file?id=4537382495",
-      "https://nen.nipez.cz/file?id=4538878011"
-    ],
-    "method": "automatic-extraction",
-    "summary": "Předmětem veřejných zakázek zadávaných na základě Rámcových dohod je poskytování těchto služeb: a) zajištění služeb reklamních agentur pro Zadavatele, tedy zajištění veškerých reklamních, propagačních a komunikačních činností Zadavatele ke všem jeho reklamním kampaním.",
-    "facts": [
-      {
-        "text": "Předmětem veřejných zakázek zadávaných na základě Rámcových dohod je poskytování těchto služeb: a) zajištění služeb reklamních agentur pro Zadavatele, tedy zajištění veškerých reklamních, propagačních a komunikačních činností Zadavatele ke všem jeho reklamním kampaním.",
-        "url": "https://nen.nipez.cz/file?id=4503999530"
-      },
-      {
-        "text": "Váha Hodnotící kritérium 30 % A) Hodinové sazby členů realizačního týmu 20 % B) Výše provize za poskytované služby (dále také „produkční přirážka“) 10% C) Licenční odměna za typizované dílo (dále také „licenční odměna“) 40 % D) Kvalita vypracování zadaného úkolu Hodnotící kritérium A): Hodinové sazby členů realizačního týmu.",
-        "url": "https://nen.nipez.cz/file?id=4503999530"
-      }
-    ]
-  },
-  "nen:N006/26/V00000973": {
-    "reviewedAt": "2026-10-18T11:14:49.308Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4070313589",
-      "https://nen.nipez.cz/file?id=4226789743",
-      "https://nen.nipez.cz/file?id=4759990724"
-    ],
-    "method": "automatic-extraction",
-    "summary": "Předmětem veřejné zakázky zadávané na základě Rámcové dohody je komplexní zajištění eventových akcí na území celé České republiky zejména v rozsahu návrhu, přípravy, organizačního a technického zajištění a realizace eventových setkání organizovaných Zadavatelem a pro interní i externí potřeby Zadavatele.",
-    "facts": [
-      {
-        "text": "Předmětem veřejné zakázky zadávané na základě Rámcové dohody je komplexní zajištění eventových akcí na území celé České republiky zejména v rozsahu návrhu, přípravy, organizačního a technického zajištění a realizace eventových setkání organizovaných Zadavatelem a pro interní i externí potřeby Zadavatele.",
-        "url": "https://nen.nipez.cz/file?id=4070313589"
-      },
-      {
-        "text": "Zadavatel bude hodnotit Předběžné nabídky/Nabídky následovně: Váha: Hodnotící kritérium: 25% Výše produkční přirážky 25% Hodinové sazby členů realizačního týmu 40% Kvalita vypracování zadaného úkolu pro zadání eventu 10% Zapojení sociálního podniku Předběžné nabídky/Nabídky jednotlivých Účastníků budou hodnoceny za použití níže uvedených hodnotících kritérií.",
-        "url": "https://nen.nipez.cz/file?id=4070313589"
-      }
-    ]
-  },
   "official-profile:P26V00000072": {
     "reviewedAt": "2026-12-02T22:41:09.378Z",
     "documentSnapshot": [
@@ -86,34 +46,6 @@
         "kind": "price"
       }
     ],
-    "complete": true,
-    "warnings": []
-  },
-  "nen:N006/26/V00030271": {
-    "reviewedAt": "2026-10-24T09:34:04.116Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4764778596"
-    ],
-    "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
-    "summary": "Kategorie DNS č. 4 – Grafické, fotografické a audiovizuální služby Předmětem veřejných zakázek jsou zejména grafické návrhy, DTP práce, tvorba vizuálních identit, zpracování marketingových podkladů, fotografické služby, produktová fotografie, reportážní fotografie, natáčení videí, střih videí, animace, postprodukční práce, tvorba audiovizuálního obsahu pro marketingové a prezentační účely.",
-    "facts": [
-      {
-        "text": "Kategorie DNS č. 4 – Grafické, fotografické a audiovizuální služby Předmětem veřejných zakázek jsou zejména grafické návrhy, DTP práce, tvorba vizuálních identit, zpracování marketingových podkladů, fotografické služby, produktová fotografie, reportážní fotografie, natáčení videí, střih videí, animace, postprodukční práce, tvorba audiovizuálního obsahu pro marketingové a prezentační účely.",
-        "url": "https://nen.nipez.cz/file?id=4764778596",
-        "kind": "scope"
-      },
-      {
-        "text": "Doba trvání DNS 10 let Předpokládaná hodnota 50 000 000,00 Kč bez DPH Rozdělení DNS do kategorií ANO Způsob podání žádostí Elektronicky, prostřednictvím elektronického nástroje NEN o účast Jazyk, ve kterém mohou být český žádostí o účast podány Lhůta pro doručení žádostí kdykoli v době trvání zavedeného DNS o účast Lhůta pro podání nabídek od odeslání výzvy k podání nejméně 10 dnů od odeslání Výzvy nabídky",
-        "url": "https://nen.nipez.cz/file?id=4764778596",
-        "kind": "price"
-      }
-    ],
-    "value": {
-      "amount": 50000000,
-      "currency": "CZK"
-    },
-    "valueSource": "https://nen.nipez.cz/file?id=4764778596",
     "complete": true,
     "warnings": []
   },
@@ -273,14 +205,17 @@
     "warnings": []
   },
   "nen:N006/26/V00021404": {
-    "reviewedAt": "2026-12-02T22:41:09.378Z",
+    "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4774320163",
+      "https://nen.nipez.cz/file?id=4804234783",
+      "https://nen.nipez.cz/file?id=4813568199",
       "https://nen.nipez.cz/file?id=4813573675",
-      "https://nen.nipez.cz/file?id=4813573682"
+      "https://nen.nipez.cz/file?id=4813573682",
+      "https://nen.nipez.cz/file?id=4813573687"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-12-02-1",
+    "reviewVersion": "2026-12-03-1",
     "summary": "Předmětem veřejné zakázky je zajištění technické a organizační podpory při přípravě a realizaci akcí pořádaných za účelem implementace Operačního programu Životní prostředí 2021–2027 (dále „OPŽP“) a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034 a Operačního programu Spravedlivá transformace (dále „OPST“) 2021–2027 a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028- 2034.",
     "facts": [
       {
@@ -289,13 +224,64 @@
         "kind": "scope"
       },
       {
-        "text": "V dílčím hodnotícím kritériu „Nabídková cena za položky Kategorie A “, získá nabídka s nejnižší nabídkovou cenou bodovou hodnotu 100 bodů a bude následně násobena vahou hodnoceného kritéria (80 %); každá další hodnocená nabídka získá bodovou hodnotu, která bude vypočtena takto: nejnižší nabídková cena za položky kategorie A Počet bodů dílčího kritéria č. 1 = × 100 x 0,80 nabídková cena za položky kategorie A účastníka",
+        "text": "Předložení nabídky pouze na část předmětu veřejné zakázky se nepřipouští.",
+        "url": "https://nen.nipez.cz/file?id=4774320163",
+        "kind": "condition"
+      },
+      {
+        "text": "Technické a organizační zajištění akcí OPŽP a OPST 2027 - 2029",
+        "url": "https://nen.nipez.cz/file?id=4774320163",
+        "kind": "scope"
+      },
+      {
+        "text": "V případě, že navržený předmět nebo jeho cena nebude odpovídat výše uvedeným požadavkům, je objednatel oprávněn návrh odmítnout a požadovat předložení jiného vhodného předmětu při zachování maximální jednotkové ceny. 1 ks upomínkový předmět v ceně 200 Kč/ks, cena je včetně potisku a grafické přípravy (na základě výběru ze 3 návrhů od poskytovatele).",
+        "url": "https://nen.nipez.cz/file?id=4813573675",
+        "kind": "price"
+      },
+      {
+        "text": "- zakázku obdobného charakteru typu B, kterou se rozumí zakázka na poskytování služeb, jejichž předmětem bylo technické a organizační zajištění celodenní akce pro alespoň 80 účastníků s tlumočením do cizího jazyka a zajištěním občerstvení; Zadavatel požaduje, aby dodavatel v rámci tohoto kritéria technické kvalifikace prokázal, že má za poslední 3 roky před zahájením tohoto zadávacího řízení zkušenosti alespoň se 2 zakázkami obdobného charakteru typu A a současně alespoň se 2 zakázkami obdobného charakteru typu B; dodavatel prokáže splnění tohoto kritéria předložením seznamu významných služeb poskytnutých za posledních 3 roky před zahájením tohoto zadávacího řízení s tím, že dodavatel seznam významných služeb zpracuje minimálně v rozsahu a formátu informací, které obsahuje příloha č. 3 této zadávací dokumentace.",
+        "url": "https://nen.nipez.cz/file?id=4774320163",
+        "kind": "qualification"
+      },
+      {
+        "text": "Každou významnou zakázku obdobného charakteru lze použít pouze jednou pro prokázání splnění technické kvalifikace tzn., že jednu významnou zakázku obdobného charakteru nelze současně započítat pro více typů zakázek a dodavatel musí prokázat 4 různé zakázky obdobného charakteru.",
+        "url": "https://nen.nipez.cz/file?id=4774320163",
+        "kind": "qualification"
+      },
+      {
+        "text": "V případě společné účasti dodavatelů zadavatel v souladu s § 103 odst. 1 písm. f) zákona vyžaduje, aby odpovědnost nesli všichni dodavatelé podávající společnou nabídku společně a nerozdílně; součástí nabídky v případě společné účasti dodavatelů je také písemná dohoda dodavatelů prokazující požadavek zadavatele uvedený ve větě před středníkem.",
+        "url": "https://nen.nipez.cz/file?id=4774320163",
+        "kind": "submission"
+      },
+      {
+        "text": "Nabídková cena za položky kategorie A 80 % 2.",
         "url": "https://nen.nipez.cz/file?id=4774320163",
         "kind": "evaluation"
+      },
+      {
+        "text": "Nabídková cena za položky kategorie B 20 %",
+        "url": "https://nen.nipez.cz/file?id=4774320163",
+        "kind": "evaluation"
+      },
+      {
+        "text": "Objednatel je povinen vyplnit v objednávce tyto údaje: pořadové číslo objednávky; specifikaci dílčího plnění, tj. služby a jejich množství a místo plnění; a den ukončení dílčího plnění, tj. nejzazší den, pro splnění dílčího plnění dle objednávky, přičemž tento den nesmí předcházet dni odeslání této objednávky na e-mailovou adresu poskytovatele, ani nesmí být tímto dnem 5 dnů následujících po odeslání této objednávky na e-mailovou adresu poskytovatele.",
+        "url": "https://nen.nipez.cz/file?id=4813573675",
+        "kind": "delivery"
+      },
+      {
+        "text": "pěší vzdálenost od zastávky veřejné dopravy 300 metrů, klimatizované prostory, možnost zatemnění jednacích místností, bezbariérový přístup 1 hod navigace (ukazatele v hotelu, kudy se účastníci dostanou k sálu) 1 ks ozvučení prostor vč. montáže/obsluhy/demontáže techniky před a po celodenním jednání (včetně dopravy, stravy a případného ubytování) 2 ks aktivních reproduktorů s celkovým výkonem minimálně 2 × 1000 W RMS nebo ekvivalent, 1 ks digitálního nebo analogového mixážního pultu s minimálně 8 vstupy, 2 ks bezdrátových mikrofonů, monitor pro řečníka 1 sál osvětlení prostor u akcí pro 100 a více osob vč. montáže/obsluhy/demontáže techniky před a po celodenním jednání (včetně dopravy, stravy a případného ubytování), doplňkové osvětlení nad rámec standardního osvětlení konferenčního prostoru – nasvícení hlavního pódia nebo prostoru pro řečníky, zajištění rovnoměrného osvětlení řečníků vhodného pro fotografování, natáčení a online přenos, architektonické nebo ambientní nasvícení sálu, obsluhu a nastavení osvětlovací techniky po dobu konání akce.",
+        "url": "https://nen.nipez.cz/file?id=4813573675",
+        "kind": "delivery"
       }
     ],
     "complete": true,
-    "warnings": []
+    "warnings": [],
+    "coverage": {
+      "read": 6,
+      "selected": 6,
+      "found": 10,
+      "truncated": 0
+    }
   },
   "nen:N006/26/V00036531": {
     "reviewedAt": "2026-11-24T14:59:57.100Z",
@@ -352,52 +338,136 @@
     "warnings": []
   },
   "nen:N006/26/V00036742": {
-    "reviewedAt": "2026-12-02T22:41:09.378Z",
+    "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4828543721"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-12-02-1",
-    "summary": "b) zpravodaj je dlouhodobě vydáván ve čtenářsky ustáleném formátu, grafické podobě, a s tradičním řazením rubrik, zadavatel připouští pro oblast grafického zpracování možnost návrhu určitých úprav a odlišností v průběhu zpracování až prvních 3 vydání zpravodaje zhotovitelem, a to v úvodu předmětného období plnění VZ, navržené změny budou se zadavatelem v dostatečném předstihu konzultovány a předloženy zadavateli k odsouhlasení.",
+    "reviewVersion": "2026-12-03-1",
+    "summary": "VZ, Grafické zpracování, viz specifikováno v čl. 1. této výzvy Předmět veřejné zakázky, odrážky a) až f)",
     "facts": [
       {
-        "text": "b) zpravodaj je dlouhodobě vydáván ve čtenářsky ustáleném formátu, grafické podobě, a s tradičním řazením rubrik, zadavatel připouští pro oblast grafického zpracování možnost návrhu určitých úprav a odlišností v průběhu zpracování až prvních 3 vydání zpravodaje zhotovitelem, a to v úvodu předmětného období plnění VZ, navržené změny budou se zadavatelem v dostatečném předstihu konzultovány a předloženy zadavateli k odsouhlasení.",
+        "text": "VZ, Grafické zpracování, viz specifikováno v čl. 1. této výzvy Předmět veřejné zakázky, odrážky a) až f)",
         "url": "https://nen.nipez.cz/file?id=4828543721",
         "kind": "scope"
       },
       {
-        "text": "U každé referenční zakázky bude minimálně uvedeno: • název referenční zakázky • hodnota referenční zakázky bez DPH • termín realizace referenční zakázky • jednoduchý popis referenční zakázky • aktuální kontakt na objednatele uvedené referenční zakázky",
+        "text": "b) zpravodaj je dlouhodobě vydáván ve čtenářsky ustáleném formátu, grafické podobě, a s tradičním řazením rubrik, zadavatel připouští pro oblast grafického zpracování možnost návrhu určitých úprav a odlišností v průběhu zpracování až prvních 3 vydání zpravodaje zhotovitelem, a to v úvodu předmětného období plnění VZ, navržené změny budou se zadavatelem v dostatečném předstihu konzultovány a předloženy zadavateli k odsouhlasení.",
+        "url": "https://nen.nipez.cz/file?id=4828543721",
+        "kind": "delivery"
+      },
+      {
+        "text": "VZ, Tisk a dodávání zpravodaje na místo plnění, viz specifikováno v čl. 1. této výzvy Předmět veřejné zakázky, odrážky g) +h)",
+        "url": "https://nen.nipez.cz/file?id=4828543721",
+        "kind": "delivery"
+      },
+      {
+        "text": "Technická kvalifikace Zhotovitel prokáže technickou kvalifikaci doložením seznamu alespoň 3 zakázek obdobného charakteru (grafické zpracování časopisu, zpravodaje či novin, a obdobně tisk a dodávání časopisu, zpravodaje či novin), realizovaných za maximálně poslední 3 roky.",
         "url": "https://nen.nipez.cz/file?id=4828543721",
         "kind": "qualification"
+      },
+      {
+        "text": "VZ, Grafické zpracování, budou ve finančním objemu min. 40.000,00 Kč bez DPH za každou zakázku.",
+        "url": "https://nen.nipez.cz/file?id=4828543721",
+        "kind": "scope"
+      },
+      {
+        "text": "Příslušnou variantu smlouvy (3A, 3B, 3C), předloží uchazeč ve třech vyhotoveních, z nichž jedno bude součástí nabídky uchazeče, a 2 vyhotovení budou samostatně oddělena od nabídky.",
+        "url": "https://nen.nipez.cz/file?id=4828543721",
+        "kind": "submission"
+      },
+      {
+        "text": "Prokázání kvalifikace – uchazeč přiloží dokumenty prokazující splnění své kvalifikace požadované zadavatelem, ve všech bodech dle článku 6. této výzvy",
+        "url": "https://nen.nipez.cz/file?id=4828543721",
+        "kind": "qualification"
+      },
+      {
+        "text": "Nejvýhodnější nabídka bude ta s nejnižší nabídkovou cenou.",
+        "url": "https://nen.nipez.cz/file?id=4828543721",
+        "kind": "evaluation"
       }
     ],
     "complete": true,
-    "warnings": []
+    "warnings": [],
+    "coverage": {
+      "read": 1,
+      "selected": 1,
+      "found": 1,
+      "truncated": 0
+    }
   },
   "nen:N006/26/V00037809": {
-    "reviewedAt": "2026-12-02T22:41:09.378Z",
+    "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4837280408",
+      "https://nen.nipez.cz/file?id=4837280424",
       "https://nen.nipez.cz/file?id=4837280430",
-      "https://nen.nipez.cz/file?id=4837280442"
+      "https://nen.nipez.cz/file?id=4837280442",
+      "https://nen.nipez.cz/file?id=4837280457"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-12-02-1",
-    "summary": "Zdravotní pojišťovna ministerstva vnitra České republiky sídlo Vinohradská 2577/178 | 130 00 Praha 3 | kód pojišťovny 211 | IČO 47114304 zapsána v obchodním rejstříku vedeném Městským soudem v Praze oddíl A, vložka 7216 datová schránka: 9swaix3 | infolinka: 224 211 211 | e-mail: info@zpmvcr.cz, www.zpmvcr.cz 3/26 2 PŘEDMĚT VEŘEJNÉ ZAKÁZKY a) Předmětem dílčích veřejných zakázek zadávaných v DNS je nákup mediálního prostoru a vysílacího času (dále jen „mediální prostor“) pro komunikační aktivity a kampaně Zadavatele, zejména kampaně na podporu prevence a zdravého životního stylu, informování o službách a programech Zadavatele, pozvánky na preventivní a další akce Zadavatele a komunikaci ke stávajícím klientům Zadavatele i k ostatní populaci.",
+    "reviewVersion": "2026-12-03-1",
+    "summary": "Zadavatel v souladu s § 36 odst. 4 ZZVZ uvádí, že při přípravě zadávací dokumentace spolupracoval s Asociací komunikačních agentur České republiky, z. s. (IČO: 45247846), prostřednictvím členky Prezidia a gestorky projektu Metodika ZZVZ Lucie Češpivové; spolupráce se týkala vymezení předmětu plnění, kategorií a mediatypů v návaznosti na marketingovou strategii Zadavatele, způsobilosti a kvalifikace, kritérií hodnocení, příloh zadávací dokumentace.",
     "facts": [
       {
-        "text": "Zdravotní pojišťovna ministerstva vnitra České republiky sídlo Vinohradská 2577/178 | 130 00 Praha 3 | kód pojišťovny 211 | IČO 47114304 zapsána v obchodním rejstříku vedeném Městským soudem v Praze oddíl A, vložka 7216 datová schránka: 9swaix3 | infolinka: 224 211 211 | e-mail: info@zpmvcr.cz, www.zpmvcr.cz 3/26 2 PŘEDMĚT VEŘEJNÉ ZAKÁZKY a) Předmětem dílčích veřejných zakázek zadávaných v DNS je nákup mediálního prostoru a vysílacího času (dále jen „mediální prostor“) pro komunikační aktivity a kampaně Zadavatele, zejména kampaně na podporu prevence a zdravého životního stylu, informování o službách a programech Zadavatele, pozvánky na preventivní a další akce Zadavatele a komunikaci ke stávajícím klientům Zadavatele i k ostatní populaci.",
+        "text": "Zadavatel v souladu s § 36 odst. 4 ZZVZ uvádí, že při přípravě zadávací dokumentace spolupracoval s Asociací komunikačních agentur České republiky, z. s. (IČO: 45247846), prostřednictvím členky Prezidia a gestorky projektu Metodika ZZVZ Lucie Češpivové; spolupráce se týkala vymezení předmětu plnění, kategorií a mediatypů v návaznosti na marketingovou strategii Zadavatele, způsobilosti a kvalifikace, kritérií hodnocení, příloh zadávací dokumentace.",
         "url": "https://nen.nipez.cz/file?id=4837280408",
         "kind": "scope"
       },
       {
-        "text": "TV metr); Radioprojekt; Media projekt; NetMonitor nebo rovnocenné zdroje B 2 služby v oblasti reklamy na internetu, min. 1 000 000 Kč bez DPH každá pro 1 objednatele, z toho min. 1 se sociálními sítěmi vedoucí týmu / specialista online médií (3 roky); specialista na reklamu na sociálních sítích (2 roky) NetMonitor nebo rovnocenný zdroj (např. u provozovatele online média vlastní data z nezávisle ověřeného měření) C 2 služby v oblasti inzerce v tisku, min. 300 000 Kč bez DPH každá pro 1 objednatele media planner / buyer (2 roky) Media projekt nebo rovnocenný zdroj D 2 služby v oblasti rozhlasové reklamy nebo digitálního audia, min. 500 000 Kč bez DPH každá pro 1 objednatele media planner / buyer (2 roky) Radioprojekt nebo rovnocenný zdroj E 2 služby v oblasti venkovní nebo vnitřní (indoor) reklamy, min. 500 000 Kč bez DPH každá pro 1 objednatele media planner / buyer (2 roky) nepožaduje se F 2 služby v oblasti televizní reklamy, z toho min. 1 s lineárním TV vysíláním, min. 2 000 000 Kč bez DPH každá pro 1 objednatele vedoucí týmu / account manager (3 roky); TV planner / buyer (3 roky) PCEM (ATO, tzv.",
+        "text": "Název kampaně a kategorie DNS [doplní zadavatel ve výzvě] Cíl kampaně a cílová skupina [doplní zadavatel ve výzvě – v souladu se strategickým mediálním plánem (příloha č. 5)] Program marketingové strategie a účet rozpočtu pro rozpis na faktuře [doplní zadavatel ve výzvě] Je předmětem plnění taktický mediální plán? [ano / ne – doplní zadavatel ve výzvě] Mediatypy a reklamní formáty [doplní zadavatel ve výzvě] Územní cílení Česká republika, nestanoví-li zadavatel jinak: [...] Termín zahájení a ukončení kampaně [doplní zadavatel ve výzvě] Lhůta pro předložení taktického mediálního plánu 5 pracovních dnů od nabytí účinnosti smlouvy, nestanoví-li zadavatel jinak: [...] Lhůta pro předložení nákupního mediálního plánu nejpozději 5 pracovních dnů před zahájením kampaně, nestanoví-li zadavatel jinak: [...] Termín předání reklamních materiálů objednatelem [doplní zadavatel ve výzvě] Požadované technické úpravy formátů / obsahové formáty provozovatele média [ano – specifikace / ne] Omezení počtu zobrazení (frequency capping) [doplní zadavatel",
+        "url": "https://nen.nipez.cz/file?id=4837280424",
+        "kind": "scope"
+      },
+      {
+        "text": "a) nejméně 2 významné služby, z nichž každá spočívala v plánování a nákupu mediálního prostoru pro ucelenou kampaň jednoho objednatele současně v nejméně 3 různých mediatypech, v hodnotě nejméně 3 000 000 Kč bez DPH každá;",
+        "url": "https://nen.nipez.cz/file?id=4837280408",
+        "kind": "qualification"
+      },
+      {
+        "text": "a) nejméně 2 významné služby v oblasti nákupu nebo poskytnutí mediálního prostoru v jakémkoli mediatypu, každá v hodnotě nejméně 300 000 Kč bez DPH pro jednoho objednatele;",
+        "url": "https://nen.nipez.cz/file?id=4837280408",
+        "kind": "qualification"
+      },
+      {
+        "text": "Účastník čestně prohlašuje, že se před podáním žádosti o účast pečlivě seznámil se zadávacími podmínkami, s jejich zněním souhlasí, a je srozuměn s veškerými pojmy a zkratkami používaných v zadávací dokumentaci ke shora uvedenému DNS; při zpracování žádosti o účast zohlednil veškeré informace a okolnosti významné pro zařazení do DNS; žádá o zařazení do tohoto DNS; je schopen dodávat předmět plnění definovaný v zadávací dokumentaci; přijímá Národní elektronický nástroj (dále jen jako „NEN“) jako výhradní prostředek komunikace v zadávacím řízení, nestanoví-li Zadavatel u konkrétního úkonu jinak; má dokončenou registraci v elektronickém nástroji NEN - https://nen.nipez.cz/, případně, že ji neprodleně po podání žádosti o účast dokončí; účastníkovi je známo, že bez dokončení registrace není možno elektronický nástroj NEN plně využívat, a je si vědom toho, že veškeré důsledky spojené s nedokončenou registrací ponese sám; výše uvedená kontaktní osoba je oprávněna k jednání za účastníka v rámci",
+        "url": "https://nen.nipez.cz/file?id=4837280457",
+        "kind": "submission"
+      },
+      {
+        "text": "Jde o předpokládanou hodnotu všech dílčích veřejných zakázek zadaných v rámci DNS po celou dobu jeho trvání (36 měsíců).",
+        "url": "https://nen.nipez.cz/file?id=4837280408",
+        "kind": "delivery"
+      },
+      {
+        "text": "f) DNS bude zaveden na dobu 36 měsíců ode dne jeho zavedení.",
+        "url": "https://nen.nipez.cz/file?id=4837280408",
+        "kind": "delivery"
+      },
+      {
+        "text": "Zadavatel předpokládá, že bude využívat zejména hodnocení podle nejnižší nabídkové ceny nebo podle nejvyššího garantovaného objemu výkonových ukazatelů (např.",
+        "url": "https://nen.nipez.cz/file?id=4837280408",
+        "kind": "evaluation"
+      },
+      {
+        "text": "DPH každá pro 1 objednatele media planner / buyer (2 roky) Radioprojekt nebo rovnocenný zdroj E 2 služby v oblasti venkovní nebo vnitřní (indoor) reklamy, min. 500 000 Kč bez DPH každá pro 1 objednatele media planner / buyer (2 roky) nepožaduje se F 2 služby v oblasti televizní reklamy, z toho min. 1 s lineárním TV vysíláním, min. 2 000 000 Kč bez DPH každá pro 1 objednatele vedoucí týmu / account manager (3 roky); TV planner / buyer (3 roky) PCEM (ATO, tzv.",
         "url": "https://nen.nipez.cz/file?id=4837280430",
         "kind": "price"
+      },
+      {
+        "text": "Předpokládaná hodnota nepředstavuje závazek Zadavatele zadat v DNS veřejné zakázky v této výši ani v jakémkoli minimálním rozsahu.",
+        "url": "https://nen.nipez.cz/file?id=4837280408",
+        "kind": "condition"
       }
     ],
     "complete": true,
-    "warnings": []
+    "warnings": [],
+    "coverage": {
+      "read": 5,
+      "selected": 5,
+      "found": 8,
+      "truncated": 0
+    }
   },
   "nen:N006/26/V00038439": {
     "reviewedAt": "2026-11-24T14:59:57.100Z",
@@ -419,25 +489,71 @@
     "warnings": []
   },
   "nen:N006/26/V00038638": {
-    "reviewedAt": "2026-12-02T22:41:09.378Z",
+    "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4835342845",
       "https://nen.nipez.cz/file?id=4835342854",
-      "https://nen.nipez.cz/file?id=4841830477"
+      "https://nen.nipez.cz/file?id=4841830477",
+      "https://nen.nipez.cz/file?id=4841845845"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-12-02-1",
-    "summary": "Celodenní záznam obecních slavností, včetně střihu a grafického zpracování, bude předán objednateli v elektronické podobě ve formátu vhodném pro archivaci a zveřejnění, a to prostřednictvím elektronického úložiště nebo na datovém nosiči dle požadavku objednatele. c.",
+    "reviewVersion": "2026-12-03-1",
+    "summary": "Interní číslo zakázky VZ 15/2026 Název zakázky Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030 Druh zakázky služby CPV 92100000-2 Služby v oblasti filmu a videa Datum prohlídky místa plnění S ohledem na předmět zakázky se nekoná.",
     "facts": [
       {
-        "text": "Celodenní záznam obecních slavností, včetně střihu a grafického zpracování, bude předán objednateli v elektronické podobě ve formátu vhodném pro archivaci a zveřejnění, a to prostřednictvím elektronického úložiště nebo na datovém nosiči dle požadavku objednatele. c.",
+        "text": "Interní číslo zakázky VZ 15/2026 Název zakázky Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030 Druh zakázky služby CPV 92100000-2 Služby v oblasti filmu a videa Datum prohlídky místa plnění S ohledem na předmět zakázky se nekoná.",
         "url": "https://nen.nipez.cz/file?id=4835342845",
         "kind": "scope"
+      },
+      {
+        "text": "VYMEZENÍ PŘEDMĚTU VEŘEJNÉ ZAKÁZKY Předmětem veřejné zakázky je uzavření smlouvy na výrobu zpravodajských videoreportáží, diskusních pořadů, celodenních záznamů obecních slavností a fotodokumentace významných akcí obce Petrovice u Karviné, včetně zřízení a provozování zpravodajského televizního portálu a výroby a vysílání Petrovického magazínu, v období od 1. 1. 2027 do 31. 12. 2030.",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "scope"
+      },
+      {
+        "text": "Část předmětu veřejné zakázky, spočívající ve výrobě 16 kusů videoreportáží a související fotodokumentace z projektových akcí realizovaných v roce 2027, bude spolufinancována z programu Interreg Česko–Polsko 2021–2027 v rámci projektu „Sousedská setkání napříč generacemi“, registrační číslo CZ.11.04.02/00/23_003/0000151.",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "delivery"
+      },
+      {
+        "text": "Výroba videoreportáží významných akcí obce Petrovice u Karviné v období let 2027– 2030 v celkovém předpokládaném počtu 288 kusů, z toho 272 kusů běžných zpravodajských videoreportáží zachycujících aktuální dění v obci, kulturní, společenské, sportovní a další významné události a 16 kusů videoreportáží z akcí realizovaných v roce 2027 v rámci projektu „Sousedská setkání napříč generacemi“, spolufinancovaného z programu Interreg Česko–Polsko 2021–2027, registrační číslo CZ.11.04.02/00/23_003/0000151. b.",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "delivery"
       },
       {
         "text": "Předpokládaná hodnota zakázky činí cca 1 300 000 Kč bez DPH.",
         "url": "https://nen.nipez.cz/file?id=4835342845",
         "kind": "price"
+      },
+      {
+        "text": "POŽADAVKY NA PROKÁZÁNÍ SPLNĚNÍ KVALIFIKACE 3. 1 Základní způsobilost Způsobilým není dodavatel, který",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "qualification"
+      },
+      {
+        "text": "DPH 100 Dílčí hodnotící kritérium: Nabídková cena včetně DPH Pro hodnocení nabídek je rozhodná celková nabídková cena včetně DPH za celý předpokládaný rozsah plnění veřejné zakázky v období 2027–2030, uvedená v cenové tabulce návrhu smlouvy a na krycím listu nabídky.",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "evaluation"
+      },
+      {
+        "text": "Nabídky budou seřazeny dle nabídkové ceny od nejnižší po nejvyšší, přičemž nejvýhodnější nabídkou bude nabídka s nejnižší nabídkovou cenou.",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "evaluation"
+      },
+      {
+        "text": "Prokázání kvalifikace a předkládání dokladů",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "qualification"
+      },
+      {
+        "text": "Pokud návrh smlouvy podepíše zmocněná osoba, musí být součástí nabídky dodavatele též příslušná platná plná moc.",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "submission"
+      },
+      {
+        "text": "POŽADAVKY NA VARIANTY Zadavatel nepřipouští variantní řešení.",
+        "url": "https://nen.nipez.cz/file?id=4835342845",
+        "kind": "condition"
       }
     ],
     "value": {
@@ -448,31 +564,136 @@
     "complete": false,
     "warnings": [
       "Příloha č_1 k ZD - Obchodní podmínky ve formě návrhu smlouvy.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
-    ]
+    ],
+    "coverage": {
+      "read": 3,
+      "selected": 4,
+      "found": 6,
+      "truncated": 0
+    }
   },
   "nen:N006/26/V00038139": {
-    "reviewedAt": "2026-12-02T22:41:09.378Z",
+    "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [
+      "https://nen.nipez.cz/file?id=4842398428",
+      "https://nen.nipez.cz/file?id=4842398433",
+      "https://nen.nipez.cz/file?id=4842398480",
+      "https://nen.nipez.cz/file?id=4842398485",
       "https://nen.nipez.cz/file?id=4843596885",
       "https://nen.nipez.cz/file?id=4843596891",
       "https://nen.nipez.cz/file?id=4843600021"
     ],
     "method": "automatic-extraction",
-    "reviewVersion": "2026-12-02-1",
-    "summary": "Kreativní koncept a vizuální styl dodává zadavatel, zpravidla prostřednictvím dodavatele jiné rámcové dohody zadavatele na komunikační strategii a kreativu; dodavatel je adaptuje pro akce.",
+    "reviewVersion": "2026-12-03-1",
+    "summary": "Předmětem plnění není nákup mediálního prostoru (s výjimkou pronájmu ploch pro umístění propagačních prostředků podle odst. 2.6) ani dodávka reklamních předmětů.",
     "facts": [
       {
-        "text": "Kreativní koncept a vizuální styl dodává zadavatel, zpravidla prostřednictvím dodavatele jiné rámcové dohody zadavatele na komunikační strategii a kreativu; dodavatel je adaptuje pro akce.",
-        "url": "https://nen.nipez.cz/file?id=4843596885",
+        "text": "Předmětem plnění není nákup mediálního prostoru (s výjimkou pronájmu ploch pro umístění propagačních prostředků podle odst. 2.6) ani dodávka reklamních předmětů.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
         "kind": "scope"
+      },
+      {
+        "text": "Účel Předmětem plnění je realizace marketingových aktivit Objednatele (dále též „211“), zejména akcí pro veřejnost, pro zaměstnavatele a pro klienty 211 včetně preventivních zdravotních vyšetření, odborných konferencí a seminářů, a výroba tiskovin, označení, vybavení akcí a další produkce.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "scope"
+      },
+      {
+        "text": "Dodavatel se zavazuje dodržovat požadavky Objednatele na kybernetickou bezpečnost a ochranu informací uvedené v příloze č. 5 rámcové dohody. pojištění Dodavatel je po celou dobu trvání rámcové dohody povinen mít sjednáno pojištění odpovědnosti za škodu způsobenou třetí osobě při výkonu činnosti, která je předmětem plnění, včetně akcí pro veřejnost, s pojistným plněním nejméně 10 000 000 Kč.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "delivery"
+      },
+      {
+        "text": "Objednatel si v souladu s § 100 vyhrazuje tyto změny závazku: rámcovou dohodu ukončit písemnou výpovědí s výpovědní dobou 3 měsíců, a to bez sankce a bez nároku Dodavatele na náhradu ušlého zisku, jestliže v důsledku změny právních předpisů, přeměny Objednatele, změny jeho právního postavení, názvu, loga nebo vizuální identity nebo snížení prostředků určených na propagaci a marketing ve zdravotně pojistném plánu Objednatele nebude plnění v dosavadním rozsahu potřebné nebo je nebude možné financovat; Dodavateli náleží úhrada plnění poskytnutého do dne účinnosti změny nebo ukončení a prokazatelně vynaložených nákladů, které již nelze bezplatně stornovat; rozšířit předmět plnění specifikovaný v příloze č. 1 o plnění obdobného charakteru, které nebylo možné při zahájení Zadávacího řízení předvídat nebo specifikovat (např. z důvodu nových zákonných povinností; nebo spuštění nových marketingových akcí na základě rozhodnutí správní rady / generálního ředitele Objednatele; nebo v případě přeměny Objednatele nebo změny jeho právní",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "delivery"
       },
       {
         "text": "Placenou podporu návštěvnosti v médiích v rozsahu přibližně 300 000 Kč bez DPH na sérii zajistí zadavatel prostřednictvím svého mediálního dodavatele; není součástí rozpočtu série.",
         "url": "https://nen.nipez.cz/file?id=4843596885",
         "kind": "price"
+      },
+      {
+        "text": "Objednatel je oprávněn odmítnout navrženou změnu složení realizačního týmu v případě, že nebudou splněny požadované kvalifikační předpoklady dle Přílohy č. 3 této rámcové dohody.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "qualification"
+      },
+      {
+        "text": "Poddodavatele, jehož prostřednictvím Dodavatel prokázal kvalifikaci a kterého uvádí příloha č. 4, může Dodavatel nahradit pouze s předchozím písemným souhlasem Objednatele, a to poddodavatelem s alespoň rovnocennou kvalifikací.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "qualification"
+      },
+      {
+        "text": "Licenci podle odst. 11.1 poskytuje Dodavatel uzavřením rámcové dohody i k řešení modelového zadání, které je součástí nabídky.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "submission"
+      },
+      {
+        "text": "Předpokládaný rozsah plnění Údaj je pouze orientační a pro Objednatele není závazný; Objednatel se nezavazuje odebrat plnění v tomto ani v jiném minimálním rozsahu (odst. 2.4).",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "condition"
       }
     ],
+    "value": {
+      "amount": 1500000,
+      "currency": "CZK"
+    },
+    "valueSource": "https://nen.nipez.cz/file?id=4842398485",
     "complete": true,
-    "warnings": []
+    "warnings": [],
+    "coverage": {
+      "read": 7,
+      "selected": 7,
+      "found": 10,
+      "truncated": 0
+    }
+  },
+  "nen:N006/26/V00039332": {
+    "reviewedAt": "2026-12-03T20:39:10.895Z",
+    "documentSnapshot": [
+      "https://nen.nipez.cz/file?id=4844396311",
+      "https://nen.nipez.cz/file?id=4844396329",
+      "https://nen.nipez.cz/file?id=4844396351"
+    ],
+    "method": "automatic-extraction",
+    "reviewVersion": "2026-12-03-1",
+    "summary": "Příloha č. 1 ZD – Formulář účastníka a podmínky kvalifikace Formulář účastníka a podmínky kvalifikace INFORMACE O VEŘEJNÉ ZAKÁZCE Název veřejné zakázky: Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027 Druh veřejné zakázky služby Předmětná veřejná zakázka je zadávaná v nadlimitním otevřeném řízení dle § 56 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jako „ZZVZ“) IDENTIFIKACE ÚČASTNÍKA ZADÁVACÍHO ŘÍZENÍ Obchodní firma/jméno [DOPLNÍ DODAVATEL] Sídlo/ místo podnikání [DOPLNÍ DODAVATEL] IČO / DIČ [DOPLNÍ DODAVATEL] Právní forma [DOPLNÍ DODAVATEL] Účastník zadávacího řízení je malým či středním podnikem ANO/NE Osoba oprávněná jednat [DOPLNÍ DODAVATEL] Kontaktní osoba [DOPLNÍ DODAVATEL] Tel. kontakt [DOPLNÍ DODAVATEL] E-mail [DOPLNÍ DODAVATEL] Osoba oprávněná jednat za účastníka zadávacího řízení Titul, jméno, příjmení Funkce Účastník prohlašuje, že podáním nabídky není ve střetu zájmů dle § 4 písm. b) zákona č. 159/2006 Sb., o střetu zájmů, ve znění pozdějších předpisů.",
+    "facts": [
+      {
+        "text": "Příloha č. 1 ZD – Formulář účastníka a podmínky kvalifikace Formulář účastníka a podmínky kvalifikace INFORMACE O VEŘEJNÉ ZAKÁZCE Název veřejné zakázky: Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027 Druh veřejné zakázky služby Předmětná veřejná zakázka je zadávaná v nadlimitním otevřeném řízení dle § 56 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jako „ZZVZ“) IDENTIFIKACE ÚČASTNÍKA ZADÁVACÍHO ŘÍZENÍ Obchodní firma/jméno [DOPLNÍ DODAVATEL] Sídlo/ místo podnikání [DOPLNÍ DODAVATEL] IČO / DIČ [DOPLNÍ DODAVATEL] Právní forma [DOPLNÍ DODAVATEL] Účastník zadávacího řízení je malým či středním podnikem ANO/NE Osoba oprávněná jednat [DOPLNÍ DODAVATEL] Kontaktní osoba [DOPLNÍ DODAVATEL] Tel. kontakt [DOPLNÍ DODAVATEL] E-mail [DOPLNÍ DODAVATEL] Osoba oprávněná jednat za účastníka zadávacího řízení Titul, jméno, příjmení Funkce Účastník prohlašuje, že podáním nabídky není ve střetu zájmů dle § 4 písm. b) zákona č. 159/2006 Sb., o střetu zájmů, ve znění pozdějších předpisů.",
+        "url": "https://nen.nipez.cz/file?id=4844396329",
+        "kind": "scope"
+      },
+      {
+        "text": "Čestného prohlášení ke splnění technické kvalifikace podle § 79 ZZVZ Účastník tímto čestně prohlašuje, že za poslední 3 roky před zahájením zadávacího řízení poskytoval níže uvedené služby, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
+        "url": "https://nen.nipez.cz/file?id=4844396329",
+        "kind": "scope"
+      },
+      {
+        "text": "Doklady prokazující základní způsobilost podle § 74 ZZVZ musí prokazovat splnění požadovaného kritéria způsobilosti nejpozději v době 3 měsíců přede dnem zahájení zadávacího řízení.",
+        "url": "https://nen.nipez.cz/file?id=4844396329",
+        "kind": "delivery"
+      },
+      {
+        "text": "Účastník čestně prohlašuje, že splňuje shora uvedené podmínky ekonomické kvalifikace dle § 78 odst. 1 ZZVZ, a že jeho roční obrat dosahoval minimálně 19.000.000 Kč, a to za 3 poslední bezprostředně předcházející účetní období, což dokládá výkazem zisku a ztrát dodavatele za všechna 3 bezprostředně předcházející účetní období, nebo obdobným dokladem podle právního řádu země sídla dodavatele do své elektronické nabídky.",
+        "url": "https://nen.nipez.cz/file?id=4844396329",
+        "kind": "qualification"
+      },
+      {
+        "text": "Účastník rovněž vyplní tabulku níže: Účetní období Roční obrat [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] TECHNICKÁ KVALIFIKACE DLE § 79 ZZVZ Zadavatel požaduje, aby dodavatel (účastník) prokázal splnění technické kvalifikace dle § 79 odst. 2 písm. b) ZZVZ, a to předložením: seznamu významných služeb poskytnutých dodavatelem za poslední 3 roky před zahájením zadávacího řízení, z něhož bude vyplývat, že v uvedeném období realizoval alespoň 5 významných služeb, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně, v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
+        "url": "https://nen.nipez.cz/file?id=4844396329",
+        "kind": "qualification"
+      }
+    ],
+    "complete": false,
+    "warnings": [
+      "ZD.pdf: Dokument nemá dost strojově čitelného textu.",
+      "Příloha č. 2 ZD – Závazný vzor návrhu Smlouvy o realizaci zakázky vč. Přílohy č. 1.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
+    ],
+    "coverage": {
+      "read": 1,
+      "selected": 3,
+      "found": 4,
+      "truncated": 0
+    }
   }
 }
