@@ -4097,15 +4097,6 @@
         "archivedAt": "2026-11-03T22:59:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ209402",
-        "title": "Technické a organizační zajištění akcí",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ209402/technicke-a-organizacni-zajisteni-akci",
-        "deadline": "2026-12-07T22:59:00.000Z",
-        "archivedAt": "2026-10-02T10:00:00.000Z",
-        "status": "unverified",
-        "reason": "Původní zadání se zatím nepodařilo ověřit."
       }
     ]
   }

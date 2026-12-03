@@ -132,6 +132,7 @@ export function processingOverview(review, radar, sources, published, now, evalu
     });
   }
   for (const row of radar.leads) {
+    if (!retainHistory(row.archivedAt, now)) continue;
     archive.set(key(row), {
       id: key(row), title: row.title, url: row.url, deadline: row.deadline, archivedAt: row.archivedAt,
       status: row.processingStatus === "pending" || row.processingStatus === "needs-verification"
