@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T20:39:10.895Z",
+  "generatedAt": "2026-12-04T05:22:22.324Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -18,204 +18,26 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 120,
+      "count": 122,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 68,
+      "count": 70,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 70,
-      "warnings": [
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00034664: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00009501: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030276: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032530: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000236: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00010851: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00028358: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00012881: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-16-V00001067: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024209: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00022428: HTTP 503"
-      ],
-      "retryQueue": [
-        {
-          "code": "N006/26/V00034664",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00034664",
-          "title": "Podpora stávajícího on premise řešení audiovizuálních (AVK) konferencí  ",
-          "summary": {
-            "kod": "N006/26/V00034664",
-            "nazev": "Podpora stávajícího on premise řešení audiovizuálních (AVK) konferencí  ",
-            "zadavatelNazev": "Státní úřad pro jadernou bezpečnost",
-            "podaniLhuta": "2026-11-05T23:59:59"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/19/V00009501",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00009501",
-          "title": "Propagace eGovernentu v PPC systémech , na YouTube a Facebooku",
-          "summary": {
-            "kod": "N006/19/V00009501",
-            "nazev": "Propagace eGovernentu v PPC systémech , na YouTube a Facebooku",
-            "zadavatelNazev": "Ministerstvo vnitra",
-            "podaniLhuta": "2019-04-24T10:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/26/V00030276",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030276",
-          "title": "NMVP, Kolibiska – objekt pro multimediální prezentaci, Identifikační číslo 134V151000170",
-          "summary": {
-            "kod": "N006/26/V00030276",
-            "nazev": "NMVP, Kolibiska – objekt pro multimediální prezentaci, Identifikační číslo 134V151000170",
-            "zadavatelNazev": "Národní muzeum v přírodě",
-            "podaniLhuta": "2026-09-30T09:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/26/V00032530",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032530",
-          "title": "Dodavatel produkčních služeb pro r. 2027 a 2028",
-          "summary": {
-            "kod": "N006/26/V00032530",
-            "nazev": "Dodavatel produkčních služeb pro r. 2027 a 2028",
-            "zadavatelNazev": "České Budějovice - Evropské hlavní město kultury 2028, z.ú.",
-            "podaniLhuta": "2026-10-23T10:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/26/P00000236",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000236",
-          "title": "Předběžné tržní konzultace - Edukační centrum, audiovizuální technika",
-          "summary": {
-            "kod": "N006/26/P00000236",
-            "nazev": "Předběžné tržní konzultace - Edukační centrum, audiovizuální technika",
-            "zadavatelNazev": "Ministerstvo obrany",
-            "podaniLhuta": null
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/26/V00010851",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00010851",
-          "title": "REALIZACE TIŠŠÍHO PYROMUZIKÁLNÍHO OHŇOSTROJE A DOPROVODNÉHO MULTIMEDIÁLNÍHO PROGRAMU V RÁMCI XXXII. MĚSTSKÝCH SLAVNOSTÍ PARDUBICE 2026",
-          "summary": {
-            "kod": "N006/26/V00010851",
-            "nazev": "REALIZACE TIŠŠÍHO PYROMUZIKÁLNÍHO OHŇOSTROJE A DOPROVODNÉHO MULTIMEDIÁLNÍHO PROGRAMU V RÁMCI XXXII. MĚSTSKÝCH SLAVNOSTÍ PARDUBICE 2026",
-            "zadavatelNazev": "Statutární město Pardubice",
-            "podaniLhuta": "2026-05-21T14:30:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/26/V00028358",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00028358",
-          "title": "Opravy, pravidelná preventivní údržba, odborné prohlídky a odborné zkoušky výtahů, vyprošťovací služba v budově OSSZ Trutnov",
-          "summary": {
-            "kod": "N006/26/V00028358",
-            "nazev": "Opravy, pravidelná preventivní údržba, odborné prohlídky a odborné zkoušky výtahů, vyprošťovací služba v budově OSSZ Trutnov",
-            "zadavatelNazev": "Česká správa sociálního zabezpečení",
-            "podaniLhuta": "2026-09-15T09:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/26/V00012881",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00012881",
-          "title": "Nákup reprodukčního a projekčního vybavení",
-          "summary": {
-            "kod": "N006/26/V00012881",
-            "nazev": "Nákup reprodukčního a projekčního vybavení",
-            "zadavatelNazev": "Ministerstvo obrany",
-            "podaniLhuta": "2026-05-15T07:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/16/V00001067",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-16-V00001067",
-          "title": "Reklamní kampaň Vinobraní na Pražském hradě 2016",
-          "summary": {
-            "kod": "N006/16/V00001067",
-            "nazev": "Reklamní kampaň Vinobraní na Pražském hradě 2016",
-            "zadavatelNazev": "Správa Pražského hradu",
-            "podaniLhuta": "2016-05-31T16:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/26/V00024209",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024209",
-          "title": "Dukla sportovní – rekonstrukce basketbalové haly - dodávka a instalace zobrazovací, časoměrné, audiovizuální a řídicí technologie",
-          "summary": {
-            "kod": "N006/26/V00024209",
-            "nazev": "Dukla sportovní – rekonstrukce basketbalové haly - dodávka a instalace zobrazovací, časoměrné, audiovizuální a řídicí technologie",
-            "zadavatelNazev": "Statutární město Pardubice",
-            "podaniLhuta": "2026-09-10T10:20:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/22/V00022428",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00022428",
-          "title": "Nákup fotografické a videokomunikační techniky",
-          "summary": {
-            "kod": "N006/22/V00022428",
-            "nazev": "Nákup fotografické a videokomunikační techniky",
-            "zadavatelNazev": "Ministerstvo vnitra",
-            "podaniLhuta": "2022-09-08T10:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-03T20:39:10.895Z",
-          "lastAttemptAt": "2026-12-03T20:39:10.895Z",
-          "error": "HTTP 503"
-        }
-      ]
+      "count": 80,
+      "warnings": [],
+      "retryQueue": []
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 520,
+      "count": 544,
       "warnings": []
     },
     {
@@ -233,7 +55,7 @@
     {
       "id": "media-signals",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "warnings": []
     },
     {
@@ -402,7 +224,7 @@
       "procedureType": "Sluzby / Otevřená výzva",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-12-03T20:39:10.895Z",
+      "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "status": "open",
       "fingerprint": "f969f23a543db92d9722",
       "relevance": {
@@ -878,7 +700,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-12-03T20:39:10.895Z",
+      "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -1005,7 +827,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-03T20:39:10.895Z",
+      "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "status": "open",
       "fingerprint": "9b9fca5189035718524f",
       "relevance": {
@@ -1141,7 +963,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-03T20:39:10.895Z",
+      "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -1250,8 +1072,8 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-03T20:39:10.895Z",
-    "status": "attention",
+    "updatedAt": "2026-12-04T05:22:22.324Z",
+    "status": "ok",
     "reviews": {
       "pending": 0,
       "retry": 0,
@@ -1263,16 +1085,11 @@
     "radar": {
       "pending": 2,
       "resolved": 11,
-      "rejected": 46,
+      "rejected": 45,
       "expired": 158,
       "needs-verification": 13
     },
-    "sources": [
-      {
-        "id": "nen",
-        "error": "11 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
-      }
-    ],
+    "sources": [],
     "items": [],
     "history": []
   }

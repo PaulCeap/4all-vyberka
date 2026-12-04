@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:39:10.895Z",
+  "updatedAt": "2026-12-04T05:22:22.324Z",
   "counts": {
     "pending": 0,
     "retry": 0,
@@ -8,7 +8,7 @@
     "expired": 24,
     "inactive": 10
   },
-  "reviewedCount": 4,
+  "reviewedCount": 0,
   "pendingCount": 0,
   "attentionCount": 6,
   "failedCount": 2,
@@ -166,7 +166,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-12-03T09:00:00.000Z"
     },
     {
@@ -261,7 +261,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-09T08:00:00.000Z"
     },
     {
@@ -359,7 +359,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-19T09:00:00.000Z"
     },
     {
@@ -457,7 +457,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-12T09:00:00.000Z"
     },
     {
@@ -552,7 +552,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -626,7 +626,12 @@
       "verifiedFacts": [],
       "factsReviewedAt": null,
       "reviewComplete": true,
-      "reviewCoverage": null,
+      "reviewCoverage": {
+        "read": 6,
+        "selected": 6,
+        "found": 10,
+        "truncated": 0
+      },
       "reviewWarnings": [],
       "cpv": [
         "79950000"
@@ -649,7 +654,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "nen:N006/26/V00032165",
@@ -760,7 +765,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-06T09:00:00.000Z"
     },
     {
@@ -814,7 +819,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-05T12:32:36.236Z"
     },
     {
@@ -882,7 +887,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-09T12:00:00.000Z"
     },
     {
@@ -950,7 +955,7 @@
       "firstQueuedAt": "2026-10-27T09:54:11.118Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-04T07:00:00.000Z"
     },
     {
@@ -1004,7 +1009,7 @@
       "firstQueuedAt": "2026-10-27T09:54:11.118Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -1046,7 +1051,7 @@
       "firstQueuedAt": "2026-10-28T10:40:53.265Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-26T09:00:00.000Z"
     },
     {
@@ -1088,7 +1093,7 @@
       "firstQueuedAt": "2026-10-28T10:40:53.265Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-26T09:00:00.000Z"
     },
     {
@@ -1153,7 +1158,7 @@
       "firstQueuedAt": "2026-10-31T10:28:10.711Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-10T08:00:00.000Z"
     },
     {
@@ -1195,7 +1200,7 @@
       "firstQueuedAt": "2026-11-02T12:39:12.795Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-11T08:00:00.000Z"
     },
     {
@@ -1250,7 +1255,7 @@
       "firstQueuedAt": "2026-11-03T12:04:45.535Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -1292,7 +1297,7 @@
       "firstQueuedAt": "2026-11-05T12:32:36.236Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-19T11:00:00.000Z"
     },
     {
@@ -1362,7 +1367,7 @@
       "firstQueuedAt": "2026-11-05T12:32:36.236Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-12T07:00:00.000Z"
     },
     {
@@ -1404,7 +1409,7 @@
       "firstQueuedAt": "2026-11-05T12:32:36.236Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-19T11:00:00.000Z"
     },
     {
@@ -1456,7 +1461,7 @@
       "firstQueuedAt": "2026-11-05T12:32:36.236Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-09T13:00:00.000Z"
     },
     {
@@ -1506,7 +1511,7 @@
       "firstQueuedAt": "2026-11-06T12:15:04.866Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-16T07:00:00.000Z"
     },
     {
@@ -1563,7 +1568,7 @@
       "firstQueuedAt": "2026-11-06T12:15:04.866Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -1658,7 +1663,7 @@
       "firstQueuedAt": "2026-11-07T11:11:24.717Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-30T09:00:00.000Z"
     },
     {
@@ -1700,7 +1705,7 @@
       "firstQueuedAt": "2026-11-07T11:11:24.717Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -1758,7 +1763,7 @@
       "firstQueuedAt": "2026-11-09T13:03:43.749Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-17T13:38:33.584Z"
     },
     {
@@ -1808,7 +1813,7 @@
       "firstQueuedAt": "2026-11-09T13:03:43.749Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-17T13:38:33.584Z"
     },
     {
@@ -1854,7 +1859,7 @@
       "firstQueuedAt": "2026-11-10T12:48:31.920Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "zakazky-gov:RVZ2600298722",
@@ -1895,7 +1900,7 @@
       "firstQueuedAt": "2026-11-11T11:58:07.364Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-30T10:00:00.000Z"
     },
     {
@@ -1937,7 +1942,7 @@
       "firstQueuedAt": "2026-11-11T11:58:07.364Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-23T09:00:00.000Z"
     },
     {
@@ -1979,7 +1984,7 @@
       "firstQueuedAt": "2026-11-11T11:58:07.364Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-30T10:00:00.000Z"
     },
     {
@@ -2037,7 +2042,7 @@
       "firstQueuedAt": "2026-11-12T12:57:06.623Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-23T09:00:00.000Z"
     },
     {
@@ -2069,7 +2074,12 @@
       "verifiedFacts": [],
       "factsReviewedAt": null,
       "reviewComplete": true,
-      "reviewCoverage": null,
+      "reviewCoverage": {
+        "read": 1,
+        "selected": 1,
+        "found": 1,
+        "truncated": 0
+      },
       "reviewWarnings": [],
       "cpv": [
         "79800000"
@@ -2092,7 +2102,7 @@
       "firstQueuedAt": "2026-11-19T13:33:00.018Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "ted:807233-2026",
@@ -2143,7 +2153,7 @@
       "firstQueuedAt": "2026-11-19T13:33:00.018Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-27T14:00:38.286Z"
     },
     {
@@ -2217,8 +2227,8 @@
       ],
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-03T20:39:10.895Z",
-      "lastSeenAt": "2026-12-03T20:39:10.895Z",
+      "firstSeenAt": "2026-12-04T05:22:22.324Z",
+      "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "status": "reviewed",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -2233,7 +2243,7 @@
       "firstQueuedAt": "2026-11-23T14:57:51.375Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "nen:N006/26/V00038439",
@@ -2283,7 +2293,7 @@
       "firstQueuedAt": "2026-11-24T14:59:57.100Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "zakazky-gov:RVZ2600301861",
@@ -2326,7 +2336,7 @@
       "firstQueuedAt": "2026-11-25T14:38:40.534Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "tenderarena:P26V00351440",
@@ -2367,7 +2377,7 @@
       "firstQueuedAt": "2026-11-25T14:38:40.534Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-25T14:38:40.534Z"
     },
     {
@@ -2428,8 +2438,8 @@
       ],
       "procedureType": "Sluzby / Otevřená výzva",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-03T20:39:10.895Z",
-      "lastSeenAt": "2026-12-03T20:39:10.895Z",
+      "firstSeenAt": "2026-12-04T05:22:22.324Z",
+      "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -2444,7 +2454,7 @@
       "firstQueuedAt": "2026-11-26T14:02:01.324Z",
       "lastAttemptAt": "2026-12-03T20:39:10.895Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "zakazky-gov:RVZ2600302572",
@@ -2489,7 +2499,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "tenderarena:P26V00351640",
@@ -2530,7 +2540,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-11-27T14:00:38.286Z"
     },
     {
@@ -2589,7 +2599,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": "2026-12-02T22:41:09.378Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -2673,8 +2683,8 @@
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-03T20:39:10.895Z",
-      "lastSeenAt": "2026-12-03T20:39:10.895Z",
+      "firstSeenAt": "2026-12-04T05:22:22.324Z",
+      "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "status": "reviewed",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -2689,7 +2699,7 @@
       "firstQueuedAt": "2026-12-02T22:41:09.378Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     },
     {
       "id": "ted:840616-2026",
@@ -2747,7 +2757,7 @@
       "firstQueuedAt": "2026-12-03T04:00:38.112Z",
       "lastAttemptAt": "2026-12-03T04:00:38.112Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z",
+      "updatedAt": "2026-12-04T05:22:22.324Z",
       "archivedAt": "2026-12-03T04:00:38.112Z"
     },
     {
@@ -2801,8 +2811,8 @@
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-03T20:39:10.895Z",
-      "lastSeenAt": "2026-12-03T20:39:10.895Z",
+      "firstSeenAt": "2026-12-04T05:22:22.324Z",
+      "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -2817,7 +2827,7 @@
       "firstQueuedAt": "2026-12-03T20:39:10.895Z",
       "lastAttemptAt": "2026-12-03T20:39:10.895Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-03T20:39:10.895Z"
+      "updatedAt": "2026-12-04T05:22:22.324Z"
     }
   ]
 }
