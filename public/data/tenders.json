@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:22:22.324Z",
+  "generatedAt": "2026-12-05T13:30:31.781Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 9,
+    "total": 8,
     "newThisRun": 3,
-    "strong": 3,
-    "closingSoon": 4,
+    "strong": 2,
+    "closingSoon": 3,
     "unresolvedOrigin": 0,
     "invalidRows": 0
   },
@@ -18,13 +18,13 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 122,
+      "count": 23,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 70,
+      "count": 15,
       "warnings": []
     },
     {
@@ -37,13 +37,13 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 544,
+      "count": 469,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
       "ok": true,
-      "count": 69,
+      "count": 70,
       "warnings": []
     },
     {
@@ -66,72 +66,6 @@
     }
   ],
   "tenders": [
-    {
-      "id": "nen:N006/26/V00038439",
-      "source": "nen",
-      "sourceId": "N006/26/V00038439",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038439",
-      "title": "Poptávkové řízení - Monitoring médií",
-      "buyer": "Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha",
-      "summary": "Předmětem plnění poptávkového řízení je průběžný monitoring médií pro zadavatele v kalendářním roce 2027 a 2028 po dobu 24 měsíců.",
-      "country": "CZ",
-      "region": "Hlavní město Praha",
-      "publishedAt": "2026-11-24T13:56:00.000Z",
-      "deadline": "2026-12-04T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 100000,
-        "currency": "CZK"
-      },
-      "valueSource": null,
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewCoverage": null,
-      "reviewWarnings": [
-        "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné."
-      ],
-      "cpv": [
-        "72310000"
-      ],
-      "procedureType": "Sluzby / Otevřená výzva",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-24T14:59:57.100Z",
-      "lastSeenAt": "2026-12-02T22:41:09.378Z",
-      "status": "open",
-      "fingerprint": "0a3c3234e80275616efb",
-      "relevance": {
-        "score": 80,
-        "level": "strong",
-        "reasons": [
-          "V poptávaném plnění je PR & komunikace."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "pr",
-            "label": "PR & komunikace",
-            "score": 80
-          }
-        ],
-        "deadlineDays": 1
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
     {
       "id": "nen:N006/26/V00038638",
       "source": "nen",
@@ -224,7 +158,7 @@
       "procedureType": "Sluzby / Otevřená výzva",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-12-04T05:22:22.324Z",
+      "lastSeenAt": "2026-12-05T13:30:31.781Z",
       "status": "open",
       "fingerprint": "f969f23a543db92d9722",
       "relevance": {
@@ -241,7 +175,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 4
+        "deadlineDays": 2
       },
       "assessment": {
         "status": "needs-information",
@@ -323,7 +257,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 34
+        "deadlineDays": 32
       },
       "assessment": {
         "status": "needs-information",
@@ -355,10 +289,7 @@
       "publishedAt": "2026-10-02T09:11:00.000Z",
       "deadline": "2026-12-07T07:00:00.000Z",
       "deadlineTimeKnown": true,
-      "value": {
-        "amount": 12892561.98,
-        "currency": "CZK"
-      },
+      "value": null,
       "valueSource": "ted",
       "verifiedFacts": [
         {
@@ -454,11 +385,11 @@
             "score": 65
           }
         ],
-        "deadlineDays": 4
+        "deadlineDays": 2
       },
       "assessment": {
-        "status": "ready-for-decision",
-        "label": "Podklady připravené k rozhodnutí",
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
         "requirements": [
           {
             "text": "- zakázku obdobného charakteru typu B, kterou se rozumí zakázka na poskytování služeb, jejichž předmětem bylo technické a organizační zajištění celodenní akce pro alespoň 80 účastníků s tlumočením do cizího jazyka a zajištěním občerstvení; Zadavatel požaduje, aby dodavatel v rámci tohoto kritéria technické kvalifikace prokázal, že má za poslední 3 roky před zahájením tohoto zadávacího řízení zkušenosti alespoň se 2 zakázkami obdobného charakteru typu A a současně alespoň se 2 zakázkami obdobného charakteru typu B; dodavatel prokáže splnění tohoto kritéria předložením seznamu významných služeb poskytnutých za posledních 3 roky před zahájením tohoto zadávacího řízení s tím, že dodavatel seznam významných služeb zpracuje minimálně v rozsahu a formátu informací, které obsahuje příloha č. 3 této zadávací dokumentace.",
@@ -483,7 +414,9 @@
             "kind": "evaluation"
           }
         ],
-        "gaps": [],
+        "gaps": [
+          "Rozpočet není doložený."
+        ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
           "Ověřit kapacitu týmu a náklady realizace."
@@ -492,122 +425,66 @@
       }
     },
     {
-      "id": "nen:N006/26/V00036742",
-      "source": "nen",
-      "sourceId": "N006/26/V00036742",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036742",
-      "title": "Městský zpravodaj Jílovská sova, grafické zpracování, tisk a dodávání",
-      "buyer": "Město Jílové",
-      "summary": "Předmětem veřejné zakázky v tomto zadávacím řízení je: a) zpracování prvotního grafického návrhu periodika z podkladů předložených zadavatelem (redakční radou zpravodaje Jílovská sova) ve formátech WORD, EXCEL, PDF, JPG, aj. (zahrnuje třídění a uspořádání článků do „matrice“, úpravy formátů, výběr typu, velikosti, barvy písma, posouzení kvality a výběr fotografií, aj.), b) předložení prvotního grafického návrhu k úpravám a korekcím redakční radě, c) provedení (zapracování) změn, připomínek, doplnění do původního návrhu, d) předložení upraveného prvotního návrhu redakční radě ke konečnému odsouhlasení, e) vytvoření finálních tiskových dat (= souboru finální grafické verze aktuálního vydání zpravodaje pro tisk ve formátu PDF) a jejich předání redakční radě (+ současně předání určenému zástupci tiskárny zodpovědnému za tisk), f) vytvoření finální webové podoby periodika a její předání redakční radě zpravodaje, -------------------------------------------------------------------------------------------------------- g) provedení tisku (z finálního datového a grafického souboru předaného tiskárně zadavatelem) a h) dodání nákladu jednotlivých vydání městského zpravodaje Jílovská sova, požadováno je dodávání celého měsíčního nákladu zpravodaje zadavateli na místa plnění dle této zadávací dokumentace, shodně specifikováno v ustanovení příslušného článku návrhu Smlouvy o dílo, viz příloha č. 3 této zadávací dokumentace Zadavatel dle ustanovení § 35 ZZVZ č. 134/2016 Sb., rozdělil předmětnou VZ na dvě části. Výsledkem může být uzavření 2 smluv se dvěma dodavateli.",
+      "id": "ted:768375-2026",
+      "source": "ted",
+      "sourceId": "768375-2026",
+      "url": "https://ted.europa.eu/cs/notice/-/detail/768375-2026",
+      "title": "Technické a organizační zajištění akcí OPŽP a OPST 2027 - 2029",
+      "buyer": "Česká republika - Ministerstvo životního prostředí",
+      "summary": "Předmětem veřejné zakázky je zajištění technické a organizační podpory při přípravě a realizaci akcí pořádaných za účelem implementace Operačního programu Životní prostředí 2021–2027 (dále „OPŽP“) a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034 a Operačního programu Spravedlivá transformace (dále „OPST“) 2021–2027 a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034. Jedná se především o zajištění zasedání monitorovacích výborů, jednání zástupců implementační struktury vč. Evropské komise, konferencí, seminářů či workshopů pro žadatele a příjemce dotace atp. Technická a organizační podpora akcí zahrnuje zejména zajištění jednacích prostor, techniky (tlumočnická technika, ozvučení prostor, projekční technika), tlumočení (do anglického jazyka: simultánní, konsekutivní nebo AI technologiemi), nahrávání či streamování jednání včetně přepisu záznamu, zajištění občerstvení, přepravy, případně rezervace ubytování pro účastníky zasedání či zajištění moderování akce a další služby spojené se zajištěním akcí.",
       "country": "CZ",
-      "region": "Ústecký kraj",
-      "publishedAt": "2026-11-19T06:48:00.000Z",
-      "deadline": "2026-12-07T14:00:00.000Z",
+      "region": "Česko",
+      "publishedAt": "2026-11-05T00:00:00.000Z",
+      "deadline": "2026-12-07T07:00:00.000Z",
       "deadlineTimeKnown": true,
       "value": {
-        "amount": 520000,
+        "amount": 12892561.98,
         "currency": "CZK"
       },
-      "valueSource": "nen",
-      "verifiedFacts": [
-        {
-          "text": "VZ, Grafické zpracování, viz specifikováno v čl. 1. této výzvy Předmět veřejné zakázky, odrážky a) až f)",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "scope"
-        },
-        {
-          "text": "b) zpravodaj je dlouhodobě vydáván ve čtenářsky ustáleném formátu, grafické podobě, a s tradičním řazením rubrik, zadavatel připouští pro oblast grafického zpracování možnost návrhu určitých úprav a odlišností v průběhu zpracování až prvních 3 vydání zpravodaje zhotovitelem, a to v úvodu předmětného období plnění VZ, navržené změny budou se zadavatelem v dostatečném předstihu konzultovány a předloženy zadavateli k odsouhlasení.",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "delivery"
-        },
-        {
-          "text": "VZ, Tisk a dodávání zpravodaje na místo plnění, viz specifikováno v čl. 1. této výzvy Předmět veřejné zakázky, odrážky g) +h)",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "delivery"
-        },
-        {
-          "text": "Technická kvalifikace Zhotovitel prokáže technickou kvalifikaci doložením seznamu alespoň 3 zakázek obdobného charakteru (grafické zpracování časopisu, zpravodaje či novin, a obdobně tisk a dodávání časopisu, zpravodaje či novin), realizovaných za maximálně poslední 3 roky.",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "qualification"
-        },
-        {
-          "text": "VZ, Grafické zpracování, budou ve finančním objemu min. 40.000,00 Kč bez DPH za každou zakázku.",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "scope"
-        },
-        {
-          "text": "Příslušnou variantu smlouvy (3A, 3B, 3C), předloží uchazeč ve třech vyhotoveních, z nichž jedno bude součástí nabídky uchazeče, a 2 vyhotovení budou samostatně oddělena od nabídky.",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "submission"
-        },
-        {
-          "text": "Prokázání kvalifikace – uchazeč přiloží dokumenty prokazující splnění své kvalifikace požadované zadavatelem, ve všech bodech dle článku 6. této výzvy",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "qualification"
-        },
-        {
-          "text": "Nejvýhodnější nabídka bude ta s nejnižší nabídkovou cenou.",
-          "url": "https://nen.nipez.cz/file?id=4828543721",
-          "kind": "evaluation"
-        }
-      ],
-      "factsReviewedAt": "2026-12-03T20:39:10.895Z",
+      "valueSource": null,
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
       "reviewComplete": true,
-      "reviewCoverage": {
-        "read": 1,
-        "selected": 1,
-        "found": 1,
-        "truncated": 0
-      },
-      "reviewWarnings": [],
-      "cpv": [
-        "79800000"
+      "reviewCoverage": null,
+      "reviewWarnings": [
+        "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy."
       ],
-      "procedureType": "Sluzby / Otevřená výzva",
+      "cpv": [
+        "79950000",
+        "79951000",
+        "79952000"
+      ],
+      "procedureType": "services, services",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-19T13:33:00.018Z",
-      "lastSeenAt": "2026-11-19T13:33:00.018Z",
+      "firstSeenAt": "2026-12-05T13:30:31.781Z",
+      "lastSeenAt": "2026-12-05T13:30:31.781Z",
       "status": "open",
-      "fingerprint": "9dc5160cfc180d7c98a6",
+      "fingerprint": "0dd620b2c00532ed0017",
       "relevance": {
         "score": 55,
         "level": "good",
         "reasons": [
-          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Tvorba obsahu. Počítat také s nákupem médií nebo dodávkou tisku podle zadání."
+          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy."
         ],
         "negativeSignals": [],
         "categories": [
           {
-            "id": "content",
-            "label": "Tvorba obsahu",
+            "id": "marketing",
+            "label": "Marketing & eventy",
             "score": 55
           }
         ],
-        "deadlineDays": 4
+        "deadlineDays": 2
       },
       "assessment": {
-        "status": "ready-for-decision",
-        "label": "Podklady připravené k rozhodnutí",
-        "requirements": [
-          {
-            "text": "Technická kvalifikace Zhotovitel prokáže technickou kvalifikaci doložením seznamu alespoň 3 zakázek obdobného charakteru (grafické zpracování časopisu, zpravodaje či novin, a obdobně tisk a dodávání časopisu, zpravodaje či novin), realizovaných za maximálně poslední 3 roky.",
-            "url": "https://nen.nipez.cz/file?id=4828543721",
-            "kind": "qualification"
-          },
-          {
-            "text": "Prokázání kvalifikace – uchazeč přiloží dokumenty prokazující splnění své kvalifikace požadované zadavatelem, ve všech bodech dle článku 6. této výzvy",
-            "url": "https://nen.nipez.cz/file?id=4828543721",
-            "kind": "qualification"
-          }
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
-        "evaluation": [
-          {
-            "text": "Nejvýhodnější nabídka bude ta s nejnižší nabídkovou cenou.",
-            "url": "https://nen.nipez.cz/file?id=4828543721",
-            "kind": "evaluation"
-          }
-        ],
-        "gaps": [],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
           "Ověřit kapacitu týmu a náklady realizace."
@@ -700,7 +577,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-12-04T05:22:22.324Z",
+      "lastSeenAt": "2026-12-05T13:30:31.781Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -722,7 +599,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 18
+        "deadlineDays": 16
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -827,7 +704,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-04T05:22:22.324Z",
+      "lastSeenAt": "2026-12-05T13:30:31.781Z",
       "status": "open",
       "fingerprint": "9b9fca5189035718524f",
       "relevance": {
@@ -844,7 +721,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 34
+        "deadlineDays": 32
       },
       "assessment": {
         "status": "needs-information",
@@ -963,7 +840,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-04T05:22:22.324Z",
+      "lastSeenAt": "2026-12-05T13:30:31.781Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -980,7 +857,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 34
+        "deadlineDays": 32
       },
       "assessment": {
         "status": "needs-information",
@@ -1051,7 +928,7 @@
             "score": 42
           }
         ],
-        "deadlineDays": 11
+        "deadlineDays": 9
       },
       "assessment": {
         "status": "needs-information",
@@ -1072,22 +949,22 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-04T05:22:22.324Z",
+    "updatedAt": "2026-12-05T13:30:31.781Z",
     "status": "ok",
     "reviews": {
       "pending": 0,
       "retry": 0,
-      "needs-review": 6,
-      "reviewed": 4,
+      "needs-review": 7,
+      "reviewed": 3,
       "expired": 24,
-      "inactive": 10
+      "inactive": 9
     },
     "radar": {
-      "pending": 2,
-      "resolved": 11,
-      "rejected": 45,
-      "expired": 158,
-      "needs-verification": 13
+      "pending": 0,
+      "resolved": 10,
+      "rejected": 40,
+      "expired": 156,
+      "needs-verification": 9
     },
     "sources": [],
     "items": [],
