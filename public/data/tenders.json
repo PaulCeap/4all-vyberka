@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T13:30:31.781Z",
+  "generatedAt": "2026-12-06T13:43:42.390Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -8,7 +8,7 @@
   },
   "stats": {
     "total": 8,
-    "newThisRun": 3,
+    "newThisRun": 2,
     "strong": 2,
     "closingSoon": 3,
     "unresolvedOrigin": 0,
@@ -18,13 +18,13 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 23,
+      "count": 1,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 15,
+      "count": 1,
       "warnings": []
     },
     {
@@ -37,7 +37,7 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 469,
+      "count": 390,
       "warnings": []
     },
     {
@@ -158,7 +158,7 @@
       "procedureType": "Sluzby / Otevřená výzva",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-12-05T13:30:31.781Z",
+      "lastSeenAt": "2026-12-06T13:43:42.390Z",
       "status": "open",
       "fingerprint": "f969f23a543db92d9722",
       "relevance": {
@@ -175,7 +175,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 2
+        "deadlineDays": 1
       },
       "assessment": {
         "status": "needs-information",
@@ -257,7 +257,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 32
+        "deadlineDays": 31
       },
       "assessment": {
         "status": "needs-information",
@@ -385,7 +385,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 2
+        "deadlineDays": 1
       },
       "assessment": {
         "status": "needs-information",
@@ -457,7 +457,7 @@
       "procedureType": "services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-05T13:30:31.781Z",
-      "lastSeenAt": "2026-12-05T13:30:31.781Z",
+      "lastSeenAt": "2026-12-06T13:43:42.390Z",
       "status": "open",
       "fingerprint": "0dd620b2c00532ed0017",
       "relevance": {
@@ -474,7 +474,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 2
+        "deadlineDays": 1
       },
       "assessment": {
         "status": "needs-information",
@@ -577,7 +577,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-12-05T13:30:31.781Z",
+      "lastSeenAt": "2026-12-06T13:43:42.390Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -599,7 +599,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 16
+        "deadlineDays": 15
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -704,7 +704,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-05T13:30:31.781Z",
+      "lastSeenAt": "2026-12-06T13:43:42.390Z",
       "status": "open",
       "fingerprint": "9b9fca5189035718524f",
       "relevance": {
@@ -721,7 +721,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 32
+        "deadlineDays": 31
       },
       "assessment": {
         "status": "needs-information",
@@ -840,7 +840,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-05T13:30:31.781Z",
+      "lastSeenAt": "2026-12-06T13:43:42.390Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -857,7 +857,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 32
+        "deadlineDays": 31
       },
       "assessment": {
         "status": "needs-information",
@@ -928,7 +928,7 @@
             "score": 42
           }
         ],
-        "deadlineDays": 9
+        "deadlineDays": 8
       },
       "assessment": {
         "status": "needs-information",
@@ -949,21 +949,21 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-05T13:30:31.781Z",
+    "updatedAt": "2026-12-06T13:43:42.390Z",
     "status": "ok",
     "reviews": {
       "pending": 0,
       "retry": 0,
       "needs-review": 7,
       "reviewed": 3,
-      "expired": 24,
+      "expired": 23,
       "inactive": 9
     },
     "radar": {
-      "pending": 0,
+      "pending": 1,
       "resolved": 10,
       "rejected": 40,
-      "expired": 156,
+      "expired": 148,
       "needs-verification": 9
     },
     "sources": [],
