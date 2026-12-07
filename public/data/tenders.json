@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T13:43:42.390Z",
+  "generatedAt": "2026-12-07T15:46:19.318Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 8,
+    "total": 5,
     "newThisRun": 2,
-    "strong": 2,
-    "closingSoon": 3,
+    "strong": 1,
+    "closingSoon": 1,
     "unresolvedOrigin": 0,
     "invalidRows": 0
   },
@@ -18,13 +18,13 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 1,
+      "count": 139,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 1,
+      "count": 73,
       "warnings": []
     },
     {
@@ -37,7 +37,7 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 390,
+      "count": 472,
       "warnings": []
     },
     {
@@ -55,7 +55,7 @@
     {
       "id": "media-signals",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "warnings": []
     },
     {
@@ -66,154 +66,6 @@
     }
   ],
   "tenders": [
-    {
-      "id": "nen:N006/26/V00038638",
-      "source": "nen",
-      "sourceId": "N006/26/V00038638",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038638",
-      "title": "Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030",
-      "buyer": "Obec Petrovice u Karviné",
-      "summary": "Předmětem veřejné zakázky je uzavření smlouvy na výrobu zpravodajských videoreportáží, diskusních pořadů, celodenních záznamů obecních slavností a fotodokumentace významných akcí obce Petrovice u Karviné, včetně zřízení a provozování zpravodajského televizního portálu a výroby a vysílání Petrovického magazínu, v období od 1. 1. 2027 do 31. 12. 2030. Část předmětu veřejné zakázky, spočívající ve výrobě 16 kusů videoreportáží a související fotodokumentace z projektových akcí realizovaných v roce 2027, bude spolufinancována z programu Interreg Česko–Polsko 2021–2027 v rámci projektu „Sousedská setkání napříč generacemi“, registrační číslo CZ.11.04.02/00/23_003/0000151.",
-      "country": "CZ",
-      "region": "Moravskoslezský kraj",
-      "publishedAt": "2026-11-25T20:40:00.000Z",
-      "deadline": "2026-12-07T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 1300000,
-        "currency": "CZK"
-      },
-      "valueSource": "https://nen.nipez.cz/file?id=4835342845",
-      "verifiedFacts": [
-        {
-          "text": "Interní číslo zakázky VZ 15/2026 Název zakázky Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030 Druh zakázky služby CPV 92100000-2 Služby v oblasti filmu a videa Datum prohlídky místa plnění S ohledem na předmět zakázky se nekoná.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "scope"
-        },
-        {
-          "text": "VYMEZENÍ PŘEDMĚTU VEŘEJNÉ ZAKÁZKY Předmětem veřejné zakázky je uzavření smlouvy na výrobu zpravodajských videoreportáží, diskusních pořadů, celodenních záznamů obecních slavností a fotodokumentace významných akcí obce Petrovice u Karviné, včetně zřízení a provozování zpravodajského televizního portálu a výroby a vysílání Petrovického magazínu, v období od 1. 1. 2027 do 31. 12. 2030.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "scope"
-        },
-        {
-          "text": "Část předmětu veřejné zakázky, spočívající ve výrobě 16 kusů videoreportáží a související fotodokumentace z projektových akcí realizovaných v roce 2027, bude spolufinancována z programu Interreg Česko–Polsko 2021–2027 v rámci projektu „Sousedská setkání napříč generacemi“, registrační číslo CZ.11.04.02/00/23_003/0000151.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "delivery"
-        },
-        {
-          "text": "Výroba videoreportáží významných akcí obce Petrovice u Karviné v období let 2027– 2030 v celkovém předpokládaném počtu 288 kusů, z toho 272 kusů běžných zpravodajských videoreportáží zachycujících aktuální dění v obci, kulturní, společenské, sportovní a další významné události a 16 kusů videoreportáží z akcí realizovaných v roce 2027 v rámci projektu „Sousedská setkání napříč generacemi“, spolufinancovaného z programu Interreg Česko–Polsko 2021–2027, registrační číslo CZ.11.04.02/00/23_003/0000151. b.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "delivery"
-        },
-        {
-          "text": "Předpokládaná hodnota zakázky činí cca 1 300 000 Kč bez DPH.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "price"
-        },
-        {
-          "text": "POŽADAVKY NA PROKÁZÁNÍ SPLNĚNÍ KVALIFIKACE 3. 1 Základní způsobilost Způsobilým není dodavatel, který",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "qualification"
-        },
-        {
-          "text": "DPH 100 Dílčí hodnotící kritérium: Nabídková cena včetně DPH Pro hodnocení nabídek je rozhodná celková nabídková cena včetně DPH za celý předpokládaný rozsah plnění veřejné zakázky v období 2027–2030, uvedená v cenové tabulce návrhu smlouvy a na krycím listu nabídky.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "evaluation"
-        },
-        {
-          "text": "Nabídky budou seřazeny dle nabídkové ceny od nejnižší po nejvyšší, přičemž nejvýhodnější nabídkou bude nabídka s nejnižší nabídkovou cenou.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "evaluation"
-        },
-        {
-          "text": "Prokázání kvalifikace a předkládání dokladů",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "qualification"
-        },
-        {
-          "text": "Pokud návrh smlouvy podepíše zmocněná osoba, musí být součástí nabídky dodavatele též příslušná platná plná moc.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "submission"
-        },
-        {
-          "text": "POŽADAVKY NA VARIANTY Zadavatel nepřipouští variantní řešení.",
-          "url": "https://nen.nipez.cz/file?id=4835342845",
-          "kind": "condition"
-        }
-      ],
-      "factsReviewedAt": "2026-12-03T20:39:10.895Z",
-      "reviewComplete": false,
-      "reviewCoverage": {
-        "read": 3,
-        "selected": 4,
-        "found": 6,
-        "truncated": 0
-      },
-      "reviewWarnings": [
-        "Příloha č_1 k ZD - Obchodní podmínky ve formě návrhu smlouvy.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
-      ],
-      "cpv": [
-        "92100000"
-      ],
-      "procedureType": "Sluzby / Otevřená výzva",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-26T14:02:01.324Z",
-      "lastSeenAt": "2026-12-06T13:43:42.390Z",
-      "status": "open",
-      "fingerprint": "f969f23a543db92d9722",
-      "relevance": {
-        "score": 80,
-        "level": "strong",
-        "reasons": [
-          "V poptávaném plnění je Tvorba obsahu."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "content",
-            "label": "Tvorba obsahu",
-            "score": 80
-          }
-        ],
-        "deadlineDays": 1
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [
-          {
-            "text": "POŽADAVKY NA PROKÁZÁNÍ SPLNĚNÍ KVALIFIKACE 3. 1 Základní způsobilost Způsobilým není dodavatel, který",
-            "url": "https://nen.nipez.cz/file?id=4835342845",
-            "kind": "qualification"
-          },
-          {
-            "text": "Prokázání kvalifikace a předkládání dokladů",
-            "url": "https://nen.nipez.cz/file?id=4835342845",
-            "kind": "qualification"
-          }
-        ],
-        "evaluation": [
-          {
-            "text": "DPH 100 Dílčí hodnotící kritérium: Nabídková cena včetně DPH Pro hodnocení nabídek je rozhodná celková nabídková cena včetně DPH za celý předpokládaný rozsah plnění veřejné zakázky v období 2027–2030, uvedená v cenové tabulce návrhu smlouvy a na krycím listu nabídky.",
-            "url": "https://nen.nipez.cz/file?id=4835342845",
-            "kind": "evaluation"
-          },
-          {
-            "text": "Nabídky budou seřazeny dle nabídkové ceny od nejnižší po nejvyšší, přičemž nejvýhodnější nabídkou bude nabídka s nejnižší nabídkovou cenou.",
-            "url": "https://nen.nipez.cz/file?id=4835342845",
-            "kind": "evaluation"
-          }
-        ],
-        "gaps": [
-          "Část příloh nebyla čitelná nebo byla zkrácená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
     {
       "id": "zakazky-gov:RVZ2600298143",
       "source": "zakazky-gov",
@@ -257,7 +109,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 31
+        "deadlineDays": 30
       },
       "assessment": {
         "status": "needs-information",
@@ -266,222 +118,6 @@
         "evaluation": [],
         "gaps": [
           "Rozpočet není doložený.",
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "nen:N006/26/V00021404",
-      "source": "nen",
-      "sourceId": "N006/26/V00021404",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00021404",
-      "title": "Technické a organizační zajištění akcí OPŽP a OPST 2027 - 2029",
-      "buyer": "Ministerstvo životního prostředí",
-      "summary": "Předmětem veřejné zakázky je zajištění technické a organizační podpory při přípravě a realizaci akcí pořádaných za účelem implementace Operačního programu Životní prostředí 2021–2027 (dále „OPŽP“) a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034 a Operačního programu Spravedlivá transformace (dále „OPST“) 2021–2027 a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034. Jedná se především o zajištění zasedání monitorovacích výborů, jednání zástupců implementační struktury vč. Evropské komise, konferencí, seminářů či workshopů pro žadatele a příjemce dotace atp. Technická a organizační podpora akcí zahrnuje zejména zajištění jednacích prostor, techniky (tlumočnická technika, ozvučení prostor, projekční technika), tlumočení (do anglického jazyka: simultánní, konsekutivní nebo AI technologiemi), nahrávání či streamování jednání včetně přepisu záznamu, zajištění občerstvení, přepravy, případně rezervace ubytování pro účastníky zasedání či zajištění moderování akce a další služby spojené se zajištěním akcí.",
-      "country": "CZ",
-      "region": "Česká republika",
-      "publishedAt": "2026-10-02T09:11:00.000Z",
-      "deadline": "2026-12-07T07:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": null,
-      "valueSource": "ted",
-      "verifiedFacts": [
-        {
-          "text": "Předmětem veřejné zakázky je zajištění technické a organizační podpory při přípravě a realizaci akcí pořádaných za účelem implementace Operačního programu Životní prostředí 2021–2027 (dále „OPŽP“) a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034 a Operačního programu Spravedlivá transformace (dále „OPST“) 2021–2027 a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028- 2034.",
-          "url": "https://nen.nipez.cz/file?id=4774320163",
-          "kind": "scope"
-        },
-        {
-          "text": "Předložení nabídky pouze na část předmětu veřejné zakázky se nepřipouští.",
-          "url": "https://nen.nipez.cz/file?id=4774320163",
-          "kind": "condition"
-        },
-        {
-          "text": "Technické a organizační zajištění akcí OPŽP a OPST 2027 - 2029",
-          "url": "https://nen.nipez.cz/file?id=4774320163",
-          "kind": "scope"
-        },
-        {
-          "text": "V případě, že navržený předmět nebo jeho cena nebude odpovídat výše uvedeným požadavkům, je objednatel oprávněn návrh odmítnout a požadovat předložení jiného vhodného předmětu při zachování maximální jednotkové ceny. 1 ks upomínkový předmět v ceně 200 Kč/ks, cena je včetně potisku a grafické přípravy (na základě výběru ze 3 návrhů od poskytovatele).",
-          "url": "https://nen.nipez.cz/file?id=4813573675",
-          "kind": "price"
-        },
-        {
-          "text": "- zakázku obdobného charakteru typu B, kterou se rozumí zakázka na poskytování služeb, jejichž předmětem bylo technické a organizační zajištění celodenní akce pro alespoň 80 účastníků s tlumočením do cizího jazyka a zajištěním občerstvení; Zadavatel požaduje, aby dodavatel v rámci tohoto kritéria technické kvalifikace prokázal, že má za poslední 3 roky před zahájením tohoto zadávacího řízení zkušenosti alespoň se 2 zakázkami obdobného charakteru typu A a současně alespoň se 2 zakázkami obdobného charakteru typu B; dodavatel prokáže splnění tohoto kritéria předložením seznamu významných služeb poskytnutých za posledních 3 roky před zahájením tohoto zadávacího řízení s tím, že dodavatel seznam významných služeb zpracuje minimálně v rozsahu a formátu informací, které obsahuje příloha č. 3 této zadávací dokumentace.",
-          "url": "https://nen.nipez.cz/file?id=4774320163",
-          "kind": "qualification"
-        },
-        {
-          "text": "Každou významnou zakázku obdobného charakteru lze použít pouze jednou pro prokázání splnění technické kvalifikace tzn., že jednu významnou zakázku obdobného charakteru nelze současně započítat pro více typů zakázek a dodavatel musí prokázat 4 různé zakázky obdobného charakteru.",
-          "url": "https://nen.nipez.cz/file?id=4774320163",
-          "kind": "qualification"
-        },
-        {
-          "text": "V případě společné účasti dodavatelů zadavatel v souladu s § 103 odst. 1 písm. f) zákona vyžaduje, aby odpovědnost nesli všichni dodavatelé podávající společnou nabídku společně a nerozdílně; součástí nabídky v případě společné účasti dodavatelů je také písemná dohoda dodavatelů prokazující požadavek zadavatele uvedený ve větě před středníkem.",
-          "url": "https://nen.nipez.cz/file?id=4774320163",
-          "kind": "submission"
-        },
-        {
-          "text": "Nabídková cena za položky kategorie A 80 % 2.",
-          "url": "https://nen.nipez.cz/file?id=4774320163",
-          "kind": "evaluation"
-        },
-        {
-          "text": "Nabídková cena za položky kategorie B 20 %",
-          "url": "https://nen.nipez.cz/file?id=4774320163",
-          "kind": "evaluation"
-        },
-        {
-          "text": "Objednatel je povinen vyplnit v objednávce tyto údaje: pořadové číslo objednávky; specifikaci dílčího plnění, tj. služby a jejich množství a místo plnění; a den ukončení dílčího plnění, tj. nejzazší den, pro splnění dílčího plnění dle objednávky, přičemž tento den nesmí předcházet dni odeslání této objednávky na e-mailovou adresu poskytovatele, ani nesmí být tímto dnem 5 dnů následujících po odeslání této objednávky na e-mailovou adresu poskytovatele.",
-          "url": "https://nen.nipez.cz/file?id=4813573675",
-          "kind": "delivery"
-        },
-        {
-          "text": "pěší vzdálenost od zastávky veřejné dopravy 300 metrů, klimatizované prostory, možnost zatemnění jednacích místností, bezbariérový přístup 1 hod navigace (ukazatele v hotelu, kudy se účastníci dostanou k sálu) 1 ks ozvučení prostor vč. montáže/obsluhy/demontáže techniky před a po celodenním jednání (včetně dopravy, stravy a případného ubytování) 2 ks aktivních reproduktorů s celkovým výkonem minimálně 2 × 1000 W RMS nebo ekvivalent, 1 ks digitálního nebo analogového mixážního pultu s minimálně 8 vstupy, 2 ks bezdrátových mikrofonů, monitor pro řečníka 1 sál osvětlení prostor u akcí pro 100 a více osob vč. montáže/obsluhy/demontáže techniky před a po celodenním jednání (včetně dopravy, stravy a případného ubytování), doplňkové osvětlení nad rámec standardního osvětlení konferenčního prostoru – nasvícení hlavního pódia nebo prostoru pro řečníky, zajištění rovnoměrného osvětlení řečníků vhodného pro fotografování, natáčení a online přenos, architektonické nebo ambientní nasvícení sálu, obsluhu a nastavení osvětlovací techniky po dobu konání akce.",
-          "url": "https://nen.nipez.cz/file?id=4813573675",
-          "kind": "delivery"
-        }
-      ],
-      "factsReviewedAt": "2026-12-03T20:39:10.895Z",
-      "reviewComplete": true,
-      "reviewCoverage": {
-        "read": 6,
-        "selected": 6,
-        "found": 10,
-        "truncated": 0
-      },
-      "reviewWarnings": [],
-      "cpv": [
-        "79950000"
-      ],
-      "procedureType": "Sluzby / Otevřené řízení",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-10-21T15:08:39.037Z",
-      "lastSeenAt": "2026-11-12T12:57:06.623Z",
-      "status": "open",
-      "fingerprint": "a5c599e69d58c05f3b21",
-      "relevance": {
-        "score": 65,
-        "level": "good",
-        "reasons": [
-          "V poptávaném plnění je Tvorba obsahu, Marketing & eventy."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "content",
-            "label": "Tvorba obsahu",
-            "score": 65
-          },
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 65
-          }
-        ],
-        "deadlineDays": 1
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [
-          {
-            "text": "- zakázku obdobného charakteru typu B, kterou se rozumí zakázka na poskytování služeb, jejichž předmětem bylo technické a organizační zajištění celodenní akce pro alespoň 80 účastníků s tlumočením do cizího jazyka a zajištěním občerstvení; Zadavatel požaduje, aby dodavatel v rámci tohoto kritéria technické kvalifikace prokázal, že má za poslední 3 roky před zahájením tohoto zadávacího řízení zkušenosti alespoň se 2 zakázkami obdobného charakteru typu A a současně alespoň se 2 zakázkami obdobného charakteru typu B; dodavatel prokáže splnění tohoto kritéria předložením seznamu významných služeb poskytnutých za posledních 3 roky před zahájením tohoto zadávacího řízení s tím, že dodavatel seznam významných služeb zpracuje minimálně v rozsahu a formátu informací, které obsahuje příloha č. 3 této zadávací dokumentace.",
-            "url": "https://nen.nipez.cz/file?id=4774320163",
-            "kind": "qualification"
-          },
-          {
-            "text": "Každou významnou zakázku obdobného charakteru lze použít pouze jednou pro prokázání splnění technické kvalifikace tzn., že jednu významnou zakázku obdobného charakteru nelze současně započítat pro více typů zakázek a dodavatel musí prokázat 4 různé zakázky obdobného charakteru.",
-            "url": "https://nen.nipez.cz/file?id=4774320163",
-            "kind": "qualification"
-          }
-        ],
-        "evaluation": [
-          {
-            "text": "Nabídková cena za položky kategorie A 80 % 2.",
-            "url": "https://nen.nipez.cz/file?id=4774320163",
-            "kind": "evaluation"
-          },
-          {
-            "text": "Nabídková cena za položky kategorie B 20 %",
-            "url": "https://nen.nipez.cz/file?id=4774320163",
-            "kind": "evaluation"
-          }
-        ],
-        "gaps": [
-          "Rozpočet není doložený."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "ted:768375-2026",
-      "source": "ted",
-      "sourceId": "768375-2026",
-      "url": "https://ted.europa.eu/cs/notice/-/detail/768375-2026",
-      "title": "Technické a organizační zajištění akcí OPŽP a OPST 2027 - 2029",
-      "buyer": "Česká republika - Ministerstvo životního prostředí",
-      "summary": "Předmětem veřejné zakázky je zajištění technické a organizační podpory při přípravě a realizaci akcí pořádaných za účelem implementace Operačního programu Životní prostředí 2021–2027 (dále „OPŽP“) a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034 a Operačního programu Spravedlivá transformace (dále „OPST“) 2021–2027 a nástroje pro využití prostředků EU v oblasti politiky soudržnosti v gesci MŽP v programovém období 2028-2034. Jedná se především o zajištění zasedání monitorovacích výborů, jednání zástupců implementační struktury vč. Evropské komise, konferencí, seminářů či workshopů pro žadatele a příjemce dotace atp. Technická a organizační podpora akcí zahrnuje zejména zajištění jednacích prostor, techniky (tlumočnická technika, ozvučení prostor, projekční technika), tlumočení (do anglického jazyka: simultánní, konsekutivní nebo AI technologiemi), nahrávání či streamování jednání včetně přepisu záznamu, zajištění občerstvení, přepravy, případně rezervace ubytování pro účastníky zasedání či zajištění moderování akce a další služby spojené se zajištěním akcí.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "deadline": "2026-12-07T07:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 12892561.98,
-        "currency": "CZK"
-      },
-      "valueSource": null,
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewCoverage": null,
-      "reviewWarnings": [
-        "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy."
-      ],
-      "cpv": [
-        "79950000",
-        "79951000",
-        "79952000"
-      ],
-      "procedureType": "services, services",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-05T13:30:31.781Z",
-      "lastSeenAt": "2026-12-06T13:43:42.390Z",
-      "status": "open",
-      "fingerprint": "0dd620b2c00532ed0017",
-      "relevance": {
-        "score": 55,
-        "level": "good",
-        "reasons": [
-          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 55
-          }
-        ],
-        "deadlineDays": 1
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
@@ -577,7 +213,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-12-06T13:43:42.390Z",
+      "lastSeenAt": "2026-12-07T15:46:19.318Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -599,7 +235,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 15
+        "deadlineDays": 14
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -704,7 +340,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-06T13:43:42.390Z",
+      "lastSeenAt": "2026-12-07T15:46:19.318Z",
       "status": "open",
       "fingerprint": "9b9fca5189035718524f",
       "relevance": {
@@ -721,7 +357,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 31
+        "deadlineDays": 30
       },
       "assessment": {
         "status": "needs-information",
@@ -840,7 +476,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-06T13:43:42.390Z",
+      "lastSeenAt": "2026-12-07T15:46:19.318Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -857,7 +493,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 31
+        "deadlineDays": 30
       },
       "assessment": {
         "status": "needs-information",
@@ -928,7 +564,7 @@
             "score": 42
           }
         ],
-        "deadlineDays": 8
+        "deadlineDays": 7
       },
       "assessment": {
         "status": "needs-information",
@@ -949,24 +585,29 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-06T13:43:42.390Z",
-    "status": "ok",
+    "updatedAt": "2026-12-07T15:46:19.318Z",
+    "status": "attention",
     "reviews": {
       "pending": 0,
       "retry": 0,
-      "needs-review": 7,
-      "reviewed": 3,
-      "expired": 23,
+      "needs-review": 5,
+      "reviewed": 2,
+      "expired": 27,
       "inactive": 9
     },
     "radar": {
       "pending": 1,
       "resolved": 10,
-      "rejected": 40,
-      "expired": 148,
+      "rejected": 34,
+      "expired": 153,
       "needs-verification": 9
     },
-    "sources": [],
+    "sources": [
+      {
+        "id": "poptavej",
+        "error": "fetch failed"
+      }
+    ],
     "items": [],
     "history": []
   }
