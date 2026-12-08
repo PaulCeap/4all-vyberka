@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T15:46:19.318Z",
+  "updatedAt": "2026-12-08T15:42:11.459Z",
   "counts": {
-    "pending": 1,
+    "pending": 0,
     "resolved": 10,
-    "rejected": 34,
-    "expired": 153,
-    "needs-verification": 9
+    "rejected": 28,
+    "expired": 166,
+    "needs-verification": 8
   },
   "leads": [
     {
@@ -4021,9 +4021,9 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-11-24T06:09:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-08T08:00:00.000Z"
     },
     {
       "source": "poptavky",
@@ -4339,7 +4339,7 @@
       "lastSeenAt": "2026-12-03T04:00:38.112Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 5,
+      "preliminaryScore": 0,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
       "archivedAt": "2026-11-26T09:17:00.000Z"
@@ -4485,9 +4485,9 @@
       "lastOriginCheckAt": "2026-12-03T04:00:38.112Z",
       "originCheckAttempts": 3,
       "preliminaryScore": 45,
-      "processingStatus": "needs-verification",
-      "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
-      "archivedAt": "2026-11-27T07:28:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-08T10:00:00.000Z"
     },
     {
       "source": "poptavej",
@@ -4624,9 +4624,9 @@
       "lastOriginCheckAt": "2026-12-03T04:00:38.112Z",
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-11-26T11:00:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-07T22:59:00.000Z"
     },
     {
       "source": "poptavej",
@@ -4653,9 +4653,9 @@
       "lastOriginCheckAt": "2026-12-03T04:00:38.112Z",
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-11-25T11:00:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-07T22:59:00.000Z"
     },
     {
       "source": "poptavej",
@@ -4682,9 +4682,9 @@
       "lastOriginCheckAt": "2026-12-03T20:39:10.895Z",
       "originCheckAttempts": 3,
       "preliminaryScore": 39,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-11-25T11:00:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-07T22:59:00.000Z"
     },
     {
       "source": "poptavej",
@@ -4711,9 +4711,9 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-11-25T11:00:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-07T22:59:00.000Z"
     },
     {
       "source": "poptavej",
@@ -4737,9 +4737,9 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-11-24T11:00:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-07T22:59:00.000Z"
     },
     {
       "source": "poptavej",
@@ -5055,7 +5055,7 @@
       "lastSeenAt": "2026-12-04T05:22:22.324Z",
       "lastOriginCheckAt": "2026-12-03T20:39:10.895Z",
       "originCheckAttempts": 3,
-      "preliminaryScore": 51,
+      "preliminaryScore": 47,
       "processingStatus": "needs-verification",
       "processingReason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje.",
       "archivedAt": "2026-11-30T06:06:00.000Z"
@@ -5085,9 +5085,9 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-11-30T07:34:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-08T08:00:00.000Z"
     },
     {
       "source": "poptavky",
@@ -5228,9 +5228,9 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-11-30T07:05:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-08T07:00:00.000Z"
     },
     {
       "source": "poptavej",
@@ -5311,7 +5311,7 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "processingStatus": "expired",
@@ -5339,13 +5339,12 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-12-01T07:33:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-08T11:00:00.000Z"
     },
     {
       "source": "poptavky",
@@ -5368,13 +5367,12 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-12-01T10:15:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-08T10:15:00.000Z"
     },
     {
       "source": "poptavky",
@@ -5401,9 +5399,9 @@
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
-      "processingStatus": "rejected",
-      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
-      "archivedAt": "2026-12-01T07:15:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-08T07:15:00.000Z"
     },
     {
       "source": "poptavej",
@@ -5455,7 +5453,7 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -5484,7 +5482,7 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -5513,10 +5511,10 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 9,
+      "preliminaryScore": 5,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
       "archivedAt": "2026-12-02T07:27:00.000Z"
@@ -5594,7 +5592,7 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-03T20:39:10.895Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -5623,7 +5621,7 @@
       "originStatus": "resolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-03T20:39:10.895Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "resolvedId": "nen:N006/26/V00038139",
@@ -5652,7 +5650,7 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-03T20:39:10.895Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 9,
@@ -5681,7 +5679,7 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-03T20:39:10.895Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 9,
@@ -5765,7 +5763,7 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-05T13:30:31.781Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 9,
@@ -5794,10 +5792,10 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-05T13:30:31.781Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
-      "preliminaryScore": 5,
+      "preliminaryScore": 0,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
       "archivedAt": "2026-12-04T06:48:00.000Z"
@@ -5823,7 +5821,7 @@
       "originStatus": "resolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-05T13:30:31.781Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "resolvedId": "nen:N006/26/V00039332",
@@ -5885,9 +5883,9 @@
       "lastOriginCheckAt": "2026-12-07T15:46:19.318Z",
       "originCheckAttempts": 2,
       "preliminaryScore": 42,
-      "processingStatus": "pending",
-      "processingReason": "Čeká na dohledání oficiálního zadání.",
-      "archivedAt": "2026-10-02T10:00:00.000Z"
+      "processingStatus": "expired",
+      "processingReason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní.",
+      "archivedAt": "2026-12-07T22:59:00.000Z"
     },
     {
       "source": "poptavky",
@@ -5910,7 +5908,7 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-07T15:46:19.318Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 0,
@@ -5939,13 +5937,158 @@
       "originStatus": "unresolved",
       "processingVersion": "2026-12-02-1",
       "firstSeenAt": "2026-12-07T15:46:19.318Z",
-      "lastSeenAt": "2026-12-07T15:46:19.318Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
       "lastOriginCheckAt": null,
       "originCheckAttempts": 0,
       "preliminaryScore": 9,
       "processingStatus": "rejected",
       "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
       "archivedAt": "2026-12-07T06:37:00.000Z"
+    },
+    {
+      "source": "poptavky",
+      "sourceId": "2189253",
+      "url": "https://www.poptavky.cz/poptavka/2189253-poptavka-plachty-z-materialu-blockout-440-gm2-s-oboustrannym-tiskem-volary",
+      "title": "Poptávka: plachty z materiálu Blockout 440 g/m² s oboustranným tiskem, Volary",
+      "buyer": "Zadavatel z Poptávky.cz",
+      "summary": "Popis zakázky: Potřebuji vyrobit dvě plachty z materiálu Blockout 440 g/m2 s oboustranným tiskem. U každé plachty má být nahoře navařený tunel široký 8 cm naplocho, zbývající tři strany mají být zakončeny čistým řezem na míru bez oček. Informace o zakázce: - množství: 2 ks - rozměr jedné plachty: 253 × 292,5 cm (šířka 253 cm × výška 292,5 cm) - tunel má být na straně široké 253 cm Kde se zakázka řeší: Volary Kdy je požadovaný termín: Dle dohody Shrnutí pro dodavatele: Zakázka je vhodná pro dodavatele tisku a výroby plachet, od kterého se očekává oboustranný tisk a požadovaná úprava okrajů. Profil poptávajícího: soukromá osoba z města Volary",
+      "region": "Česko",
+      "publishedAt": "2026-12-08T15:15:00.000Z",
+      "deadline": null,
+      "deadlineTimeKnown": false,
+      "value": {
+        "amount": 12500,
+        "currency": "CZK"
+      },
+      "procedureType": "Komerční poptávka",
+      "opportunityType": "commercial-demand",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 0,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+      "archivedAt": "2026-12-08T15:15:00.000Z"
+    },
+    {
+      "source": "poptavky",
+      "sourceId": "2188147",
+      "url": "https://www.poptavky.cz/poptavka/2188147-reprezentace-a-propagace-statutarniho-mesta",
+      "title": "Reprezentace a propagace statutárního města",
+      "buyer": "Zadavatel z Poptávky.cz",
+      "summary": "Podrobný popis: - předmětem veřejné zakázky je zahájení předběžných tržních konzultací - zajištění propagačních služeb po dobu 5 let Lokalita: - Most Termín pro podání nabídek: - 17. 12. 2026 10:00",
+      "region": "Most",
+      "publishedAt": "2026-12-08T07:15:00.000Z",
+      "deadline": "2026-12-17T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 600000,
+        "currency": "CZK"
+      },
+      "procedureType": "Veřejná zakázka na služby",
+      "opportunityType": "public-tender",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 30,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+      "archivedAt": "2026-12-08T07:15:00.000Z"
+    },
+    {
+      "source": "poptavky",
+      "sourceId": "2188465",
+      "url": "https://www.poptavky.cz/poptavka/2188465-poptavam-tisk-knih-300-vytisku",
+      "title": "Poptávám: tisk knih, 300 výtisků",
+      "buyer": "Zadavatel z Poptávky.cz",
+      "summary": "Poptávám: tisk knih Množství/rozměr: - 300 výtisků - formát knihy 160 × 230 nebo A4 - rozsah 80 stran Specifikace: - vazba V2 nebo V4 - oboustranný barevný tisk CMYK - křídový matný papír Lokalita: - Teplice Termín: - listopad 2027",
+      "region": "Teplice",
+      "publishedAt": "2026-12-08T09:00:00.000Z",
+      "deadline": null,
+      "deadlineTimeKnown": false,
+      "value": {
+        "amount": 125000,
+        "currency": "CZK"
+      },
+      "procedureType": "Komerční poptávka",
+      "opportunityType": "commercial-demand",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 0,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+      "archivedAt": "2026-12-08T09:00:00.000Z"
+    },
+    {
+      "source": "poptavky",
+      "sourceId": "2188053",
+      "url": "https://www.poptavky.cz/poptavka/2188053-nakup-odbornych-periodik",
+      "title": "Nákup odborných periodik",
+      "buyer": "Zadavatel z Poptávky.cz",
+      "summary": "Podrobný popis: - předmětem veřejné zakázky je dodávka odborných periodik - více informací u zadavatele Lokalita: - Hlavní město Praha Termín pro podání nabídek: - 11. 12. 2026 09:00",
+      "region": "Hlavní město Praha",
+      "publishedAt": "2026-12-08T06:43:00.000Z",
+      "deadline": "2026-12-11T08:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 600000,
+        "currency": "CZK"
+      },
+      "procedureType": "Veřejná zakázka na služby",
+      "opportunityType": "public-tender",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 0,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+      "archivedAt": "2026-12-08T06:43:00.000Z"
+    },
+    {
+      "source": "poptavky",
+      "sourceId": "2187905",
+      "url": "https://www.poptavky.cz/poptavka/2187905-the-delivery-of-new-booths-for-routes-europe-2027-in-antalya-turkiye-and-routes-world-2027-in-barcelona-spain",
+      "title": "The Delivery of New Booths for Routes Europe 2027 in Antalya, Türkiye and Routes World 2027 in Barcelona, Spain",
+      "buyer": "Zadavatel z Poptávky.cz",
+      "summary": "Podrobný popis: - předmětem veřejné zakázky je návrh, vytvoření a dodání 2 nových výstavních stánků - součástí plnění je rovněž montáž, instalace, údržba, demontáž, odvoz a ekologická likvidace těchto stánků Lokalita: - Praha Termín pro podání nabídek: - 29. 12. 2026 12:00",
+      "region": "Praha",
+      "publishedAt": "2026-12-08T05:41:00.000Z",
+      "deadline": "2026-12-29T11:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 600000,
+        "currency": "CZK"
+      },
+      "procedureType": "Veřejná zakázka na služby",
+      "opportunityType": "public-tender",
+      "candidateOriginUrls": [],
+      "originStatus": "unresolved",
+      "processingVersion": "2026-12-02-1",
+      "firstSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastOriginCheckAt": null,
+      "originCheckAttempts": 0,
+      "preliminaryScore": 9,
+      "processingStatus": "rejected",
+      "processingReason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel.",
+      "archivedAt": "2026-12-08T05:41:00.000Z"
     }
   ]
 }

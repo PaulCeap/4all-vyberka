@@ -672,5 +672,86 @@
       "found": 4,
       "truncated": 0
     }
+  },
+  "nen:N006/26/V00039897": {
+    "reviewedAt": "2026-12-08T15:42:11.459Z",
+    "documentSnapshot": [
+      "https://nen.nipez.cz/file?id=4849275891",
+      "https://nen.nipez.cz/file?id=4849275896",
+      "https://nen.nipez.cz/file?id=4849275902"
+    ],
+    "method": "automatic-extraction",
+    "reviewVersion": "2026-12-03-1",
+    "summary": "SPECIFIKACE v rámci veřejné zakázky malého rozsahu s názvem: stálé propagační plochy pro projekty národního muzea Předmět veřejné zakázky Předmětem zakázky je zajištění stálých propagačních ploch, tisk a realizace reklamních kampaní pro objekty Národního muzea na těchto plochách na území Prahy v období 01/2027–12/2027",
+    "facts": [
+      {
+        "text": "SPECIFIKACE v rámci veřejné zakázky malého rozsahu s názvem: stálé propagační plochy pro projekty národního muzea Předmět veřejné zakázky Předmětem zakázky je zajištění stálých propagačních ploch, tisk a realizace reklamních kampaní pro objekty Národního muzea na těchto plochách na území Prahy v období 01/2027–12/2027",
+        "url": "https://nen.nipez.cz/file?id=4849275896",
+        "kind": "scope"
+      },
+      {
+        "text": "Bližší specifikace předmětu VZ: 2.3.Doba a místo plnění veřejné zakázky Místo plnění veřejné zakázky viz specifikace. 3.Předpokládaná hodnota veřejné zakázky Předpokládaná hodnota VZ činí bez DPH 500 000,00 CZK – částka je nepřekročitelná. 4.Požadavek Na způsob zpracování nabídkové ceny Dodavatel ve své nabídce stanoví celkovou nabídkovou cenu za celý předmět veřejné zakázky vyjádřenou v CZK (koruna česká).",
+        "url": "https://nen.nipez.cz/file?id=4849275902",
+        "kind": "delivery"
+      },
+      {
+        "text": "Uchazeč uvede svoji nabídkovou cenu v české měně ve struktuře: Cena za nákup mediálního prostoru bez DPH Cena za tisk bez DPH Celková cena bude uvedena: v českých korunách v členění bez DPH, DPH a včetně DPH Specifikace veškerých platebních podmínek zadavatele je obsažena v návrhu smlouvy na plnění této veřejné zakázky, který tvoří přílohu č. 2.",
+        "url": "https://nen.nipez.cz/file?id=4849275896",
+        "kind": "scope"
+      },
+      {
+        "text": "Zadavatel zvolil kritériem hodnocení nejnižší nabídkovou cenu. 5.1.1.Podrobnosti kritérií hodnocení Nabídky budou hodnoceny na základě níže uvedených kritérií hodnocení a jim příslušejících vah: Číslo Název kritéria Jednotka Váha v % Subkritéria K001 Nabídková cena - 100,00 NE 5.2.Způsob hodnocení nabídek 5.2.1.Způsob hodnocení u kritéria hodnocení č.",
+        "url": "https://nen.nipez.cz/file?id=4849275902",
+        "kind": "evaluation"
+      },
+      {
+        "text": "Doba plnění Dodavatel se zavazuje provádět tisk a výlep jednotlivých medií v požadovaných dílčích termínech, které jsou uvedeny v příloze č. 1 této smlouvy.",
+        "url": "https://nen.nipez.cz/file?id=4849275891",
+        "kind": "delivery"
+      },
+      {
+        "text": "Předpokládaná hodnota zakázky Zadavatel stanovuje maximální nabídkovou cenu za realizaci celé veřejné zakázky, a to ve výši 500.000 Kč bez DPH.",
+        "url": "https://nen.nipez.cz/file?id=4849275896",
+        "kind": "price"
+      },
+      {
+        "text": "a) základní způsobilost dle § 74 zákona Účastník prokáže splnění základních kvalifikačních předpokladů předložením čestného prohlášení (viz Příloha č. 3 - Čestné prohlášení účastníka o splnění základních kvalifikačních předpokladů).",
+        "url": "https://nen.nipez.cz/file?id=4849275896",
+        "kind": "qualification"
+      },
+      {
+        "text": "b) profesní způsobilost dle § 77 zákona prokáže dodavatel, který předloží: Výpis z obchodního rejstříku, pokud je v něm zapsán, či výpis z jiné obdobné evidence, pokud je v ní zapsán, ne starší než 90 kalendářních dnů k poslednímu dni pro prokázání splnění kvalifikace.",
+        "url": "https://nen.nipez.cz/file?id=4849275896",
+        "kind": "qualification"
+      },
+      {
+        "text": "Vítězným dodavatelem bude vyhodnocen účastník, který nabídne při dodržení uvedených charakteristik nejnižší nabídkovou cenu.",
+        "url": "https://nen.nipez.cz/file?id=4849275896",
+        "kind": "evaluation"
+      },
+      {
+        "text": "Obdobně bude zadavatel postupovat v případě, že dojde k uvedení údajů, které jsou předmětem hodnocení nabídky, v jiné veličině či formě, než zadavatel požadoval. 7.Další informace K ZADÁVACÍMU postupu 7.1.Variantní řešení nabídky Zadavatel nepřipouští varianty nabídky. 7.2.Další informace technické povahy Další technické požadavky na komunikaci realizovanou prostřednictvím Národního elektronického nástroje jsou uvedeny v provozním řádu Národního elektronického nástroje. 7.3.Vysvětlení zadávací dokumentace Žádost o vysvětlení zadávací dokumentace je možné doručit nejpozději 4 pracovní dny před koncem lhůty pro podání nabídek.",
+        "url": "https://nen.nipez.cz/file?id=4849275902",
+        "kind": "condition"
+      },
+      {
+        "text": "Nabídky se podávají elektronicky prostřednictvím Národního elektronického nástroje ve strukturované podobě nastavené v Národním elektronickém nástroji.",
+        "url": "https://nen.nipez.cz/file?id=4849275902",
+        "kind": "submission"
+      }
+    ],
+    "value": {
+      "amount": 500000,
+      "currency": "CZK"
+    },
+    "valueSource": "https://nen.nipez.cz/file?id=4849275902",
+    "complete": true,
+    "warnings": [],
+    "coverage": {
+      "read": 3,
+      "selected": 3,
+      "found": 4,
+      "truncated": 0
+    }
   }
 }
