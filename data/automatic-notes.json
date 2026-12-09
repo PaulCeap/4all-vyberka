@@ -49,31 +49,6 @@
     "complete": true,
     "warnings": []
   },
-  "nen:N006/26/V00031545": {
-    "reviewedAt": "2026-10-24T09:34:04.116Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4778360395",
-      "https://nen.nipez.cz/file?id=4790911863",
-      "https://nen.nipez.cz/file?id=4799880625"
-    ],
-    "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
-    "summary": "Předmětem veřejných zakázek zadávaných na základě Rámcové dohody je poskytování služeb v oblasti výzkumu trhu pro Zadavatele.",
-    "facts": [
-      {
-        "text": "Předmětem veřejných zakázek zadávaných na základě Rámcové dohody je poskytování služeb v oblasti výzkumu trhu pro Zadavatele.",
-        "url": "https://nen.nipez.cz/file?id=4778360395",
-        "kind": "scope"
-      },
-      {
-        "text": "Hodnotící kritérium: Váha: A) Nabídková cena 40% B) Kvalita vypracování zadaných úkolů 60%",
-        "url": "https://nen.nipez.cz/file?id=4778360395",
-        "kind": "evaluation"
-      }
-    ],
-    "complete": true,
-    "warnings": []
-  },
   "nen:N006/26/V00033336": {
     "reviewedAt": "2026-11-18T13:13:07.148Z",
     "documentSnapshot": [
@@ -133,28 +108,6 @@
     "valueSource": "https://nen.nipez.cz/file?id=4796337415",
     "complete": true,
     "warnings": []
-  },
-  "nen:N006/26/V00034249": {
-    "reviewedAt": "2026-11-06T12:15:04.866Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4803676352",
-      "https://nen.nipez.cz/file?id=4809229452",
-      "https://nen.nipez.cz/file?id=4810488969"
-    ],
-    "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
-    "summary": "Na českém mediálním trhu působí několik významných vydavatelů a organizací zastupujících vydavatelskápráva, jejichž obsahpodléhápři poskytování komerčního mediálního monitoringu příslušným licenčním podmínkám.",
-    "facts": [
-      {
-        "text": "Na českém mediálním trhu působí několik významných vydavatelů a organizací zastupujících vydavatelskápráva, jejichž obsahpodléhápři poskytování komerčního mediálního monitoringu příslušným licenčním podmínkám.",
-        "url": "https://nen.nipez.cz/file?id=4803676352",
-        "kind": "scope"
-      }
-    ],
-    "complete": false,
-    "warnings": [
-      "Vysvětlení zadávací dokumentace 3.pdf: Dokument nemá dost strojově čitelného textu."
-    ]
   },
   "nen:N006/26/V00035576": {
     "reviewedAt": "2026-10-31T10:28:10.711Z",
@@ -751,6 +704,75 @@
       "read": 3,
       "selected": 3,
       "found": 4,
+      "truncated": 0
+    }
+  },
+  "nen:N006/26/V00040051": {
+    "reviewedAt": "2026-12-09T18:03:45.408Z",
+    "documentSnapshot": [
+      "https://nen.nipez.cz/file?id=4851504551"
+    ],
+    "method": "automatic-extraction",
+    "reviewVersion": "2026-12-03-1",
+    "summary": "v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro hodnocení nabídek a další podmínky pro uzavření smlouvy na Veřejnou zakázku, zejména podmínky kvalifikace, technické podmínky vymezující předmět Veřejné zakázky a obchodní a smluvní podmínky.",
+    "facts": [
+      {
+        "text": "v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro hodnocení nabídek a další podmínky pro uzavření smlouvy na Veřejnou zakázku, zejména podmínky kvalifikace, technické podmínky vymezující předmět Veřejné zakázky a obchodní a smluvní podmínky.",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "scope"
+      },
+      {
+        "text": "Předmět Veřejné zakázky Předmětem veřejné zakázky je zajištění nákupu mediálního prostoru v nosičích reklamy – Out Of Home (dále jen „OOH“) pro marketingové kampaně zadavatele v období od 01.03.2027 do 30.09.2029.",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "scope"
+      },
+      {
+        "text": "Seznam významných zakázek Pro nabídky v zadávacím řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“, vyhlášenou zadavatelem RBP, zdravotní pojišťovna, IČO: 476 73 036, se sídlem Michálkovická 967/108, Slezská Ostrava, 710 00 Ostrava. obchodní firma/jméno a příjmení [DOPLNÍ DODAVATEL] se sídlem/trvale bytem [DOPLNÍ DODAVATEL] IČO: [DOPLNÍ DODAVATEL] společnost zapsaná v obchodním rejstříku vedeném [DOPLNÍ DODAVATEL], sp. zn. [DOPLNÍ DODAVATEL] zastoupená: [DOPLNÍ DODAVATEL] prohlašuje, že v posledních třech (3) letech před zahájením řízení realizoval následující významné zakázky: Obchodní firma/jméno a příjmení, IČO a sídlo objednatele významné zakázky Název významné zakázky Předmět významné zakázky Doba poskytování (v doporučeném formátu MM/RRRR – MM/RRRR) Hodnota významné zakázky (v Kč bez DPH) Kontaktní osoba objednatele (vč. telefonu a emailu) Předmětem bylo zajištění nákupu mediálního prostoru na/v nosičích reklamy OOH [DOPLNÍ DODAVATEL]",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "qualification"
+      },
+      {
+        "text": "Technická kvalifikace Zadavatel požaduje prokázání splnění podmínek technické kvalifikace za účelem prokázání lidských zdrojů, technických zdrojů nebo odborných schopností a zkušeností dodavatele, které pokládá za nezbytné pro plnění předmětu Veřejné zakázky v odpovídající kvalitě.",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "qualification"
+      },
+      {
+        "text": "a) musí zahrnovat veškeré náklady vzniklé v souvislosti s plněním Veřejné zakázky; součástí nabídkové ceny jsou veškeré práce, dodávky, poplatky a jiné náklady účastníka nezbytné pro řádné a úplné provedení předmětu plnění, není-li zadávacími podmínkami výslovně stanoveno jinak,",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "submission"
+      },
+      {
+        "text": "dokumentace6 10.Doba a místo plnění7 11.Předpokládaná hodnota plnění Veřejné zakázky7 12.Obchodní podmínky7 13.Obecné požadavky Zadavatele na prokázání kvalifikace7 14.Základní způsobilost10 15.Profesní způsobilost11 16.Technická kvalifikace12 17.Jazyk nabídek12 18.Způsob hodnocení nabídek13 19.Požadavky na zpracování nabídkové ceny13 20.Prohlídka místa plnění14 21.Varianty nabídky14 22.Obsah a podávání nabídek14 23.Lhůta pro podání nabídek15 24.Podmínky pro uzavření smlouvy s vybraným dodavatelem15 25.Další požadavky pro dodavatele16 26.Zadávací řízení17 27.Informace o zpracování osobních údajů17 28.Vyhrazené změny18 29.Další informace k zadávacímu řízení a výhrady Zadavatele19 30.Struktura zadávacích podmínek19 Úvodní ustanovení Tato zadávací dokumentace (dále jen „ZD“ nebo „Zadávací dokumentace“) obsahuje zadávací podmínky v podrobnostech nezbytných pro účast dodavatele v zadávacím řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "evaluation"
+      },
+      {
+        "text": "Kombinace nosičů v jednotlivých oblastech bude navržena dodavatelem, přičemž je podmínkou to, aby v každé oblasti byl zajištěn alespoň jeden OOH nosič: Bigboardy (rozměr 9,6 m x 3,6 m) na měsíce březen 2027/2028/2029 + září 2027/2028/2029, a to v počtu 10 ks na každé ze 6 období; Billboardy (rozměr 5,1 m x 2,4 m) na měsíce březen 2027/2028/2029 + září 2027/2028/2029, a to v počtu 45 ks na každé ze 6 období; LCD obrazovky (rozměr minimálně 3 m x 2 m) na měsíce březen 2027/2028/2029 + září 2027/2028/2029, a to v počtu 5 ks na každé ze 6 období, v kampani bude 1 vysílaný spot v délce 30 s, s požadovaným opakováním v minimálním počtu 10x za hodinu, při níž je LCD obrazovka v provozu, vždy však v počtu minimálně 160x za den. zpracovat mediální plány k reklamním kampaním v OOH mediálním prostoru, včetně stanovení",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "delivery"
+      },
+      {
+        "text": "Obchodní podmínky Obchodní podmínky stanoví Zadavatel formou textu návrhu smlouvy, jehož závazný vzor je součástí této ZD jako Příloha č. 1 ZD a který je pro účastníka zadávacího řízení závazný.",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "condition"
+      },
+      {
+        "text": "Ekonomicky nejvýhodnější nabídkou je nabídka s nejnižší nabídkovou cenou celkem.",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "evaluation"
+      },
+      {
+        "text": "Předmět smlouvy Dodavatel se zavazuje poskytovat služby týkající se zajištění nákupu mediálního prostoru v nosičích reklamy – Out Of Home (dále jen „OOH“) pro marketingové kampaně Objednatele (dále jen „služby“), a to v návaznosti na výsledek zadávacího řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále také jen „Veřejná zakázka“), a to v rozsahu vyplývajícím z cenové nabídky Dodavatele, která tvoří přílohu č. 1 této smlouvy.",
+        "url": "https://nen.nipez.cz/file?id=4851504551",
+        "kind": "delivery"
+      }
+    ],
+    "complete": true,
+    "warnings": [],
+    "coverage": {
+      "read": 1,
+      "selected": 1,
+      "found": 2,
       "truncated": 0
     }
   }

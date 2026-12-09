@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:42:11.459Z",
+  "generatedAt": "2026-12-09T18:03:45.408Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 8,
-    "newThisRun": 5,
-    "strong": 1,
+    "total": 9,
+    "newThisRun": 6,
+    "strong": 2,
     "closingSoon": 2,
     "unresolvedOrigin": 0,
     "invalidRows": 0
@@ -18,108 +18,26 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 96,
+      "count": 127,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 60,
+      "count": 76,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 75,
-      "warnings": [
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00036480: The operation was aborted due to timeout",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024209: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00015692: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036248: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00023790: HTTP 503"
-      ],
-      "retryQueue": [
-        {
-          "code": "N006/25/V00036480",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00036480",
-          "title": "Produkční barevný tiskový stroj vč. zahraňovacího modulu",
-          "summary": {
-            "kod": "N006/25/V00036480",
-            "nazev": "Produkční barevný tiskový stroj vč. zahraňovacího modulu",
-            "zadavatelNazev": "Ing. Tomáš Mikulenka",
-            "podaniLhuta": "2025-11-27T10:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-08T15:42:11.459Z",
-          "lastAttemptAt": "2026-12-08T15:42:11.459Z",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
-          "code": "N006/26/V00024209",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024209",
-          "title": "Dukla sportovní – rekonstrukce basketbalové haly - dodávka a instalace zobrazovací, časoměrné, audiovizuální a řídicí technologie",
-          "summary": {
-            "kod": "N006/26/V00024209",
-            "nazev": "Dukla sportovní – rekonstrukce basketbalové haly - dodávka a instalace zobrazovací, časoměrné, audiovizuální a řídicí technologie",
-            "zadavatelNazev": "Statutární město Pardubice",
-            "podaniLhuta": "2026-09-10T10:20:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-08T15:42:11.459Z",
-          "lastAttemptAt": "2026-12-08T15:42:11.459Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/23/V00015692",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00015692",
-          "title": "Zajištění revizí, oprav, pravidelných preventivních prohlídek a servisu klimatizací pro pracoviště ČSSZ Ústí nad Labem a OSSZ v jeho působnosti",
-          "summary": {
-            "kod": "N006/23/V00015692",
-            "nazev": "Zajištění revizí, oprav, pravidelných preventivních prohlídek a servisu klimatizací pro pracoviště ČSSZ Ústí nad Labem a OSSZ v jeho působnosti",
-            "zadavatelNazev": "Česká správa sociálního zabezpečení",
-            "podaniLhuta": "2023-06-15T15:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-08T15:42:11.459Z",
-          "lastAttemptAt": "2026-12-08T15:42:11.459Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/19/V00036248",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036248",
-          "title": "Poskytnutí audiovizuálních materiálů za účelem propagace lázeňství České republiky Gabrielou Koukalovou",
-          "summary": {
-            "kod": "N006/19/V00036248",
-            "nazev": "Poskytnutí audiovizuálních materiálů za účelem propagace lázeňství České republiky Gabrielou Koukalovou",
-            "zadavatelNazev": "Česká centrála cestovního ruchu - CzechTourism",
-            "podaniLhuta": null
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-08T15:42:11.459Z",
-          "lastAttemptAt": "2026-12-08T15:42:11.459Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/22/V00023790",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00023790",
-          "title": "Dodání motivačních předmětů s preventivní tématikou  k projektu č. 26 (grant)",
-          "summary": {
-            "kod": "N006/22/V00023790",
-            "nazev": "Dodání motivačních předmětů s preventivní tématikou  k projektu č. 26 (grant)",
-            "zadavatelNazev": "Krajské ředitelství policie hlavního města Prahy",
-            "podaniLhuta": "2022-09-20T09:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-08T15:42:11.459Z",
-          "lastAttemptAt": "2026-12-08T15:42:11.459Z",
-          "error": "HTTP 503"
-        }
-      ]
+      "count": 80,
+      "warnings": [],
+      "retryQueue": []
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 536,
+      "count": 523,
       "warnings": []
     },
     {
@@ -131,7 +49,7 @@
     {
       "id": "proebiz",
       "ok": true,
-      "count": 31,
+      "count": 28,
       "warnings": []
     },
     {
@@ -148,6 +66,160 @@
     }
   ],
   "tenders": [
+    {
+      "id": "nen:N006/26/V00040051",
+      "source": "nen",
+      "sourceId": "N006/26/V00040051",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00040051",
+      "title": "Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029",
+      "buyer": "RBP, zdravotní pojišťovna",
+      "summary": "Předmětem veřejné zakázky je zajištění nákupu mediálního prostoru v nosičích reklamy – Out Of Home (dále jen „OOH“) pro marketingové kampaně zadavatele v období od 01.03.2027 do 30.09.2029.",
+      "country": "CZ",
+      "region": "Česká republika",
+      "publishedAt": "2026-12-09T14:15:00.000Z",
+      "deadline": "2026-12-29T08:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 4958000,
+        "currency": "CZK"
+      },
+      "valueSource": "nen",
+      "verifiedFacts": [
+        {
+          "text": "v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro hodnocení nabídek a další podmínky pro uzavření smlouvy na Veřejnou zakázku, zejména podmínky kvalifikace, technické podmínky vymezující předmět Veřejné zakázky a obchodní a smluvní podmínky.",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "scope"
+        },
+        {
+          "text": "Předmět Veřejné zakázky Předmětem veřejné zakázky je zajištění nákupu mediálního prostoru v nosičích reklamy – Out Of Home (dále jen „OOH“) pro marketingové kampaně zadavatele v období od 01.03.2027 do 30.09.2029.",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "scope"
+        },
+        {
+          "text": "Seznam významných zakázek Pro nabídky v zadávacím řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“, vyhlášenou zadavatelem RBP, zdravotní pojišťovna, IČO: 476 73 036, se sídlem Michálkovická 967/108, Slezská Ostrava, 710 00 Ostrava. obchodní firma/jméno a příjmení [DOPLNÍ DODAVATEL] se sídlem/trvale bytem [DOPLNÍ DODAVATEL] IČO: [DOPLNÍ DODAVATEL] společnost zapsaná v obchodním rejstříku vedeném [DOPLNÍ DODAVATEL], sp. zn. [DOPLNÍ DODAVATEL] zastoupená: [DOPLNÍ DODAVATEL] prohlašuje, že v posledních třech (3) letech před zahájením řízení realizoval následující významné zakázky: Obchodní firma/jméno a příjmení, IČO a sídlo objednatele významné zakázky Název významné zakázky Předmět významné zakázky Doba poskytování (v doporučeném formátu MM/RRRR – MM/RRRR) Hodnota významné zakázky (v Kč bez DPH) Kontaktní osoba objednatele (vč. telefonu a emailu) Předmětem bylo zajištění nákupu mediálního prostoru na/v nosičích reklamy OOH [DOPLNÍ DODAVATEL]",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "qualification"
+        },
+        {
+          "text": "Technická kvalifikace Zadavatel požaduje prokázání splnění podmínek technické kvalifikace za účelem prokázání lidských zdrojů, technických zdrojů nebo odborných schopností a zkušeností dodavatele, které pokládá za nezbytné pro plnění předmětu Veřejné zakázky v odpovídající kvalitě.",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "qualification"
+        },
+        {
+          "text": "a) musí zahrnovat veškeré náklady vzniklé v souvislosti s plněním Veřejné zakázky; součástí nabídkové ceny jsou veškeré práce, dodávky, poplatky a jiné náklady účastníka nezbytné pro řádné a úplné provedení předmětu plnění, není-li zadávacími podmínkami výslovně stanoveno jinak,",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "submission"
+        },
+        {
+          "text": "dokumentace6 10.Doba a místo plnění7 11.Předpokládaná hodnota plnění Veřejné zakázky7 12.Obchodní podmínky7 13.Obecné požadavky Zadavatele na prokázání kvalifikace7 14.Základní způsobilost10 15.Profesní způsobilost11 16.Technická kvalifikace12 17.Jazyk nabídek12 18.Způsob hodnocení nabídek13 19.Požadavky na zpracování nabídkové ceny13 20.Prohlídka místa plnění14 21.Varianty nabídky14 22.Obsah a podávání nabídek14 23.Lhůta pro podání nabídek15 24.Podmínky pro uzavření smlouvy s vybraným dodavatelem15 25.Další požadavky pro dodavatele16 26.Zadávací řízení17 27.Informace o zpracování osobních údajů17 28.Vyhrazené změny18 29.Další informace k zadávacímu řízení a výhrady Zadavatele19 30.Struktura zadávacích podmínek19 Úvodní ustanovení Tato zadávací dokumentace (dále jen „ZD“ nebo „Zadávací dokumentace“) obsahuje zadávací podmínky v podrobnostech nezbytných pro účast dodavatele v zadávacím řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "evaluation"
+        },
+        {
+          "text": "Kombinace nosičů v jednotlivých oblastech bude navržena dodavatelem, přičemž je podmínkou to, aby v každé oblasti byl zajištěn alespoň jeden OOH nosič: Bigboardy (rozměr 9,6 m x 3,6 m) na měsíce březen 2027/2028/2029 + září 2027/2028/2029, a to v počtu 10 ks na každé ze 6 období; Billboardy (rozměr 5,1 m x 2,4 m) na měsíce březen 2027/2028/2029 + září 2027/2028/2029, a to v počtu 45 ks na každé ze 6 období; LCD obrazovky (rozměr minimálně 3 m x 2 m) na měsíce březen 2027/2028/2029 + září 2027/2028/2029, a to v počtu 5 ks na každé ze 6 období, v kampani bude 1 vysílaný spot v délce 30 s, s požadovaným opakováním v minimálním počtu 10x za hodinu, při níž je LCD obrazovka v provozu, vždy však v počtu minimálně 160x za den. zpracovat mediální plány k reklamním kampaním v OOH mediálním prostoru, včetně stanovení",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "delivery"
+        },
+        {
+          "text": "Obchodní podmínky Obchodní podmínky stanoví Zadavatel formou textu návrhu smlouvy, jehož závazný vzor je součástí této ZD jako Příloha č. 1 ZD a který je pro účastníka zadávacího řízení závazný.",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "condition"
+        },
+        {
+          "text": "Ekonomicky nejvýhodnější nabídkou je nabídka s nejnižší nabídkovou cenou celkem.",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "evaluation"
+        },
+        {
+          "text": "Předmět smlouvy Dodavatel se zavazuje poskytovat služby týkající se zajištění nákupu mediálního prostoru v nosičích reklamy – Out Of Home (dále jen „OOH“) pro marketingové kampaně Objednatele (dále jen „služby“), a to v návaznosti na výsledek zadávacího řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále také jen „Veřejná zakázka“), a to v rozsahu vyplývajícím z cenové nabídky Dodavatele, která tvoří přílohu č. 1 této smlouvy.",
+          "url": "https://nen.nipez.cz/file?id=4851504551",
+          "kind": "delivery"
+        }
+      ],
+      "factsReviewedAt": "2026-12-09T18:03:45.408Z",
+      "reviewComplete": true,
+      "reviewCoverage": {
+        "read": 1,
+        "selected": 1,
+        "found": 2,
+        "truncated": 0
+      },
+      "reviewWarnings": [],
+      "cpv": [
+        "79340000"
+      ],
+      "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-09T18:03:45.408Z",
+      "lastSeenAt": "2026-12-09T18:03:45.408Z",
+      "status": "open",
+      "fingerprint": "a932f37322fd45f8d950",
+      "relevance": {
+        "score": 80,
+        "level": "strong",
+        "reasons": [
+          "V poptávaném plnění je Marketing & eventy."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 80
+          }
+        ],
+        "deadlineDays": 20
+      },
+      "assessment": {
+        "status": "ready-for-decision",
+        "label": "Podklady připravené k rozhodnutí",
+        "requirements": [
+          {
+            "text": "v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro hodnocení nabídek a další podmínky pro uzavření smlouvy na Veřejnou zakázku, zejména podmínky kvalifikace, technické podmínky vymezující předmět Veřejné zakázky a obchodní a smluvní podmínky.",
+            "url": "https://nen.nipez.cz/file?id=4851504551",
+            "kind": "scope"
+          },
+          {
+            "text": "Seznam významných zakázek Pro nabídky v zadávacím řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“, vyhlášenou zadavatelem RBP, zdravotní pojišťovna, IČO: 476 73 036, se sídlem Michálkovická 967/108, Slezská Ostrava, 710 00 Ostrava. obchodní firma/jméno a příjmení [DOPLNÍ DODAVATEL] se sídlem/trvale bytem [DOPLNÍ DODAVATEL] IČO: [DOPLNÍ DODAVATEL] společnost zapsaná v obchodním rejstříku vedeném [DOPLNÍ DODAVATEL], sp. zn. [DOPLNÍ DODAVATEL] zastoupená: [DOPLNÍ DODAVATEL] prohlašuje, že v posledních třech (3) letech před zahájením řízení realizoval následující významné zakázky: Obchodní firma/jméno a příjmení, IČO a sídlo objednatele významné zakázky Název významné zakázky Předmět významné zakázky Doba poskytování (v doporučeném formátu MM/RRRR – MM/RRRR) Hodnota významné zakázky (v Kč bez DPH) Kontaktní osoba objednatele (vč. telefonu a emailu) Předmětem bylo zajištění nákupu mediálního prostoru na/v nosičích reklamy OOH [DOPLNÍ DODAVATEL]",
+            "url": "https://nen.nipez.cz/file?id=4851504551",
+            "kind": "qualification"
+          },
+          {
+            "text": "Technická kvalifikace Zadavatel požaduje prokázání splnění podmínek technické kvalifikace za účelem prokázání lidských zdrojů, technických zdrojů nebo odborných schopností a zkušeností dodavatele, které pokládá za nezbytné pro plnění předmětu Veřejné zakázky v odpovídající kvalitě.",
+            "url": "https://nen.nipez.cz/file?id=4851504551",
+            "kind": "qualification"
+          },
+          {
+            "text": "dokumentace6 10.Doba a místo plnění7 11.Předpokládaná hodnota plnění Veřejné zakázky7 12.Obchodní podmínky7 13.Obecné požadavky Zadavatele na prokázání kvalifikace7 14.Základní způsobilost10 15.Profesní způsobilost11 16.Technická kvalifikace12 17.Jazyk nabídek12 18.Způsob hodnocení nabídek13 19.Požadavky na zpracování nabídkové ceny13 20.Prohlídka místa plnění14 21.Varianty nabídky14 22.Obsah a podávání nabídek14 23.Lhůta pro podání nabídek15 24.Podmínky pro uzavření smlouvy s vybraným dodavatelem15 25.Další požadavky pro dodavatele16 26.Zadávací řízení17 27.Informace o zpracování osobních údajů17 28.Vyhrazené změny18 29.Další informace k zadávacímu řízení a výhrady Zadavatele19 30.Struktura zadávacích podmínek19 Úvodní ustanovení Tato zadávací dokumentace (dále jen „ZD“ nebo „Zadávací dokumentace“) obsahuje zadávací podmínky v podrobnostech nezbytných pro účast dodavatele v zadávacím řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro",
+            "url": "https://nen.nipez.cz/file?id=4851504551",
+            "kind": "evaluation"
+          }
+        ],
+        "evaluation": [
+          {
+            "text": "v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro hodnocení nabídek a další podmínky pro uzavření smlouvy na Veřejnou zakázku, zejména podmínky kvalifikace, technické podmínky vymezující předmět Veřejné zakázky a obchodní a smluvní podmínky.",
+            "url": "https://nen.nipez.cz/file?id=4851504551",
+            "kind": "scope"
+          },
+          {
+            "text": "dokumentace6 10.Doba a místo plnění7 11.Předpokládaná hodnota plnění Veřejné zakázky7 12.Obchodní podmínky7 13.Obecné požadavky Zadavatele na prokázání kvalifikace7 14.Základní způsobilost10 15.Profesní způsobilost11 16.Technická kvalifikace12 17.Jazyk nabídek12 18.Způsob hodnocení nabídek13 19.Požadavky na zpracování nabídkové ceny13 20.Prohlídka místa plnění14 21.Varianty nabídky14 22.Obsah a podávání nabídek14 23.Lhůta pro podání nabídek15 24.Podmínky pro uzavření smlouvy s vybraným dodavatelem15 25.Další požadavky pro dodavatele16 26.Zadávací řízení17 27.Informace o zpracování osobních údajů17 28.Vyhrazené změny18 29.Další informace k zadávacímu řízení a výhrady Zadavatele19 30.Struktura zadávacích podmínek19 Úvodní ustanovení Tato zadávací dokumentace (dále jen „ZD“ nebo „Zadávací dokumentace“) obsahuje zadávací podmínky v podrobnostech nezbytných pro účast dodavatele v zadávacím řízení na veřejnou zakázku s názvem „Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro",
+            "url": "https://nen.nipez.cz/file?id=4851504551",
+            "kind": "evaluation"
+          },
+          {
+            "text": "Ekonomicky nejvýhodnější nabídkou je nabídka s nejnižší nabídkovou cenou celkem.",
+            "url": "https://nen.nipez.cz/file?id=4851504551",
+            "kind": "evaluation"
+          }
+        ],
+        "gaps": [],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
     {
       "id": "zakazky-gov:RVZ2600298143",
       "source": "zakazky-gov",
@@ -191,7 +263,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 29
+        "deadlineDays": 28
       },
       "assessment": {
         "status": "needs-information",
@@ -317,7 +389,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 7
+        "deadlineDays": 6
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -402,7 +474,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 9
+        "deadlineDays": 8
       },
       "assessment": {
         "status": "needs-information",
@@ -438,7 +510,7 @@
         "amount": 40910000,
         "currency": "CZK"
       },
-      "valueSource": "nen",
+      "valueSource": null,
       "verifiedFacts": [
         {
           "text": "Zadavatel v souladu s § 36 odst. 4 ZZVZ uvádí, že při přípravě zadávací dokumentace spolupracoval s Asociací komunikačních agentur České republiky, z. s. (IČO: 45247846), prostřednictvím členky Prezidia a gestorky projektu Metodika ZZVZ Lucie Češpivové; spolupráce se týkala vymezení předmětu plnění, kategorií a mediatypů v návaznosti na marketingovou strategii Zadavatele, způsobilosti a kvalifikace, kritérií hodnocení, příloh zadávací dokumentace.",
@@ -506,7 +578,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastSeenAt": "2026-12-09T18:03:45.408Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -528,7 +600,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 13
+        "deadlineDays": 12
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -633,7 +705,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastSeenAt": "2026-12-09T18:03:45.408Z",
       "status": "open",
       "fingerprint": "9b9fca5189035718524f",
       "relevance": {
@@ -650,7 +722,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 29
+        "deadlineDays": 28
       },
       "assessment": {
         "status": "needs-information",
@@ -769,7 +841,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-08T15:42:11.459Z",
+      "lastSeenAt": "2026-12-09T18:03:45.408Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -786,7 +858,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 29
+        "deadlineDays": 28
       },
       "assessment": {
         "status": "needs-information",
@@ -857,7 +929,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 35
+        "deadlineDays": 34
       },
       "assessment": {
         "status": "needs-information",
@@ -919,7 +991,7 @@
             "score": 42
           }
         ],
-        "deadlineDays": 6
+        "deadlineDays": 5
       },
       "assessment": {
         "status": "needs-information",
@@ -940,33 +1012,24 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-08T15:42:11.459Z",
-    "status": "attention",
+    "updatedAt": "2026-12-09T18:03:45.408Z",
+    "status": "ok",
     "reviews": {
       "pending": 0,
       "retry": 0,
       "needs-review": 7,
-      "reviewed": 3,
-      "expired": 27,
+      "reviewed": 4,
+      "expired": 24,
       "inactive": 9
     },
     "radar": {
-      "pending": 0,
-      "resolved": 10,
+      "pending": 4,
+      "resolved": 12,
       "rejected": 28,
-      "expired": 166,
-      "needs-verification": 8
+      "expired": 160,
+      "needs-verification": 5
     },
-    "sources": [
-      {
-        "id": "nen",
-        "error": "5 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
-      },
-      {
-        "id": "poptavej",
-        "error": "fetch failed"
-      }
-    ],
+    "sources": [],
     "items": [],
     "history": []
   }
