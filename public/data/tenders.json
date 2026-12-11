@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:03:45.408Z",
+  "generatedAt": "2026-12-11T21:05:28.236Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 9,
+    "total": 10,
     "newThisRun": 6,
     "strong": 2,
-    "closingSoon": 2,
+    "closingSoon": 3,
     "unresolvedOrigin": 0,
     "invalidRows": 0
   },
@@ -18,38 +18,56 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 127,
+      "count": 119,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 76,
+      "count": 58,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 80,
-      "warnings": [],
-      "retryQueue": []
+      "count": 79,
+      "warnings": [
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00009364: HTTP 503"
+      ],
+      "retryQueue": [
+        {
+          "code": "N006/20/V00009364",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00009364",
+          "title": "Poskytnutí audiovizuálních materiálů za účelem propagace golfových hřišť České republiky golfistkou Klárou Spilkovou",
+          "summary": {
+            "kod": "N006/20/V00009364",
+            "nazev": "Poskytnutí audiovizuálních materiálů za účelem propagace golfových hřišť České republiky golfistkou Klárou Spilkovou",
+            "zadavatelNazev": "Česká centrála cestovního ruchu - CzechTourism",
+            "podaniLhuta": null
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-11T21:05:28.236Z",
+          "lastAttemptAt": "2026-12-11T21:05:28.236Z",
+          "error": "HTTP 503"
+        }
+      ]
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 523,
+      "count": 514,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
       "ok": true,
-      "count": 67,
+      "count": 25,
       "warnings": []
     },
     {
       "id": "proebiz",
       "ok": true,
-      "count": 28,
+      "count": 23,
       "warnings": []
     },
     {
@@ -83,7 +101,7 @@
         "amount": 4958000,
         "currency": "CZK"
       },
-      "valueSource": "nen",
+      "valueSource": null,
       "verifiedFacts": [
         {
           "text": "v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029“ (dále jen „Veřejná zakázka“ nebo „VZ“), tj. podmínky průběhu zadávacího řízení, podmínky účasti v zadávacím řízení, pravidla pro hodnocení nabídek a další podmínky pro uzavření smlouvy na Veřejnou zakázku, zejména podmínky kvalifikace, technické podmínky vymezující předmět Veřejné zakázky a obchodní a smluvní podmínky.",
@@ -151,7 +169,7 @@
       "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-09T18:03:45.408Z",
-      "lastSeenAt": "2026-12-09T18:03:45.408Z",
+      "lastSeenAt": "2026-12-11T21:05:28.236Z",
       "status": "open",
       "fingerprint": "a932f37322fd45f8d950",
       "relevance": {
@@ -168,7 +186,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 20
+        "deadlineDays": 18
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -263,7 +281,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 28
+        "deadlineDays": 26
       },
       "assessment": {
         "status": "needs-information",
@@ -389,7 +407,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 6
+        "deadlineDays": 4
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -474,7 +492,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 8
+        "deadlineDays": 6
       },
       "assessment": {
         "status": "needs-information",
@@ -578,7 +596,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-12-09T18:03:45.408Z",
+      "lastSeenAt": "2026-12-11T21:05:28.236Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -600,7 +618,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 12
+        "deadlineDays": 10
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -635,125 +653,6 @@
           }
         ],
         "gaps": [],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "nen:N006/26/V00039332",
-      "source": "nen",
-      "sourceId": "N006/26/V00039332",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00039332",
-      "title": "Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027",
-      "buyer": "Vojenská zdravotní pojišťovna České republiky",
-      "summary": "Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na indoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění.",
-      "country": "CZ",
-      "region": "Česká republika",
-      "publishedAt": "2026-12-03T09:05:00.000Z",
-      "deadline": "2027-01-06T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 12500000,
-        "currency": "CZK"
-      },
-      "valueSource": "nen",
-      "verifiedFacts": [
-        {
-          "text": "Příloha č. 1 ZD – Formulář účastníka a podmínky kvalifikace Formulář účastníka a podmínky kvalifikace INFORMACE O VEŘEJNÉ ZAKÁZCE Název veřejné zakázky: Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027 Druh veřejné zakázky služby Předmětná veřejná zakázka je zadávaná v nadlimitním otevřeném řízení dle § 56 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jako „ZZVZ“) IDENTIFIKACE ÚČASTNÍKA ZADÁVACÍHO ŘÍZENÍ Obchodní firma/jméno [DOPLNÍ DODAVATEL] Sídlo/ místo podnikání [DOPLNÍ DODAVATEL] IČO / DIČ [DOPLNÍ DODAVATEL] Právní forma [DOPLNÍ DODAVATEL] Účastník zadávacího řízení je malým či středním podnikem ANO/NE Osoba oprávněná jednat [DOPLNÍ DODAVATEL] Kontaktní osoba [DOPLNÍ DODAVATEL] Tel. kontakt [DOPLNÍ DODAVATEL] E-mail [DOPLNÍ DODAVATEL] Osoba oprávněná jednat za účastníka zadávacího řízení Titul, jméno, příjmení Funkce Účastník prohlašuje, že podáním nabídky není ve střetu zájmů dle § 4 písm. b) zákona č. 159/2006 Sb., o střetu zájmů, ve znění pozdějších předpisů.",
-          "url": "https://nen.nipez.cz/file?id=4844396329",
-          "kind": "scope"
-        },
-        {
-          "text": "Čestného prohlášení ke splnění technické kvalifikace podle § 79 ZZVZ Účastník tímto čestně prohlašuje, že za poslední 3 roky před zahájením zadávacího řízení poskytoval níže uvedené služby, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
-          "url": "https://nen.nipez.cz/file?id=4844396329",
-          "kind": "scope"
-        },
-        {
-          "text": "Doklady prokazující základní způsobilost podle § 74 ZZVZ musí prokazovat splnění požadovaného kritéria způsobilosti nejpozději v době 3 měsíců přede dnem zahájení zadávacího řízení.",
-          "url": "https://nen.nipez.cz/file?id=4844396329",
-          "kind": "delivery"
-        },
-        {
-          "text": "Účastník čestně prohlašuje, že splňuje shora uvedené podmínky ekonomické kvalifikace dle § 78 odst. 1 ZZVZ, a že jeho roční obrat dosahoval minimálně 19.000.000 Kč, a to za 3 poslední bezprostředně předcházející účetní období, což dokládá výkazem zisku a ztrát dodavatele za všechna 3 bezprostředně předcházející účetní období, nebo obdobným dokladem podle právního řádu země sídla dodavatele do své elektronické nabídky.",
-          "url": "https://nen.nipez.cz/file?id=4844396329",
-          "kind": "qualification"
-        },
-        {
-          "text": "Účastník rovněž vyplní tabulku níže: Účetní období Roční obrat [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] TECHNICKÁ KVALIFIKACE DLE § 79 ZZVZ Zadavatel požaduje, aby dodavatel (účastník) prokázal splnění technické kvalifikace dle § 79 odst. 2 písm. b) ZZVZ, a to předložením: seznamu významných služeb poskytnutých dodavatelem za poslední 3 roky před zahájením zadávacího řízení, z něhož bude vyplývat, že v uvedeném období realizoval alespoň 5 významných služeb, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně, v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
-          "url": "https://nen.nipez.cz/file?id=4844396329",
-          "kind": "qualification"
-        }
-      ],
-      "factsReviewedAt": "2026-12-03T20:39:10.895Z",
-      "reviewComplete": false,
-      "reviewCoverage": {
-        "read": 1,
-        "selected": 3,
-        "found": 4,
-        "truncated": 0
-      },
-      "reviewWarnings": [
-        "ZD.pdf: Dokument nemá dost strojově čitelného textu.",
-        "Příloha č. 2 ZD – Závazný vzor návrhu Smlouvy o realizaci zakázky vč. Přílohy č. 1.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
-      ],
-      "cpv": [
-        "79340000"
-      ],
-      "procedureType": "Sluzby / Otevřené řízení",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-09T18:03:45.408Z",
-      "status": "open",
-      "fingerprint": "9b9fca5189035718524f",
-      "relevance": {
-        "score": 55,
-        "level": "good",
-        "reasons": [
-          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy. Počítat také s nákupem médií nebo dodávkou tisku podle zadání."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 55
-          }
-        ],
-        "deadlineDays": 28
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [
-          {
-            "text": "Příloha č. 1 ZD – Formulář účastníka a podmínky kvalifikace Formulář účastníka a podmínky kvalifikace INFORMACE O VEŘEJNÉ ZAKÁZCE Název veřejné zakázky: Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027 Druh veřejné zakázky služby Předmětná veřejná zakázka je zadávaná v nadlimitním otevřeném řízení dle § 56 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jako „ZZVZ“) IDENTIFIKACE ÚČASTNÍKA ZADÁVACÍHO ŘÍZENÍ Obchodní firma/jméno [DOPLNÍ DODAVATEL] Sídlo/ místo podnikání [DOPLNÍ DODAVATEL] IČO / DIČ [DOPLNÍ DODAVATEL] Právní forma [DOPLNÍ DODAVATEL] Účastník zadávacího řízení je malým či středním podnikem ANO/NE Osoba oprávněná jednat [DOPLNÍ DODAVATEL] Kontaktní osoba [DOPLNÍ DODAVATEL] Tel. kontakt [DOPLNÍ DODAVATEL] E-mail [DOPLNÍ DODAVATEL] Osoba oprávněná jednat za účastníka zadávacího řízení Titul, jméno, příjmení Funkce Účastník prohlašuje, že podáním nabídky není ve střetu zájmů dle § 4 písm. b) zákona č. 159/2006 Sb., o střetu zájmů, ve znění pozdějších předpisů.",
-            "url": "https://nen.nipez.cz/file?id=4844396329",
-            "kind": "scope"
-          },
-          {
-            "text": "Čestného prohlášení ke splnění technické kvalifikace podle § 79 ZZVZ Účastník tímto čestně prohlašuje, že za poslední 3 roky před zahájením zadávacího řízení poskytoval níže uvedené služby, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
-            "url": "https://nen.nipez.cz/file?id=4844396329",
-            "kind": "scope"
-          },
-          {
-            "text": "Účastník čestně prohlašuje, že splňuje shora uvedené podmínky ekonomické kvalifikace dle § 78 odst. 1 ZZVZ, a že jeho roční obrat dosahoval minimálně 19.000.000 Kč, a to za 3 poslední bezprostředně předcházející účetní období, což dokládá výkazem zisku a ztrát dodavatele za všechna 3 bezprostředně předcházející účetní období, nebo obdobným dokladem podle právního řádu země sídla dodavatele do své elektronické nabídky.",
-            "url": "https://nen.nipez.cz/file?id=4844396329",
-            "kind": "qualification"
-          },
-          {
-            "text": "Účastník rovněž vyplní tabulku níže: Účetní období Roční obrat [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] TECHNICKÁ KVALIFIKACE DLE § 79 ZZVZ Zadavatel požaduje, aby dodavatel (účastník) prokázal splnění technické kvalifikace dle § 79 odst. 2 písm. b) ZZVZ, a to předložením: seznamu významných služeb poskytnutých dodavatelem za poslední 3 roky před zahájením zadávacího řízení, z něhož bude vyplývat, že v uvedeném období realizoval alespoň 5 významných služeb, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně, v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
-            "url": "https://nen.nipez.cz/file?id=4844396329",
-            "kind": "qualification"
-          }
-        ],
-        "evaluation": [],
-        "gaps": [
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená.",
-          "Část příloh nebyla čitelná nebo byla zkrácená."
-        ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
           "Ověřit kapacitu týmu a náklady realizace."
@@ -841,7 +740,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-09T18:03:45.408Z",
+      "lastSeenAt": "2026-12-11T21:05:28.236Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -858,7 +757,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 28
+        "deadlineDays": 26
       },
       "assessment": {
         "status": "needs-information",
@@ -878,6 +777,201 @@
         "evaluation": [],
         "gaps": [
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "ted:840616-2026",
+      "source": "ted",
+      "sourceId": "840616-2026",
+      "url": "https://ted.europa.eu/cs/notice/-/detail/840616-2026",
+      "title": "Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027",
+      "buyer": "Vojenská zdravotní pojišťovna České republiky",
+      "summary": "Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na indoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění. 6.1. Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na ndoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "deadline": "2027-01-06T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 12500000,
+        "currency": "CZK"
+      },
+      "valueSource": null,
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [
+        "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy."
+      ],
+      "cpv": [
+        "79340000",
+        "79341400",
+        "79342000",
+        "79800000",
+        "22000000"
+      ],
+      "procedureType": "services, services",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-11T21:05:28.236Z",
+      "lastSeenAt": "2026-12-11T21:05:28.236Z",
+      "status": "open",
+      "fingerprint": "9b9fca5189035718524f",
+      "relevance": {
+        "score": 55,
+        "level": "good",
+        "reasons": [
+          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy. Počítat také s nákupem médií nebo dodávkou tisku podle zadání."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 55
+          }
+        ],
+        "deadlineDays": 26
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "nen:N006/26/V00039332",
+      "source": "nen",
+      "sourceId": "N006/26/V00039332",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00039332",
+      "title": "Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027",
+      "buyer": "Vojenská zdravotní pojišťovna České republiky",
+      "summary": "Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na indoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění.",
+      "country": "CZ",
+      "region": "Česká republika",
+      "publishedAt": "2026-12-03T09:05:00.000Z",
+      "deadline": "2027-01-11T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 12500000,
+        "currency": "CZK"
+      },
+      "valueSource": null,
+      "verifiedFacts": [
+        {
+          "text": "Dotaz č. 1 – Nesoulad v termínu plnění smlouvy V čl. 1.1 návrhu smlouvy je uvedeno, že předmětem plnění je zajištění mediálního prostoru pro reklamní kampaň VoZP ČR pro období srpen–září 2026.",
+          "url": "https://nen.nipez.cz/file?id=4852688602",
+          "kind": "scope"
+        },
+        {
+          "text": "Zadavatel současně uvádí, že správný termín realizace předmětu plnění je únor–březen 2027, resp. období kampaně dle požadavků Zadavatele.",
+          "url": "https://nen.nipez.cz/file?id=4852688602",
+          "kind": "delivery"
+        },
+        {
+          "text": "Příloha č. 1 ZD – Formulář účastníka a podmínky kvalifikace Formulář účastníka a podmínky kvalifikace INFORMACE O VEŘEJNÉ ZAKÁZCE Název veřejné zakázky: Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027 Druh veřejné zakázky služby Předmětná veřejná zakázka je zadávaná v nadlimitním otevřeném řízení dle § 56 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jako „ZZVZ“) IDENTIFIKACE ÚČASTNÍKA ZADÁVACÍHO ŘÍZENÍ Obchodní firma/jméno [DOPLNÍ DODAVATEL] Sídlo/ místo podnikání [DOPLNÍ DODAVATEL] IČO / DIČ [DOPLNÍ DODAVATEL] Právní forma [DOPLNÍ DODAVATEL] Účastník zadávacího řízení je malým či středním podnikem ANO/NE Osoba oprávněná jednat [DOPLNÍ DODAVATEL] Kontaktní osoba [DOPLNÍ DODAVATEL] Tel. kontakt [DOPLNÍ DODAVATEL] E-mail [DOPLNÍ DODAVATEL] Osoba oprávněná jednat za účastníka zadávacího řízení Titul, jméno, příjmení Funkce Účastník prohlašuje, že podáním nabídky není ve střetu zájmů dle § 4 písm. b) zákona č. 159/2006 Sb., o střetu zájmů, ve znění pozdějších předpisů.",
+          "url": "https://nen.nipez.cz/file?id=4844396329",
+          "kind": "scope"
+        },
+        {
+          "text": "S ohledem na název veřejné zakázky „Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR – jaro 2027“ a termín realizace kampaně uvedený v příloze č. 1 návrhu smlouvy (1. 3. 2027–28. 3. 2027) žádáme zadavatele o potvrzení správného období plnění a o odpovídající úpravu návrhu smlouvy.",
+          "url": "https://nen.nipez.cz/file?id=4852688602",
+          "kind": "delivery"
+        },
+        {
+          "text": "Zadavatel tímto potvrzuje administrativní chybu v Příloze č. 2 ZD – Závazný vzor návrhu Smlouvy o realizaci zakázky vč.",
+          "url": "https://nen.nipez.cz/file?id=4852688602",
+          "kind": "condition"
+        },
+        {
+          "text": "Účastník čestně prohlašuje, že splňuje shora uvedené podmínky ekonomické kvalifikace dle § 78 odst. 1 ZZVZ, a že jeho roční obrat dosahoval minimálně 19.000.000 Kč, a to za 3 poslední bezprostředně předcházející účetní období, což dokládá výkazem zisku a ztrát dodavatele za všechna 3 bezprostředně předcházející účetní období, nebo obdobným dokladem podle právního řádu země sídla dodavatele do své elektronické nabídky.",
+          "url": "https://nen.nipez.cz/file?id=4844396329",
+          "kind": "qualification"
+        },
+        {
+          "text": "Účastník rovněž vyplní tabulku níže: Účetní období Roční obrat [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] TECHNICKÁ KVALIFIKACE DLE § 79 ZZVZ Zadavatel požaduje, aby dodavatel (účastník) prokázal splnění technické kvalifikace dle § 79 odst. 2 písm. b) ZZVZ, a to předložením: seznamu významných služeb poskytnutých dodavatelem za poslední 3 roky před zahájením zadávacího řízení, z něhož bude vyplývat, že v uvedeném období realizoval alespoň 5 významných služeb, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně, v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
+          "url": "https://nen.nipez.cz/file?id=4844396329",
+          "kind": "qualification"
+        }
+      ],
+      "factsReviewedAt": "2026-12-11T21:05:28.236Z",
+      "reviewComplete": false,
+      "reviewCoverage": {
+        "read": 2,
+        "selected": 5,
+        "found": 6,
+        "truncated": 0
+      },
+      "reviewWarnings": [
+        "ZD.pdf: Dokument nemá dost strojově čitelného textu.",
+        "Příloha č. 2 ZD Závazný vzor návrhu Smlouvy o realizaci zakázky vč. Přílohy č. 1_verze 2.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.",
+        "Příloha č. 2 ZD – Závazný vzor návrhu Smlouvy o realizaci zakázky vč. Přílohy č. 1.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
+      ],
+      "cpv": [
+        "79340000"
+      ],
+      "procedureType": "Sluzby / Otevřené řízení",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-03T04:00:38.112Z",
+      "lastSeenAt": "2026-12-11T21:05:28.236Z",
+      "status": "open",
+      "fingerprint": "3fbe02810f9cf599cc99",
+      "relevance": {
+        "score": 55,
+        "level": "good",
+        "reasons": [
+          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy. Počítat také s nákupem médií nebo dodávkou tisku podle zadání."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 55
+          }
+        ],
+        "deadlineDays": 31
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [
+          {
+            "text": "Příloha č. 1 ZD – Formulář účastníka a podmínky kvalifikace Formulář účastníka a podmínky kvalifikace INFORMACE O VEŘEJNÉ ZAKÁZCE Název veřejné zakázky: Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027 Druh veřejné zakázky služby Předmětná veřejná zakázka je zadávaná v nadlimitním otevřeném řízení dle § 56 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jako „ZZVZ“) IDENTIFIKACE ÚČASTNÍKA ZADÁVACÍHO ŘÍZENÍ Obchodní firma/jméno [DOPLNÍ DODAVATEL] Sídlo/ místo podnikání [DOPLNÍ DODAVATEL] IČO / DIČ [DOPLNÍ DODAVATEL] Právní forma [DOPLNÍ DODAVATEL] Účastník zadávacího řízení je malým či středním podnikem ANO/NE Osoba oprávněná jednat [DOPLNÍ DODAVATEL] Kontaktní osoba [DOPLNÍ DODAVATEL] Tel. kontakt [DOPLNÍ DODAVATEL] E-mail [DOPLNÍ DODAVATEL] Osoba oprávněná jednat za účastníka zadávacího řízení Titul, jméno, příjmení Funkce Účastník prohlašuje, že podáním nabídky není ve střetu zájmů dle § 4 písm. b) zákona č. 159/2006 Sb., o střetu zájmů, ve znění pozdějších předpisů.",
+            "url": "https://nen.nipez.cz/file?id=4844396329",
+            "kind": "scope"
+          },
+          {
+            "text": "Účastník čestně prohlašuje, že splňuje shora uvedené podmínky ekonomické kvalifikace dle § 78 odst. 1 ZZVZ, a že jeho roční obrat dosahoval minimálně 19.000.000 Kč, a to za 3 poslední bezprostředně předcházející účetní období, což dokládá výkazem zisku a ztrát dodavatele za všechna 3 bezprostředně předcházející účetní období, nebo obdobným dokladem podle právního řádu země sídla dodavatele do své elektronické nabídky.",
+            "url": "https://nen.nipez.cz/file?id=4844396329",
+            "kind": "qualification"
+          },
+          {
+            "text": "Účastník rovněž vyplní tabulku níže: Účetní období Roční obrat [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] [DOPLNÍ DODAVATEL] TECHNICKÁ KVALIFIKACE DLE § 79 ZZVZ Zadavatel požaduje, aby dodavatel (účastník) prokázal splnění technické kvalifikace dle § 79 odst. 2 písm. b) ZZVZ, a to předložením: seznamu významných služeb poskytnutých dodavatelem za poslední 3 roky před zahájením zadávacího řízení, z něhož bude vyplývat, že v uvedeném období realizoval alespoň 5 významných služeb, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně, v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
+            "url": "https://nen.nipez.cz/file?id=4844396329",
+            "kind": "qualification"
+          }
+        ],
+        "evaluation": [],
+        "gaps": [
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená.",
+          "Část příloh nebyla čitelná nebo byla zkrácená."
         ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
@@ -929,7 +1023,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 34
+        "deadlineDays": 32
       },
       "assessment": {
         "status": "needs-information",
@@ -991,7 +1085,7 @@
             "score": 42
           }
         ],
-        "deadlineDays": 5
+        "deadlineDays": 3
       },
       "assessment": {
         "status": "needs-information",
@@ -1012,24 +1106,33 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-09T18:03:45.408Z",
-    "status": "ok",
+    "updatedAt": "2026-12-11T21:05:28.236Z",
+    "status": "attention",
     "reviews": {
       "pending": 0,
       "retry": 0,
-      "needs-review": 7,
+      "needs-review": 8,
       "reviewed": 4,
-      "expired": 24,
-      "inactive": 9
+      "expired": 22,
+      "inactive": 8
     },
     "radar": {
-      "pending": 4,
-      "resolved": 12,
-      "rejected": 28,
-      "expired": 160,
-      "needs-verification": 5
+      "pending": 5,
+      "resolved": 9,
+      "rejected": 32,
+      "expired": 147,
+      "needs-verification": 3
     },
-    "sources": [],
+    "sources": [
+      {
+        "id": "nen",
+        "error": "1 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+      },
+      {
+        "id": "poptavej",
+        "error": "fetch failed"
+      }
+    ],
     "items": [],
     "history": []
   }

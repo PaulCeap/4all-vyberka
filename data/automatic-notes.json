@@ -109,31 +109,6 @@
     "complete": true,
     "warnings": []
   },
-  "nen:N006/26/V00035576": {
-    "reviewedAt": "2026-10-31T10:28:10.711Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4806876903",
-      "https://nen.nipez.cz/file?id=4806876922",
-      "https://nen.nipez.cz/file?id=4806877095"
-    ],
-    "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
-    "summary": "Dodání 3 kusů počítačů pro střih videa pro potřeby odborných Popis předmětu zakázky: útvarů Krajského ředitelství policie hl. m.",
-    "facts": [
-      {
-        "text": "Dodání 3 kusů počítačů pro střih videa pro potřeby odborných Popis předmětu zakázky: útvarů Krajského ředitelství policie hl. m.",
-        "url": "https://nen.nipez.cz/file?id=4806877095",
-        "kind": "scope"
-      },
-      {
-        "text": "Ekonomická výhodnost s jediným hodnotícím kritériem nejnižší Ekonomická výhodnost nabídkovou cenou (váha 100 %) obvyklou pro předmět plnění nabídky (hodnotící kritéria) VZ MR v daném čase a místě při splnění zadávacích podmínek zadavatele.",
-        "url": "https://nen.nipez.cz/file?id=4806877095",
-        "kind": "evaluation"
-      }
-    ],
-    "complete": true,
-    "warnings": []
-  },
   "nen:N006/26/V00021404": {
     "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [
@@ -578,30 +553,42 @@
     }
   },
   "nen:N006/26/V00039332": {
-    "reviewedAt": "2026-12-03T20:39:10.895Z",
+    "reviewedAt": "2026-12-11T21:05:28.236Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4844396311",
       "https://nen.nipez.cz/file?id=4844396329",
-      "https://nen.nipez.cz/file?id=4844396351"
+      "https://nen.nipez.cz/file?id=4844396351",
+      "https://nen.nipez.cz/file?id=4852688602",
+      "https://nen.nipez.cz/file?id=4852688621"
     ],
     "method": "automatic-extraction",
     "reviewVersion": "2026-12-03-1",
-    "summary": "Příloha č. 1 ZD – Formulář účastníka a podmínky kvalifikace Formulář účastníka a podmínky kvalifikace INFORMACE O VEŘEJNÉ ZAKÁZCE Název veřejné zakázky: Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027 Druh veřejné zakázky služby Předmětná veřejná zakázka je zadávaná v nadlimitním otevřeném řízení dle § 56 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jako „ZZVZ“) IDENTIFIKACE ÚČASTNÍKA ZADÁVACÍHO ŘÍZENÍ Obchodní firma/jméno [DOPLNÍ DODAVATEL] Sídlo/ místo podnikání [DOPLNÍ DODAVATEL] IČO / DIČ [DOPLNÍ DODAVATEL] Právní forma [DOPLNÍ DODAVATEL] Účastník zadávacího řízení je malým či středním podnikem ANO/NE Osoba oprávněná jednat [DOPLNÍ DODAVATEL] Kontaktní osoba [DOPLNÍ DODAVATEL] Tel. kontakt [DOPLNÍ DODAVATEL] E-mail [DOPLNÍ DODAVATEL] Osoba oprávněná jednat za účastníka zadávacího řízení Titul, jméno, příjmení Funkce Účastník prohlašuje, že podáním nabídky není ve střetu zájmů dle § 4 písm. b) zákona č. 159/2006 Sb., o střetu zájmů, ve znění pozdějších předpisů.",
+    "summary": "Dotaz č. 1 – Nesoulad v termínu plnění smlouvy V čl. 1.1 návrhu smlouvy je uvedeno, že předmětem plnění je zajištění mediálního prostoru pro reklamní kampaň VoZP ČR pro období srpen–září 2026.",
     "facts": [
+      {
+        "text": "Dotaz č. 1 – Nesoulad v termínu plnění smlouvy V čl. 1.1 návrhu smlouvy je uvedeno, že předmětem plnění je zajištění mediálního prostoru pro reklamní kampaň VoZP ČR pro období srpen–září 2026.",
+        "url": "https://nen.nipez.cz/file?id=4852688602",
+        "kind": "scope"
+      },
+      {
+        "text": "Zadavatel současně uvádí, že správný termín realizace předmětu plnění je únor–březen 2027, resp. období kampaně dle požadavků Zadavatele.",
+        "url": "https://nen.nipez.cz/file?id=4852688602",
+        "kind": "delivery"
+      },
       {
         "text": "Příloha č. 1 ZD – Formulář účastníka a podmínky kvalifikace Formulář účastníka a podmínky kvalifikace INFORMACE O VEŘEJNÉ ZAKÁZCE Název veřejné zakázky: Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027 Druh veřejné zakázky služby Předmětná veřejná zakázka je zadávaná v nadlimitním otevřeném řízení dle § 56 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jako „ZZVZ“) IDENTIFIKACE ÚČASTNÍKA ZADÁVACÍHO ŘÍZENÍ Obchodní firma/jméno [DOPLNÍ DODAVATEL] Sídlo/ místo podnikání [DOPLNÍ DODAVATEL] IČO / DIČ [DOPLNÍ DODAVATEL] Právní forma [DOPLNÍ DODAVATEL] Účastník zadávacího řízení je malým či středním podnikem ANO/NE Osoba oprávněná jednat [DOPLNÍ DODAVATEL] Kontaktní osoba [DOPLNÍ DODAVATEL] Tel. kontakt [DOPLNÍ DODAVATEL] E-mail [DOPLNÍ DODAVATEL] Osoba oprávněná jednat za účastníka zadávacího řízení Titul, jméno, příjmení Funkce Účastník prohlašuje, že podáním nabídky není ve střetu zájmů dle § 4 písm. b) zákona č. 159/2006 Sb., o střetu zájmů, ve znění pozdějších předpisů.",
         "url": "https://nen.nipez.cz/file?id=4844396329",
         "kind": "scope"
       },
       {
-        "text": "Čestného prohlášení ke splnění technické kvalifikace podle § 79 ZZVZ Účastník tímto čestně prohlašuje, že za poslední 3 roky před zahájením zadávacího řízení poskytoval níže uvedené služby, jejichž předmětem bylo zajištění mediálního prostoru pro marketingové kampaně v minimálním finančním objemu 5.300.000 Kč bez DPH za jednu takovou službu.",
-        "url": "https://nen.nipez.cz/file?id=4844396329",
-        "kind": "scope"
+        "text": "S ohledem na název veřejné zakázky „Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR – jaro 2027“ a termín realizace kampaně uvedený v příloze č. 1 návrhu smlouvy (1. 3. 2027–28. 3. 2027) žádáme zadavatele o potvrzení správného období plnění a o odpovídající úpravu návrhu smlouvy.",
+        "url": "https://nen.nipez.cz/file?id=4852688602",
+        "kind": "delivery"
       },
       {
-        "text": "Doklady prokazující základní způsobilost podle § 74 ZZVZ musí prokazovat splnění požadovaného kritéria způsobilosti nejpozději v době 3 měsíců přede dnem zahájení zadávacího řízení.",
-        "url": "https://nen.nipez.cz/file?id=4844396329",
-        "kind": "delivery"
+        "text": "Zadavatel tímto potvrzuje administrativní chybu v Příloze č. 2 ZD – Závazný vzor návrhu Smlouvy o realizaci zakázky vč.",
+        "url": "https://nen.nipez.cz/file?id=4852688602",
+        "kind": "condition"
       },
       {
         "text": "Účastník čestně prohlašuje, že splňuje shora uvedené podmínky ekonomické kvalifikace dle § 78 odst. 1 ZZVZ, a že jeho roční obrat dosahoval minimálně 19.000.000 Kč, a to za 3 poslední bezprostředně předcházející účetní období, což dokládá výkazem zisku a ztrát dodavatele za všechna 3 bezprostředně předcházející účetní období, nebo obdobným dokladem podle právního řádu země sídla dodavatele do své elektronické nabídky.",
@@ -617,12 +604,13 @@
     "complete": false,
     "warnings": [
       "ZD.pdf: Dokument nemá dost strojově čitelného textu.",
+      "Příloha č. 2 ZD Závazný vzor návrhu Smlouvy o realizaci zakázky vč. Přílohy č. 1_verze 2.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.",
       "Příloha č. 2 ZD – Závazný vzor návrhu Smlouvy o realizaci zakázky vč. Přílohy č. 1.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
     ],
     "coverage": {
-      "read": 1,
-      "selected": 3,
-      "found": 4,
+      "read": 2,
+      "selected": 5,
+      "found": 6,
       "truncated": 0
     }
   },
