@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T21:05:28.236Z",
+  "generatedAt": "2026-12-12T19:51:52.878Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -17,37 +17,87 @@
   "sources": [
     {
       "id": "zakazky-gov",
-      "ok": true,
-      "count": 119,
+      "ok": false,
+      "count": 0,
+      "error": "Zakázky GOV změnily formát odpovědi.",
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 58,
+      "count": 0,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 79,
+      "count": 76,
       "warnings": [
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00009364: HTTP 503"
+        "Dotaz natáčení: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dnat%C3%A1%C4%8Den%C3%AD: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000236: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037075: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027713: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00004084: HTTP 503"
       ],
       "retryQueue": [
         {
-          "code": "N006/20/V00009364",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00009364",
-          "title": "Poskytnutí audiovizuálních materiálů za účelem propagace golfových hřišť České republiky golfistkou Klárou Spilkovou",
+          "code": "N006/26/P00000236",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000236",
+          "title": "Předběžné tržní konzultace - Edukační centrum, audiovizuální technika",
           "summary": {
-            "kod": "N006/20/V00009364",
-            "nazev": "Poskytnutí audiovizuálních materiálů za účelem propagace golfových hřišť České republiky golfistkou Klárou Spilkovou",
-            "zadavatelNazev": "Česká centrála cestovního ruchu - CzechTourism",
+            "kod": "N006/26/P00000236",
+            "nazev": "Předběžné tržní konzultace - Edukační centrum, audiovizuální technika",
+            "zadavatelNazev": "Ministerstvo obrany",
             "podaniLhuta": null
           },
           "attempts": 1,
-          "firstFailedAt": "2026-12-11T21:05:28.236Z",
-          "lastAttemptAt": "2026-12-11T21:05:28.236Z",
+          "firstFailedAt": "2026-12-12T19:51:52.878Z",
+          "lastAttemptAt": "2026-12-12T19:51:52.878Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/26/V00037075",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037075",
+          "title": "Instalace audio a video techniky",
+          "summary": {
+            "kod": "N006/26/V00037075",
+            "nazev": "Instalace audio a video techniky",
+            "zadavatelNazev": "Zdravotnická zařízení Ministerstva spravedlnosti",
+            "podaniLhuta": "2026-11-23T10:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-12T19:51:52.878Z",
+          "lastAttemptAt": "2026-12-12T19:51:52.878Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/26/V00027713",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027713",
+          "title": "Audiovizuální technika - nákup",
+          "summary": {
+            "kod": "N006/26/V00027713",
+            "nazev": "Audiovizuální technika - nákup",
+            "zadavatelNazev": "Ministerstvo obrany",
+            "podaniLhuta": "2026-09-18T10:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-12T19:51:52.878Z",
+          "lastAttemptAt": "2026-12-12T19:51:52.878Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/25/V00004084",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00004084",
+          "title": "Provádění periodických preventivních prohlídek zařízení kuchyňského bloku",
+          "summary": {
+            "kod": "N006/25/V00004084",
+            "nazev": "Provádění periodických preventivních prohlídek zařízení kuchyňského bloku",
+            "zadavatelNazev": "Ministerstvo obrany",
+            "podaniLhuta": "2025-02-21T07:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-12T19:51:52.878Z",
+          "lastAttemptAt": "2026-12-12T19:51:52.878Z",
           "error": "HTTP 503"
         }
       ]
@@ -55,7 +105,7 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 514,
+      "count": 459,
       "warnings": []
     },
     {
@@ -169,7 +219,7 @@
       "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-09T18:03:45.408Z",
-      "lastSeenAt": "2026-12-11T21:05:28.236Z",
+      "lastSeenAt": "2026-12-12T19:51:52.878Z",
       "status": "open",
       "fingerprint": "a932f37322fd45f8d950",
       "relevance": {
@@ -186,7 +236,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 18
+        "deadlineDays": 17
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -281,7 +331,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 26
+        "deadlineDays": 25
       },
       "assessment": {
         "status": "needs-information",
@@ -407,7 +457,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 4
+        "deadlineDays": 3
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -492,7 +542,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 6
+        "deadlineDays": 5
       },
       "assessment": {
         "status": "needs-information",
@@ -596,7 +646,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-12-11T21:05:28.236Z",
+      "lastSeenAt": "2026-12-12T19:51:52.878Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -618,7 +668,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 10
+        "deadlineDays": 9
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -653,6 +703,76 @@
           }
         ],
         "gaps": [],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "ted:840616-2026",
+      "source": "ted",
+      "sourceId": "840616-2026",
+      "url": "https://ted.europa.eu/cs/notice/-/detail/840616-2026",
+      "title": "Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027",
+      "buyer": "Vojenská zdravotní pojišťovna České republiky",
+      "summary": "Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na indoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění. 6.1. Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na ndoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "deadline": "2027-01-06T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 12500000,
+        "currency": "CZK"
+      },
+      "valueSource": null,
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [
+        "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy."
+      ],
+      "cpv": [
+        "79340000",
+        "79341400",
+        "79342000",
+        "79800000",
+        "22000000"
+      ],
+      "procedureType": "services, services",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-11T21:05:28.236Z",
+      "lastSeenAt": "2026-12-11T21:05:28.236Z",
+      "status": "open",
+      "fingerprint": "9b9fca5189035718524f",
+      "relevance": {
+        "score": 55,
+        "level": "good",
+        "reasons": [
+          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy. Počítat také s nákupem médií nebo dodávkou tisku podle zadání."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 55
+          }
+        ],
+        "deadlineDays": 25
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
           "Ověřit kapacitu týmu a náklady realizace."
@@ -740,7 +860,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-11T21:05:28.236Z",
+      "lastSeenAt": "2026-12-12T19:51:52.878Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -757,7 +877,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 26
+        "deadlineDays": 25
       },
       "assessment": {
         "status": "needs-information",
@@ -776,76 +896,6 @@
         ],
         "evaluation": [],
         "gaps": [
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "ted:840616-2026",
-      "source": "ted",
-      "sourceId": "840616-2026",
-      "url": "https://ted.europa.eu/cs/notice/-/detail/840616-2026",
-      "title": "Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027",
-      "buyer": "Vojenská zdravotní pojišťovna České republiky",
-      "summary": "Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na indoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění. 6.1. Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na ndoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "deadline": "2027-01-06T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 12500000,
-        "currency": "CZK"
-      },
-      "valueSource": null,
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewCoverage": null,
-      "reviewWarnings": [
-        "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy."
-      ],
-      "cpv": [
-        "79340000",
-        "79341400",
-        "79342000",
-        "79800000",
-        "22000000"
-      ],
-      "procedureType": "services, services",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-11T21:05:28.236Z",
-      "lastSeenAt": "2026-12-11T21:05:28.236Z",
-      "status": "open",
-      "fingerprint": "9b9fca5189035718524f",
-      "relevance": {
-        "score": 55,
-        "level": "good",
-        "reasons": [
-          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy. Počítat také s nákupem médií nebo dodávkou tisku podle zadání."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 55
-          }
-        ],
-        "deadlineDays": 26
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
         "internalChecks": [
@@ -929,7 +979,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-11T21:05:28.236Z",
+      "lastSeenAt": "2026-12-12T19:51:52.878Z",
       "status": "open",
       "fingerprint": "3fbe02810f9cf599cc99",
       "relevance": {
@@ -946,7 +996,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 31
+        "deadlineDays": 30
       },
       "assessment": {
         "status": "needs-information",
@@ -1023,7 +1073,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 32
+        "deadlineDays": 31
       },
       "assessment": {
         "status": "needs-information",
@@ -1085,7 +1135,7 @@
             "score": 42
           }
         ],
-        "deadlineDays": 3
+        "deadlineDays": 2
       },
       "assessment": {
         "status": "needs-information",
@@ -1106,27 +1156,31 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-11T21:05:28.236Z",
+    "updatedAt": "2026-12-12T19:51:52.878Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
       "retry": 0,
       "needs-review": 8,
       "reviewed": 4,
-      "expired": 22,
+      "expired": 20,
       "inactive": 8
     },
     "radar": {
-      "pending": 5,
+      "pending": 1,
       "resolved": 9,
-      "rejected": 32,
-      "expired": 147,
-      "needs-verification": 3
+      "rejected": 31,
+      "expired": 140,
+      "needs-verification": 7
     },
     "sources": [
       {
+        "id": "zakazky-gov",
+        "error": "Zakázky GOV změnily formát odpovědi."
+      },
+      {
         "id": "nen",
-        "error": "1 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+        "error": "5 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
       },
       {
         "id": "poptavej",
