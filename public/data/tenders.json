@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T19:51:52.878Z",
+  "generatedAt": "2026-12-13T19:16:36.212Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -17,87 +17,264 @@
   "sources": [
     {
       "id": "zakazky-gov",
-      "ok": false,
-      "count": 0,
-      "error": "Zakázky GOV změnily formát odpovědi.",
+      "ok": true,
+      "count": 1,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 76,
+      "count": 66,
       "warnings": [
-        "Dotaz natáčení: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dnat%C3%A1%C4%8Den%C3%AD: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000236: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037075: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027713: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00004084: HTTP 503"
+        "Dotaz mediální: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dmedi%C3%A1ln%C3%AD: HTTP 503",
+        "Dotaz produkční: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dproduk%C4%8Dn%C3%AD: HTTP 503",
+        "Dotaz audiovizuální: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Daudiovizu%C3%A1ln%C3%AD: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00040342: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00020184: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00025732: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-18-V00002096: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00033995: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-17-V00010142: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00028358: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038958: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036260: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00015692: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00032688: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036182: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00021565: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00006141: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00001027: HTTP 503"
       ],
       "retryQueue": [
         {
-          "code": "N006/26/P00000236",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000236",
-          "title": "Předběžné tržní konzultace - Edukační centrum, audiovizuální technika",
+          "code": "N006/26/V00040342",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00040342",
+          "title": "Pořízení podpory CISCO pro videokonferenční jednotky - opětovné vyhlášení",
           "summary": {
-            "kod": "N006/26/P00000236",
-            "nazev": "Předběžné tržní konzultace - Edukační centrum, audiovizuální technika",
+            "kod": "N006/26/V00040342",
+            "nazev": "Pořízení podpory CISCO pro videokonferenční jednotky - opětovné vyhlášení",
+            "zadavatelNazev": "Ministerstvo vnitra",
+            "podaniLhuta": "2026-12-22T09:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/23/V00020184",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00020184",
+          "title": "Nákup fotografického materiálu pro OPP VHÚ Praha",
+          "summary": {
+            "kod": "N006/23/V00020184",
+            "nazev": "Nákup fotografického materiálu pro OPP VHÚ Praha",
             "zadavatelNazev": "Ministerstvo obrany",
+            "podaniLhuta": "2023-07-28T08:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/21/V00025732",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00025732",
+          "title": "SLZM- Pořízení propagace 2021",
+          "summary": {
+            "kod": "N006/21/V00025732",
+            "nazev": "SLZM- Pořízení propagace 2021",
+            "zadavatelNazev": "Ministerstvo vnitra",
+            "podaniLhuta": "2021-10-13T08:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/18/V00002096",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-18-V00002096",
+          "title": "Outdoorová reklamní kampaň k projektu Zahájení letní sezóny 2018",
+          "summary": {
+            "kod": "N006/18/V00002096",
+            "nazev": "Outdoorová reklamní kampaň k projektu Zahájení letní sezóny 2018",
+            "zadavatelNazev": "Správa Pražského hradu",
+            "podaniLhuta": "2018-03-09T10:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/26/V00033995",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00033995",
+          "title": "Preventivní požární hlídky",
+          "summary": {
+            "kod": "N006/26/V00033995",
+            "nazev": "Preventivní požární hlídky",
+            "zadavatelNazev": "Veletrhy Brno, a.s.",
+            "podaniLhuta": "2026-10-30T12:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/17/V00010142",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-17-V00010142",
+          "title": "Outdoorová reklamní kampaň k projektu Předjaří v Královské zahradě 2018",
+          "summary": {
+            "kod": "N006/17/V00010142",
+            "nazev": "Outdoorová reklamní kampaň k projektu Předjaří v Královské zahradě 2018",
+            "zadavatelNazev": "Správa Pražského hradu",
+            "podaniLhuta": "2017-12-28T10:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/26/V00028358",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00028358",
+          "title": "Opravy, pravidelná preventivní údržba, odborné prohlídky a odborné zkoušky výtahů, vyprošťovací služba v budově OSSZ Trutnov",
+          "summary": {
+            "kod": "N006/26/V00028358",
+            "nazev": "Opravy, pravidelná preventivní údržba, odborné prohlídky a odborné zkoušky výtahů, vyprošťovací služba v budově OSSZ Trutnov",
+            "zadavatelNazev": "Česká správa sociálního zabezpečení",
+            "podaniLhuta": "2026-09-15T09:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/26/V00038958",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038958",
+          "title": "Nákup videokonferenčního zařízení",
+          "summary": {
+            "kod": "N006/26/V00038958",
+            "nazev": "Nákup videokonferenčního zařízení",
+            "zadavatelNazev": "Krajské ředitelství policie Jihočeského kraje",
+            "podaniLhuta": "2026-12-03T07:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/19/V00036260",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036260",
+          "title": "Poskytnutí audiovizuálních materiálů za účelem propagace gastronomie České republiky Ondřejem Synkem",
+          "summary": {
+            "kod": "N006/19/V00036260",
+            "nazev": "Poskytnutí audiovizuálních materiálů za účelem propagace gastronomie České republiky Ondřejem Synkem",
+            "zadavatelNazev": "Česká centrála cestovního ruchu - CzechTourism",
             "podaniLhuta": null
           },
           "attempts": 1,
-          "firstFailedAt": "2026-12-12T19:51:52.878Z",
-          "lastAttemptAt": "2026-12-12T19:51:52.878Z",
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
           "error": "HTTP 503"
         },
         {
-          "code": "N006/26/V00037075",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037075",
-          "title": "Instalace audio a video techniky",
+          "code": "N006/23/V00015692",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00015692",
+          "title": "Zajištění revizí, oprav, pravidelných preventivních prohlídek a servisu klimatizací pro pracoviště ČSSZ Ústí nad Labem a OSSZ v jeho působnosti",
           "summary": {
-            "kod": "N006/26/V00037075",
-            "nazev": "Instalace audio a video techniky",
-            "zadavatelNazev": "Zdravotnická zařízení Ministerstva spravedlnosti",
-            "podaniLhuta": "2026-11-23T10:00:00"
+            "kod": "N006/23/V00015692",
+            "nazev": "Zajištění revizí, oprav, pravidelných preventivních prohlídek a servisu klimatizací pro pracoviště ČSSZ Ústí nad Labem a OSSZ v jeho působnosti",
+            "zadavatelNazev": "Česká správa sociálního zabezpečení",
+            "podaniLhuta": "2023-06-15T15:00:00"
           },
           "attempts": 1,
-          "firstFailedAt": "2026-12-12T19:51:52.878Z",
-          "lastAttemptAt": "2026-12-12T19:51:52.878Z",
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
           "error": "HTTP 503"
         },
         {
-          "code": "N006/26/V00027713",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027713",
-          "title": "Audiovizuální technika - nákup",
+          "code": "N006/25/V00032688",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00032688",
+          "title": "Vytvoření animovaných videomanuálů pro projekt EURES+3Z Up!",
           "summary": {
-            "kod": "N006/26/V00027713",
-            "nazev": "Audiovizuální technika - nákup",
-            "zadavatelNazev": "Ministerstvo obrany",
-            "podaniLhuta": "2026-09-18T10:00:00"
+            "kod": "N006/25/V00032688",
+            "nazev": "Vytvoření animovaných videomanuálů pro projekt EURES+3Z Up!",
+            "zadavatelNazev": "Ministerstvo práce a sociálních věcí",
+            "podaniLhuta": "2025-10-14T10:00:00"
           },
           "attempts": 1,
-          "firstFailedAt": "2026-12-12T19:51:52.878Z",
-          "lastAttemptAt": "2026-12-12T19:51:52.878Z",
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
           "error": "HTTP 503"
         },
         {
-          "code": "N006/25/V00004084",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00004084",
-          "title": "Provádění periodických preventivních prohlídek zařízení kuchyňského bloku",
+          "code": "N006/19/V00036182",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036182",
+          "title": "Propagace České republiky v rámci projektu Ambasador osobnosti tenistky Petry Kvitové",
           "summary": {
-            "kod": "N006/25/V00004084",
-            "nazev": "Provádění periodických preventivních prohlídek zařízení kuchyňského bloku",
-            "zadavatelNazev": "Ministerstvo obrany",
-            "podaniLhuta": "2025-02-21T07:00:00"
+            "kod": "N006/19/V00036182",
+            "nazev": "Propagace České republiky v rámci projektu Ambasador osobnosti tenistky Petry Kvitové",
+            "zadavatelNazev": "Česká centrála cestovního ruchu - CzechTourism",
+            "podaniLhuta": null
           },
           "attempts": 1,
-          "firstFailedAt": "2026-12-12T19:51:52.878Z",
-          "lastAttemptAt": "2026-12-12T19:51:52.878Z",
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/21/V00021565",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00021565",
+          "title": "Věznice Plzeň - Opravy, servis a preventivní prohlídky plošin - opakovaná výzva",
+          "summary": {
+            "kod": "N006/21/V00021565",
+            "nazev": "Věznice Plzeň - Opravy, servis a preventivní prohlídky plošin - opakovaná výzva",
+            "zadavatelNazev": "Vězeňská služba České republiky",
+            "podaniLhuta": "2021-09-01T09:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/25/V00006141",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00006141",
+          "title": "OS Praha 2- dohledové videosystémy DVS",
+          "summary": {
+            "kod": "N006/25/V00006141",
+            "nazev": "OS Praha 2- dohledové videosystémy DVS",
+            "zadavatelNazev": "Obvodní soud pro Prahu 2",
+            "podaniLhuta": "2025-03-07T23:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/19/V00001027",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00001027",
+          "title": "Zajištění HW vybavení pro Preventivní tým kybernetické bezpečnosti - pásková zálohovací knihovna",
+          "summary": {
+            "kod": "N006/19/V00001027",
+            "nazev": "Zajištění HW vybavení pro Preventivní tým kybernetické bezpečnosti - pásková zálohovací knihovna",
+            "zadavatelNazev": "Ministerstvo vnitra",
+            "podaniLhuta": "2019-02-06T10:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-13T19:16:36.212Z",
+          "lastAttemptAt": "2026-12-13T19:16:36.212Z",
           "error": "HTTP 503"
         }
       ]
@@ -105,7 +282,7 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 459,
+      "count": 378,
       "warnings": []
     },
     {
@@ -212,7 +389,9 @@
         "found": 2,
         "truncated": 0
       },
-      "reviewWarnings": [],
+      "reviewWarnings": [
+        "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00040051/zadavaci-dokumentace: HTTP 503"
+      ],
       "cpv": [
         "79340000"
       ],
@@ -236,7 +415,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 17
+        "deadlineDays": 16
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -331,7 +510,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 25
+        "deadlineDays": 24
       },
       "assessment": {
         "status": "needs-information",
@@ -457,7 +636,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 3
+        "deadlineDays": 2
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -542,7 +721,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 5
+        "deadlineDays": 4
       },
       "assessment": {
         "status": "needs-information",
@@ -668,7 +847,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 9
+        "deadlineDays": 8
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -762,7 +941,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 25
+        "deadlineDays": 24
       },
       "assessment": {
         "status": "needs-information",
@@ -860,7 +1039,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-12T19:51:52.878Z",
+      "lastSeenAt": "2026-12-13T19:16:36.212Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -877,7 +1056,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 25
+        "deadlineDays": 24
       },
       "assessment": {
         "status": "needs-information",
@@ -996,7 +1175,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 30
+        "deadlineDays": 29
       },
       "assessment": {
         "status": "needs-information",
@@ -1073,7 +1252,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 31
+        "deadlineDays": 30
       },
       "assessment": {
         "status": "needs-information",
@@ -1135,7 +1314,7 @@
             "score": 42
           }
         ],
-        "deadlineDays": 2
+        "deadlineDays": 1
       },
       "assessment": {
         "status": "needs-information",
@@ -1156,31 +1335,27 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-12T19:51:52.878Z",
+    "updatedAt": "2026-12-13T19:16:36.212Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
-      "retry": 0,
+      "retry": 1,
       "needs-review": 8,
-      "reviewed": 4,
+      "reviewed": 3,
       "expired": 20,
       "inactive": 8
     },
     "radar": {
-      "pending": 1,
+      "pending": 0,
       "resolved": 9,
-      "rejected": 31,
-      "expired": 140,
+      "rejected": 32,
+      "expired": 131,
       "needs-verification": 7
     },
     "sources": [
       {
-        "id": "zakazky-gov",
-        "error": "Zakázky GOV změnily formát odpovědi."
-      },
-      {
         "id": "nen",
-        "error": "5 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+        "error": "18 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
       },
       {
         "id": "poptavej",
