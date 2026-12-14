@@ -728,5 +728,81 @@
       "found": 2,
       "truncated": 0
     }
+  },
+  "nen:N006/26/V00039019": {
+    "reviewedAt": "2026-12-14T21:13:15.416Z",
+    "documentSnapshot": [
+      "https://nen.nipez.cz/file?id=4856682355"
+    ],
+    "method": "automatic-extraction",
+    "reviewVersion": "2026-12-03-1",
+    "summary": "Pod služby dle odst. 1 tohoto článku smlouvy a pod předmět plnění dle této smlouvy nespadá příprava, výroba a dodání návrhů kreativních konceptů reklamních kampaní a současně nákup a realizace reklamních kampaní v mediálním prostoru v případě, že poskytovatel mediálního prostoru neposkytuje své služby prostřednictvím poskytovatele, respektive poddodavatelů poskytovatele.",
+    "facts": [
+      {
+        "text": "Pod služby dle odst. 1 tohoto článku smlouvy a pod předmět plnění dle této smlouvy nespadá příprava, výroba a dodání návrhů kreativních konceptů reklamních kampaní a současně nákup a realizace reklamních kampaní v mediálním prostoru v případě, že poskytovatel mediálního prostoru neposkytuje své služby prostřednictvím poskytovatele, respektive poddodavatelů poskytovatele.",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "scope"
+      },
+      {
+        "text": "Název společnosti IČO sídlo Uvedení části Předmětu plnění Veřejné zakázky, která bude plněna Poddodavatelem zadávací dokumentace NÁZEV VEŘEJNÉ ZAKÁZKY: PLÁNOVÁNÍ, NÁKUP A REALIZACE REKLAMNÍCH KAMPANÍ V MEDIÁLNÍM PROSTORU 2027 - 2033",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "scope"
+      },
+      {
+        "text": "TERMÍN A MÍSTO PLNĚNÍ PŘEDMĚTU VEŘEJNÉ ZAKÁZKY ................................................................................................. 9 6.",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "delivery"
+      },
+      {
+        "text": "TERMÍN A MÍSTO PLNĚNÍ PŘEDMĚTU VEŘEJNÉ ZAKÁZKY",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "delivery"
+      },
+      {
+        "text": "Poskytovatel prohlašuje, že se detailně seznámil s povahou předmětu plnění této smlouvy, že jsou mu známy podmínky nezbytné pro její realizaci, a že disponuje takovými kapacitami a odbornými znalostmi, včetně technického a personálního zázemí, které jsou nezbytné pro realizaci této smlouvy, resp. dílčích smluv uzavřených na základě této smlouvy, a to rovněž ve vazbě na jím prokázanou kvalifikaci pro plnění veřejné zakázky a za cenu stanovenou dle pravidel této smlouvy.",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "qualification"
+      },
+      {
+        "text": "Má-li být Předmět veřejné zakázky plněn několika Dodavateli a za tímto účelem je podávána společná Žádost o účast, musí být toto česné prohlášení předloženo za každého Dodavatele podávající společnou Žádost o účast se sídlem v zahraničí, které je akciovou společností nebo má právní formu obdobnou akciové společnosti.",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "submission"
+      },
+      {
+        "text": "Váha: Hodnotící kritérium: 55 % A) Kvalita zpracování briefu – nabídka mediaplánu 30 % B) Výše slevy za mediální prostor (v %) 5% C) Hodinové sazby členů realizačního týmu (v Kč bez DPH) 10 % D) Výše provize „fee“ (v %)",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "evaluation"
+      },
+      {
+        "text": "Váha jednotlivých subkritérií pro hodnotící kritérium B – výše slevy za mediální prostor je stanovena na: Název subkritéria: Váha subkritéria: subkritérium B1: PRINT 28 % subkritérium B2: ONLINE 28 % subkritérium B3: TV 24 % subkritérium B4: Radio (20 ́spot) 10 % subkritérium B3: OOH 10 %",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "evaluation"
+      },
+      {
+        "text": "V případě, že má být Předmět veřejné zakázky plněn společně několika Dodavateli, jsou povinni Dodavatelé, kteří budou společně podávat Žádost o účast, předložit současně s doklady prokazujícími splnění kvalifikačních předpokladů smlouvu, ve které bude obsažen závazek, že všichni tito Dodavatelé budou vůči Zadavateli a třetím osobám z jakýchkoliv právních vztahů vzniklých v souvislosti s Veřejnou zakázkou zavázáni společně a nerozdílně, a to po celou dobu plnění Veřejné zakázky, jakož i po dobu trvání jiných závazků vyplývajících z této Veřejné zakázky.",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "qualification"
+      },
+      {
+        "text": "Příloha č. 1C: Maximální výše provize „fee“ (v %) (hodnoty v tabulce níže pro příslušného poskytovatele budou doplněny před uzavřením smlouvy) poskytovatel 1/poskytovatel 2/poskytovatel 3: Cena za poskytnuté služby dle hodnoty konkrétního mediaplánu v Kč bez DPH % produkční přirážky Mediaplán za méně nebo rovna 1 mil.",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "price"
+      },
+      {
+        "text": "Pro vyloučení jakýchkoliv pochybností Zadavatel uvádí, že obratové kritérium musí být vždy splněno Dodavatelem nebo jinou osobou nebo osobou podávající společnou Žádost o účast samostatně (Zadavatel nepřipouští součet obratů).",
+        "url": "https://nen.nipez.cz/file?id=4856682355",
+        "kind": "condition"
+      }
+    ],
+    "complete": false,
+    "warnings": [
+      "ZD_Mediální agentura 2027 - 2033.zip: přečtena jen část textu kvůli délce."
+    ],
+    "coverage": {
+      "read": 1,
+      "selected": 1,
+      "found": 2,
+      "truncated": 1
+    }
   }
 }
