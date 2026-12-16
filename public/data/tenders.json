@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:13:15.416Z",
+  "generatedAt": "2026-12-16T00:33:22.255Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 11,
+    "total": 12,
     "newThisRun": 7,
     "strong": 2,
-    "closingSoon": 3,
+    "closingSoon": 2,
     "unresolvedOrigin": 0,
     "invalidRows": 0
   },
@@ -18,42 +18,48 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 88,
+      "count": 91,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 43,
+      "count": 50,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 78,
+      "count": 0,
       "warnings": [
-        "Dotaz komunikační strategie: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dkomunika%C4%8Dn%C3%AD%20strategie: HTTP 503",
-        "Dotaz sociální sítě: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dsoci%C3%A1ln%C3%AD%20s%C3%ADt%C4%9B: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00030541: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-P00000121: HTTP 503",
-        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00018587: HTTP 503"
+        "Dotaz komunikační strategie: fetch failed",
+        "Dotaz komunikační kampaň: fetch failed",
+        "Dotaz public relations: fetch failed",
+        "Dotaz PR služby: fetch failed",
+        "Dotaz marketingové služby: fetch failed",
+        "Dotaz propagace: fetch failed",
+        "Dotaz sociální sítě: fetch failed",
+        "Dotaz tvorba obsahu: fetch failed",
+        "Dotaz mediální: fetch failed",
+        "Dotaz reklamní kampaň: fetch failed",
+        "Dotaz event: fetch failed",
+        "Dotaz produkční: fetch failed",
+        "Dotaz mediální trénink: fetch failed",
+        "Dotaz zajištění akcí: fetch failed",
+        "Dotaz organizace akcí: fetch failed",
+        "Dotaz organizace konferencí: fetch failed",
+        "Dotaz pořádání akcí: fetch failed",
+        "Dotaz video: fetch failed",
+        "Dotaz natáčení: fetch failed",
+        "Dotaz audiovizuální: fetch failed",
+        "Dotaz podcast: fetch failed",
+        "Dotaz fotografické: fetch failed",
+        "Dotaz focení: fetch failed",
+        "Dotaz grafické práce: fetch failed",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-P00000121: fetch failed",
+        "NEN: nepodařilo se načíst žádný detail; adresy zůstávají uložené pro další běh."
       ],
       "retryQueue": [
-        {
-          "code": "N006/22/V00030541",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00030541",
-          "title": "Nákup jednotky natáčení AHRS a jednotky navigační INS 22627/2022-PA",
-          "summary": {
-            "kod": "N006/22/V00030541",
-            "nazev": "Nákup jednotky natáčení AHRS a jednotky navigační INS 22627/2022-PA",
-            "zadavatelNazev": "Ministerstvo obrany",
-            "podaniLhuta": "2022-11-18T10:30:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-14T21:13:15.416Z",
-          "lastAttemptAt": "2026-12-14T21:13:15.416Z",
-          "error": "HTTP 503"
-        },
         {
           "code": "N006/21/P00000121",
           "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-P00000121",
@@ -64,50 +70,36 @@
             "zadavatelNazev": "Ministerstvo vnitra",
             "podaniLhuta": null
           },
-          "attempts": 1,
+          "attempts": 2,
           "firstFailedAt": "2026-12-14T21:13:15.416Z",
-          "lastAttemptAt": "2026-12-14T21:13:15.416Z",
-          "error": "HTTP 503"
-        },
-        {
-          "code": "N006/23/V00018587",
-          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00018587",
-          "title": "Provedení outdoorové reklamní kampaně k Vinobraní na Pražském hradě",
-          "summary": {
-            "kod": "N006/23/V00018587",
-            "nazev": "Provedení outdoorové reklamní kampaně k Vinobraní na Pražském hradě",
-            "zadavatelNazev": "Správa Pražského hradu",
-            "podaniLhuta": "2023-07-10T09:00:00"
-          },
-          "attempts": 1,
-          "firstFailedAt": "2026-12-14T21:13:15.416Z",
-          "lastAttemptAt": "2026-12-14T21:13:15.416Z",
-          "error": "HTTP 503"
+          "lastAttemptAt": "2026-12-16T00:33:22.255Z",
+          "error": "fetch failed"
         }
       ]
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 443,
+      "count": 498,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
-      "ok": true,
-      "count": 23,
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed; fetch failed",
       "warnings": []
     },
     {
       "id": "proebiz",
       "ok": true,
-      "count": 22,
+      "count": 20,
       "warnings": []
     },
     {
       "id": "media-signals",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "warnings": []
     },
     {
@@ -196,7 +188,9 @@
         "found": 2,
         "truncated": 0
       },
-      "reviewWarnings": [],
+      "reviewWarnings": [
+        "fetch failed"
+      ],
       "cpv": [
         "79340000"
       ],
@@ -220,7 +214,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 15
+        "deadlineDays": 14
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -315,7 +309,69 @@
             "score": 80
           }
         ],
-        "deadlineDays": 23
+        "deadlineDays": 22
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Rozpočet není doložený.",
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "zakazky-gov:RVZ2600306342",
+      "source": "zakazky-gov",
+      "sourceId": "RVZ2600306342",
+      "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600306342",
+      "title": "Získání nabídek datových center",
+      "buyer": "Národní agentura pro komunikační a informační technologie, s. p.",
+      "summary": "Předmět RFI zahrnuje zejména: • umístění minimálně 5 racků s možností rozšíření na nejméně 10 racků při zachování rezervované kapacity prostoru a příkonu, • zajištění redundantního napájení A/B větvemi, záložního napájení prostřednictvím UPS a dieselagregátů nebo ekvivalentního řešení, • zajištění chlazení odpovídajícího vysokohustotnímu provozu ICT infrastruktury, • zajištění fyzické bezpečnosti, požární ochrany, monitoringu a řízení přístupů, • umožnění využití nezávislé telekomunikační infrastruktury a více operátorů v carrier-neutral prostředí, • poskytování služeb vzdálené podpory (Remote Hands), • poskytování provozních reportů, incident managementu a služeb s definovanými SLA parametry, • zajištění souladu s relevantními požadavky kybernetické bezpečnosti, kontinuity provozu a řízení rizik. Ostatní technické požadavky jsou uvedeny v příloze č. 1 – Požadavky na datová centra, kterou musí účastník předběžného průzkumu trhu vyplnit včetně indikativní ceny.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-12-15T11:27:10.790Z",
+      "deadline": "2027-01-05T11:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": null,
+      "valueSource": null,
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [
+        "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné."
+      ],
+      "cpv": [],
+      "procedureType": "VEREJNA ZAKAZKA",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-16T00:33:22.255Z",
+      "lastSeenAt": "2026-12-16T00:33:22.255Z",
+      "status": "open",
+      "fingerprint": "ae18e864b3e64b061519",
+      "relevance": {
+        "score": 65,
+        "level": "good",
+        "reasons": [
+          "V poptávaném plnění je Strategie & analýzy."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "strategy",
+            "label": "Strategie & analýzy",
+            "score": 65
+          }
+        ],
+        "deadlineDays": 21
       },
       "assessment": {
         "status": "needs-information",
@@ -448,7 +504,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 37
+        "deadlineDays": 36
       },
       "assessment": {
         "status": "needs-information",
@@ -520,7 +576,7 @@
       "procedureType": "services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-14T21:13:15.416Z",
+      "lastSeenAt": "2026-12-16T00:33:22.255Z",
       "status": "open",
       "fingerprint": "bf254e05fe09e3478c78",
       "relevance": {
@@ -555,155 +611,6 @@
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "nen:N006/26/V00039897",
-      "source": "nen",
-      "sourceId": "N006/26/V00039897",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00039897",
-      "title": "Stálé propagační plochy pro projekty Národního muzea",
-      "buyer": "Národní muzeum",
-      "summary": "Zajištění stálých propagačních ploch, tisk a realizace reklamních kampaní pro objekty Národního muzea na těchto plochách na území Prahy dle specifikace.",
-      "country": "CZ",
-      "region": "Hlavní město Praha",
-      "publishedAt": "2026-12-08T09:53:00.000Z",
-      "deadline": "2026-12-15T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 500000,
-        "currency": "CZK"
-      },
-      "valueSource": "nen",
-      "verifiedFacts": [
-        {
-          "text": "SPECIFIKACE v rámci veřejné zakázky malého rozsahu s názvem: stálé propagační plochy pro projekty národního muzea Předmět veřejné zakázky Předmětem zakázky je zajištění stálých propagačních ploch, tisk a realizace reklamních kampaní pro objekty Národního muzea na těchto plochách na území Prahy v období 01/2027–12/2027",
-          "url": "https://nen.nipez.cz/file?id=4849275896",
-          "kind": "scope"
-        },
-        {
-          "text": "Bližší specifikace předmětu VZ: 2.3.Doba a místo plnění veřejné zakázky Místo plnění veřejné zakázky viz specifikace. 3.Předpokládaná hodnota veřejné zakázky Předpokládaná hodnota VZ činí bez DPH 500 000,00 CZK – částka je nepřekročitelná. 4.Požadavek Na způsob zpracování nabídkové ceny Dodavatel ve své nabídce stanoví celkovou nabídkovou cenu za celý předmět veřejné zakázky vyjádřenou v CZK (koruna česká).",
-          "url": "https://nen.nipez.cz/file?id=4849275902",
-          "kind": "delivery"
-        },
-        {
-          "text": "Uchazeč uvede svoji nabídkovou cenu v české měně ve struktuře: Cena za nákup mediálního prostoru bez DPH Cena za tisk bez DPH Celková cena bude uvedena: v českých korunách v členění bez DPH, DPH a včetně DPH Specifikace veškerých platebních podmínek zadavatele je obsažena v návrhu smlouvy na plnění této veřejné zakázky, který tvoří přílohu č. 2.",
-          "url": "https://nen.nipez.cz/file?id=4849275896",
-          "kind": "scope"
-        },
-        {
-          "text": "Zadavatel zvolil kritériem hodnocení nejnižší nabídkovou cenu. 5.1.1.Podrobnosti kritérií hodnocení Nabídky budou hodnoceny na základě níže uvedených kritérií hodnocení a jim příslušejících vah: Číslo Název kritéria Jednotka Váha v % Subkritéria K001 Nabídková cena - 100,00 NE 5.2.Způsob hodnocení nabídek 5.2.1.Způsob hodnocení u kritéria hodnocení č.",
-          "url": "https://nen.nipez.cz/file?id=4849275902",
-          "kind": "evaluation"
-        },
-        {
-          "text": "Doba plnění Dodavatel se zavazuje provádět tisk a výlep jednotlivých medií v požadovaných dílčích termínech, které jsou uvedeny v příloze č. 1 této smlouvy.",
-          "url": "https://nen.nipez.cz/file?id=4849275891",
-          "kind": "delivery"
-        },
-        {
-          "text": "Předpokládaná hodnota zakázky Zadavatel stanovuje maximální nabídkovou cenu za realizaci celé veřejné zakázky, a to ve výši 500.000 Kč bez DPH.",
-          "url": "https://nen.nipez.cz/file?id=4849275896",
-          "kind": "price"
-        },
-        {
-          "text": "a) základní způsobilost dle § 74 zákona Účastník prokáže splnění základních kvalifikačních předpokladů předložením čestného prohlášení (viz Příloha č. 3 - Čestné prohlášení účastníka o splnění základních kvalifikačních předpokladů).",
-          "url": "https://nen.nipez.cz/file?id=4849275896",
-          "kind": "qualification"
-        },
-        {
-          "text": "b) profesní způsobilost dle § 77 zákona prokáže dodavatel, který předloží: Výpis z obchodního rejstříku, pokud je v něm zapsán, či výpis z jiné obdobné evidence, pokud je v ní zapsán, ne starší než 90 kalendářních dnů k poslednímu dni pro prokázání splnění kvalifikace.",
-          "url": "https://nen.nipez.cz/file?id=4849275896",
-          "kind": "qualification"
-        },
-        {
-          "text": "Vítězným dodavatelem bude vyhodnocen účastník, který nabídne při dodržení uvedených charakteristik nejnižší nabídkovou cenu.",
-          "url": "https://nen.nipez.cz/file?id=4849275896",
-          "kind": "evaluation"
-        },
-        {
-          "text": "Obdobně bude zadavatel postupovat v případě, že dojde k uvedení údajů, které jsou předmětem hodnocení nabídky, v jiné veličině či formě, než zadavatel požadoval. 7.Další informace K ZADÁVACÍMU postupu 7.1.Variantní řešení nabídky Zadavatel nepřipouští varianty nabídky. 7.2.Další informace technické povahy Další technické požadavky na komunikaci realizovanou prostřednictvím Národního elektronického nástroje jsou uvedeny v provozním řádu Národního elektronického nástroje. 7.3.Vysvětlení zadávací dokumentace Žádost o vysvětlení zadávací dokumentace je možné doručit nejpozději 4 pracovní dny před koncem lhůty pro podání nabídek.",
-          "url": "https://nen.nipez.cz/file?id=4849275902",
-          "kind": "condition"
-        },
-        {
-          "text": "Nabídky se podávají elektronicky prostřednictvím Národního elektronického nástroje ve strukturované podobě nastavené v Národním elektronickém nástroji.",
-          "url": "https://nen.nipez.cz/file?id=4849275902",
-          "kind": "submission"
-        }
-      ],
-      "factsReviewedAt": "2026-12-08T15:42:11.459Z",
-      "reviewComplete": true,
-      "reviewCoverage": {
-        "read": 3,
-        "selected": 3,
-        "found": 4,
-        "truncated": 0
-      },
-      "reviewWarnings": [],
-      "cpv": [
-        "79341400"
-      ],
-      "procedureType": "Sluzby / Otevřená výzva",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-08T15:42:11.459Z",
-      "lastSeenAt": "2026-12-08T15:42:11.459Z",
-      "status": "open",
-      "fingerprint": "433a593735b826ca4f0d",
-      "relevance": {
-        "score": 55,
-        "level": "good",
-        "reasons": [
-          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 55
-          }
-        ],
-        "deadlineDays": 1
-      },
-      "assessment": {
-        "status": "ready-for-decision",
-        "label": "Podklady připravené k rozhodnutí",
-        "requirements": [
-          {
-            "text": "a) základní způsobilost dle § 74 zákona Účastník prokáže splnění základních kvalifikačních předpokladů předložením čestného prohlášení (viz Příloha č. 3 - Čestné prohlášení účastníka o splnění základních kvalifikačních předpokladů).",
-            "url": "https://nen.nipez.cz/file?id=4849275896",
-            "kind": "qualification"
-          },
-          {
-            "text": "b) profesní způsobilost dle § 77 zákona prokáže dodavatel, který předloží: Výpis z obchodního rejstříku, pokud je v něm zapsán, či výpis z jiné obdobné evidence, pokud je v ní zapsán, ne starší než 90 kalendářních dnů k poslednímu dni pro prokázání splnění kvalifikace.",
-            "url": "https://nen.nipez.cz/file?id=4849275896",
-            "kind": "qualification"
-          }
-        ],
-        "evaluation": [
-          {
-            "text": "Zadavatel zvolil kritériem hodnocení nejnižší nabídkovou cenu. 5.1.1.Podrobnosti kritérií hodnocení Nabídky budou hodnoceny na základě níže uvedených kritérií hodnocení a jim příslušejících vah: Číslo Název kritéria Jednotka Váha v % Subkritéria K001 Nabídková cena - 100,00 NE 5.2.Způsob hodnocení nabídek 5.2.1.Způsob hodnocení u kritéria hodnocení č.",
-            "url": "https://nen.nipez.cz/file?id=4849275902",
-            "kind": "evaluation"
-          },
-          {
-            "text": "Vítězným dodavatelem bude vyhodnocen účastník, který nabídne při dodržení uvedených charakteristik nejnižší nabídkovou cenu.",
-            "url": "https://nen.nipez.cz/file?id=4849275896",
-            "kind": "evaluation"
-          },
-          {
-            "text": "Obdobně bude zadavatel postupovat v případě, že dojde k uvedení údajů, které jsou předmětem hodnocení nabídky, v jiné veličině či formě, než zadavatel požadoval. 7.Další informace K ZADÁVACÍMU postupu 7.1.Variantní řešení nabídky Zadavatel nepřipouští varianty nabídky. 7.2.Další informace technické povahy Další technické požadavky na komunikaci realizovanou prostřednictvím Národního elektronického nástroje jsou uvedeny v provozním řádu Národního elektronického nástroje. 7.3.Vysvětlení zadávací dokumentace Žádost o vysvětlení zadávací dokumentace je možné doručit nejpozději 4 pracovní dny před koncem lhůty pro podání nabídek.",
-            "url": "https://nen.nipez.cz/file?id=4849275902",
-            "kind": "condition"
-          }
-        ],
-        "gaps": [],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
           "Ověřit kapacitu týmu a náklady realizace."
@@ -754,7 +661,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 3
+        "deadlineDays": 2
       },
       "assessment": {
         "status": "needs-information",
@@ -851,7 +758,9 @@
         "found": 8,
         "truncated": 0
       },
-      "reviewWarnings": [],
+      "reviewWarnings": [
+        "fetch failed"
+      ],
       "cpv": [
         "79341000"
       ],
@@ -880,7 +789,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 7
+        "deadlineDays": 6
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -915,76 +824,6 @@
           }
         ],
         "gaps": [],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "ted:840616-2026",
-      "source": "ted",
-      "sourceId": "840616-2026",
-      "url": "https://ted.europa.eu/cs/notice/-/detail/840616-2026",
-      "title": "Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027",
-      "buyer": "Vojenská zdravotní pojišťovna České republiky",
-      "summary": "Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na indoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění. 6.1. Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na ndoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "deadline": "2027-01-06T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 12500000,
-        "currency": "CZK"
-      },
-      "valueSource": null,
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewCoverage": null,
-      "reviewWarnings": [
-        "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy."
-      ],
-      "cpv": [
-        "79340000",
-        "79341400",
-        "79342000",
-        "79800000",
-        "22000000"
-      ],
-      "procedureType": "services, services",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-11T21:05:28.236Z",
-      "lastSeenAt": "2026-12-11T21:05:28.236Z",
-      "status": "open",
-      "fingerprint": "9b9fca5189035718524f",
-      "relevance": {
-        "score": 55,
-        "level": "good",
-        "reasons": [
-          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy. Počítat také s nákupem médií nebo dodávkou tisku podle zadání."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 55
-          }
-        ],
-        "deadlineDays": 23
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
           "Ověřit kapacitu týmu a náklady realizace."
@@ -1065,7 +904,9 @@
         "found": 10,
         "truncated": 0
       },
-      "reviewWarnings": [],
+      "reviewWarnings": [
+        "fetch failed"
+      ],
       "cpv": [
         "79952000"
       ],
@@ -1089,7 +930,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 23
+        "deadlineDays": 22
       },
       "assessment": {
         "status": "needs-information",
@@ -1108,6 +949,138 @@
         ],
         "evaluation": [],
         "gaps": [
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "ted:840616-2026",
+      "source": "ted",
+      "sourceId": "840616-2026",
+      "url": "https://ted.europa.eu/cs/notice/-/detail/840616-2026",
+      "title": "Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027",
+      "buyer": "Vojenská zdravotní pojišťovna České republiky",
+      "summary": "Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na indoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění. 6.1. Předmětem plnění této veřejné zakázky je kompletní zajištění nákupu mediálního prostoru pro reklamní kampaň VoZP ČR pro období únor-březen 2027 v televizích, rádiích a na indoorových nosičích (tzv. Out Of Home Media), vč. doplňkového servisu spočívajícího v detailním plánování, komunikaci s koncovými poskytovateli reklamního času a prostoru, předávání grafických a audiovizuálních podkladů zadavatele, výrobě a instalaci tištěných materiálů na ndoorové reklamní nosiče, sledování průběhu audiovizuálních kampaní a jejich případné úpravě v zájmu dosažení naplánovaného zásahu a průkazné dokumentaci smluvního plnění.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "deadline": "2027-01-06T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 12500000,
+        "currency": "CZK"
+      },
+      "valueSource": null,
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [
+        "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy."
+      ],
+      "cpv": [
+        "79340000",
+        "79341400",
+        "79342000",
+        "79800000",
+        "22000000"
+      ],
+      "procedureType": "services, services",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-11T21:05:28.236Z",
+      "lastSeenAt": "2026-12-11T21:05:28.236Z",
+      "status": "open",
+      "fingerprint": "9b9fca5189035718524f",
+      "relevance": {
+        "score": 55,
+        "level": "good",
+        "reasons": [
+          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy. Počítat také s nákupem médií nebo dodávkou tisku podle zadání."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 55
+          }
+        ],
+        "deadlineDays": 22
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "zakazky-gov:RVZ2600306471",
+      "source": "zakazky-gov",
+      "sourceId": "RVZ2600306471",
+      "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600306471",
+      "title": "Zdraví s 211",
+      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
+      "summary": "Předmětem dílčích veřejných zakázek zadávaných v DNS je zajištění marketingových akcí a s tím souvisejících služeb dle potřeb Zadavatele. Součástí předmětu plnění je komplexní zajištění, organizace a propagace marketingových akcí, a to zejména: - zajištění místa akce a všech potřebných povolení; - tvorba návrhu akce, programu; - zajištění technického vybavení; - zajištění produkce akce včetně cateringu; - personální zajištění akce. Zadavatel upozorňuje, že výčet výše uvedených činností je pouze orientační a může se v rámci jednotlivých dílčích veřejných zakázek měnit. Podrobně bude předmět jednotlivých dílčích veřejných zakázek zadávaných v DNS - včetně technických, obchodních a smluvních podmínek - vymezen vždy ve výzvě k podání nabídek ve smyslu § 141 ZZVZ.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-12-15T15:10:14.477Z",
+      "deadline": "2027-01-08T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": null,
+      "valueSource": null,
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [
+        "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné."
+      ],
+      "cpv": [],
+      "procedureType": "VEREJNA ZAKAZKA",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-16T00:33:22.255Z",
+      "lastSeenAt": "2026-12-16T00:33:22.255Z",
+      "status": "open",
+      "fingerprint": "cad7bdf343865878bc4e",
+      "relevance": {
+        "score": 55,
+        "level": "good",
+        "reasons": [
+          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 55
+          }
+        ],
+        "deadlineDays": 24
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Rozpočet není doložený.",
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
         "internalChecks": [
@@ -1208,7 +1181,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 28
+        "deadlineDays": 27
       },
       "assessment": {
         "status": "needs-information",
@@ -1285,7 +1258,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 29
+        "deadlineDays": 28
       },
       "assessment": {
         "status": "needs-information",
@@ -1306,27 +1279,35 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-14T21:13:15.416Z",
+    "updatedAt": "2026-12-16T00:33:22.255Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
-      "retry": 0,
-      "needs-review": 9,
-      "reviewed": 4,
-      "expired": 22,
+      "retry": 3,
+      "needs-review": 12,
+      "reviewed": 0,
+      "expired": 23,
       "inactive": 7
     },
     "radar": {
       "pending": 3,
-      "resolved": 13,
-      "rejected": 42,
-      "expired": 133,
+      "resolved": 14,
+      "rejected": 38,
+      "expired": 140,
       "needs-verification": 7
     },
     "sources": [
       {
         "id": "nen",
-        "error": "5 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+        "error": "26 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+      },
+      {
+        "id": "ezak-watchlist",
+        "error": "fetch failed; fetch failed"
+      },
+      {
+        "id": "poptavej",
+        "error": "fetch failed"
       }
     ],
     "items": [],
