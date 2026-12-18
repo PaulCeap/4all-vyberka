@@ -730,9 +730,10 @@
     }
   },
   "nen:N006/26/V00039019": {
-    "reviewedAt": "2026-12-14T21:13:15.416Z",
+    "reviewedAt": "2026-12-18T10:39:38.196Z",
     "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4856682355"
+      "https://nen.nipez.cz/file?id=4856682355",
+      "https://nen.nipez.cz/file?id=4861441679"
     ],
     "method": "automatic-extraction",
     "reviewVersion": "2026-12-03-1",
@@ -799,9 +800,9 @@
       "ZD_Mediální agentura 2027 - 2033.zip: přečtena jen část textu kvůli délce."
     ],
     "coverage": {
-      "read": 1,
-      "selected": 1,
-      "found": 2,
+      "read": 2,
+      "selected": 2,
+      "found": 3,
       "truncated": 1
     }
   }
