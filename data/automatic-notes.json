@@ -24,56 +24,6 @@
     "complete": true,
     "warnings": []
   },
-  "nen:N006/26/V00033172": {
-    "reviewedAt": "2026-10-31T10:28:10.711Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4798880109",
-      "https://nen.nipez.cz/file?id=4806871658",
-      "https://nen.nipez.cz/file?id=4806873552"
-    ],
-    "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
-    "summary": "Odpověď na dotaz č. 1 Zadavatel uvádí, že v souladu s čl. 11.3 zadávací dokumentace je možné doložit alespoň jednu významnou službu v oblasti tvorby podcastu s minimální délkou 20 min, přičemž tématika tohoto podcastu byla v oblasti energetiky, stavebnictví nebo ochrany životního prostředí nebo na libovolné téma, které mělo za účel popularizaci vědy.",
-    "facts": [
-      {
-        "text": "Odpověď na dotaz č. 1 Zadavatel uvádí, že v souladu s čl. 11.3 zadávací dokumentace je možné doložit alespoň jednu významnou službu v oblasti tvorby podcastu s minimální délkou 20 min, přičemž tématika tohoto podcastu byla v oblasti energetiky, stavebnictví nebo ochrany životního prostředí nebo na libovolné téma, které mělo za účel popularizaci vědy.",
-        "url": "https://nen.nipez.cz/file?id=4798880109",
-        "kind": "scope"
-      },
-      {
-        "text": "Odpověď na dotaz č. 5 Zadavatel v čl. 11.3 zadávací dokumentace uvádí následující: a) „alespoň dvě významné služby v oblasti tvorby vizuálního obsahu pro marketingové nebo propagační účely s minimální finanční hodnotou alespoň 750 000 Kč bez DPH za každou tuto službu, přičemž předmětem alespoň jedné byla tvorba 3D grafického materiálu a alespoň jedna měla charakter popularizace vědy.“ Zadavatel tedy požaduje, aby alespoň jedna ze dvou doložených služeb měla za předmět tvorba 3D grafického materiálu a aby alespoň jedna ze dvou doložených služeb měla charakter popularizace vědy.",
-        "url": "https://nen.nipez.cz/file?id=4806871658",
-        "kind": "price"
-      }
-    ],
-    "complete": true,
-    "warnings": []
-  },
-  "nen:N006/26/V00033336": {
-    "reviewedAt": "2026-11-18T13:13:07.148Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4796251190",
-      "https://nen.nipez.cz/file?id=4796251230",
-      "https://nen.nipez.cz/file?id=4827464322"
-    ],
-    "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
-    "summary": "Popis nabízených služeb Přílohou č. 2 smlouvy se stane podrobnější popis předmětu plnění, kde podrobněji specifikuje reklamní plochy a případně další parametry nabízeného reklamního a propagačního plnění v návaznosti na jednotlivé položky obsažené v kalkulačním modelu obsaženém v části 4 zadávací dokumentace, a to pro každou část veřejné zakázky samostatně.",
-    "facts": [
-      {
-        "text": "Popis nabízených služeb Přílohou č. 2 smlouvy se stane podrobnější popis předmětu plnění, kde podrobněji specifikuje reklamní plochy a případně další parametry nabízeného reklamního a propagačního plnění v návaznosti na jednotlivé položky obsažené v kalkulačním modelu obsaženém v části 4 zadávací dokumentace, a to pro každou část veřejné zakázky samostatně.",
-        "url": "https://nen.nipez.cz/file?id=4796251190",
-        "kind": "scope"
-      },
-      {
-        "text": "• 1. část – Propagace statutárního města Zlína prostřednictvím ledního hokeje: 12 100 000 Kč bez DPH • 2. část – Propagace statutárního města Zlína prostřednictvím fotbalu: 12 100 000 Kč bez DPH • 3. část – Propagace statutárního města Zlína prostřednictvím házené: 2 200 000 Kč bez DPH • 4. část – Propagace statutárního města Zlína prostřednictvím volejbalu: 1 452 000 Kč bez DPH Zbývající části veřejné zakázky v souhrnné předpokládané hodnotě 800 000 Kč bez DPH budou zadány samostatně postupy odpovídajícími předpokládané hodnotě jednotlivých částí, za podmínek § 18 odst. 3 ZZVZ.",
-        "url": "https://nen.nipez.cz/file?id=4796251190",
-        "kind": "price"
-      }
-    ],
-    "complete": true,
-    "warnings": []
-  },
   "nen:N006/26/V00021404": {
     "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [

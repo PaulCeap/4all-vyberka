@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T10:39:38.196Z",
+  "generatedAt": "2026-12-19T10:10:47.341Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -8,7 +8,7 @@
   },
   "stats": {
     "total": 12,
-    "newThisRun": 6,
+    "newThisRun": 5,
     "strong": 2,
     "closingSoon": 1,
     "unresolvedOrigin": 0,
@@ -18,38 +18,74 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 110,
+      "count": 43,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 61,
+      "count": 29,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 80,
-      "warnings": [],
-      "retryQueue": []
+      "count": 78,
+      "warnings": [
+        "Dotaz produkční: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dproduk%C4%8Dn%C3%AD: HTTP 503",
+        "Dotaz zajištění akcí: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dzaji%C5%A1t%C4%9Bn%C3%AD%20akc%C3%AD: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038958: The operation was aborted due to timeout",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027713: HTTP 503"
+      ],
+      "retryQueue": [
+        {
+          "code": "N006/26/V00038958",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038958",
+          "title": "Nákup videokonferenčního zařízení",
+          "summary": {
+            "kod": "N006/26/V00038958",
+            "nazev": "Nákup videokonferenčního zařízení",
+            "zadavatelNazev": "Krajské ředitelství policie Jihočeského kraje",
+            "podaniLhuta": "2026-12-03T07:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-19T10:10:47.341Z",
+          "lastAttemptAt": "2026-12-19T10:10:47.341Z",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "code": "N006/26/V00027713",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027713",
+          "title": "Audiovizuální technika - nákup",
+          "summary": {
+            "kod": "N006/26/V00027713",
+            "nazev": "Audiovizuální technika - nákup",
+            "zadavatelNazev": "Ministerstvo obrany",
+            "podaniLhuta": "2026-09-18T10:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-19T10:10:47.341Z",
+          "lastAttemptAt": "2026-12-19T10:10:47.341Z",
+          "error": "HTTP 503"
+        }
+      ]
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 531,
+      "count": 454,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
       "ok": true,
-      "count": 20,
+      "count": 19,
       "warnings": []
     },
     {
       "id": "proebiz",
       "ok": true,
-      "count": 18,
+      "count": 20,
       "warnings": []
     },
     {
@@ -151,7 +187,7 @@
       "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-09T18:03:45.408Z",
-      "lastSeenAt": "2026-12-18T10:39:38.196Z",
+      "lastSeenAt": "2026-12-19T10:10:47.341Z",
       "status": "open",
       "fingerprint": "a932f37322fd45f8d950",
       "relevance": {
@@ -168,7 +204,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 11
+        "deadlineDays": 10
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -263,7 +299,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 20
+        "deadlineDays": 19
       },
       "assessment": {
         "status": "needs-information",
@@ -325,7 +361,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 19
+        "deadlineDays": 18
       },
       "assessment": {
         "status": "needs-information",
@@ -436,7 +472,7 @@
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-18T10:39:38.196Z",
+      "lastSeenAt": "2026-12-19T10:10:47.341Z",
       "status": "open",
       "fingerprint": "46a6bcc330c438b319bf",
       "relevance": {
@@ -458,7 +494,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 34
+        "deadlineDays": 33
       },
       "assessment": {
         "status": "needs-information",
@@ -533,7 +569,7 @@
       "procedureType": "VEREJNA ZAKAZKA",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-18T10:39:38.196Z",
-      "lastSeenAt": "2026-12-18T10:39:38.196Z",
+      "lastSeenAt": "2026-12-19T10:10:47.341Z",
       "status": "open",
       "fingerprint": "a750fa73661baa08ca51",
       "relevance": {
@@ -550,7 +586,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 40
+        "deadlineDays": 39
       },
       "assessment": {
         "status": "needs-information",
@@ -597,7 +633,7 @@
       "procedureType": "services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-18T10:39:38.196Z",
+      "lastSeenAt": "2026-12-19T10:10:47.341Z",
       "status": "open",
       "fingerprint": "bf254e05fe09e3478c78",
       "relevance": {
@@ -724,7 +760,7 @@
       "procedureType": "Sluzby / Zavedení DNS",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-11-23T14:57:51.375Z",
-      "lastSeenAt": "2026-12-18T10:39:38.196Z",
+      "lastSeenAt": "2026-12-19T10:10:47.341Z",
       "status": "open",
       "fingerprint": "22b8a07c36e43ddbb321",
       "relevance": {
@@ -746,7 +782,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 3
+        "deadlineDays": 2
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -840,7 +876,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 19
+        "deadlineDays": 18
       },
       "assessment": {
         "status": "needs-information",
@@ -938,7 +974,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-18T10:39:38.196Z",
+      "lastSeenAt": "2026-12-19T10:10:47.341Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -955,7 +991,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 19
+        "deadlineDays": 18
       },
       "assessment": {
         "status": "needs-information",
@@ -1026,7 +1062,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 21
+        "deadlineDays": 20
       },
       "assessment": {
         "status": "needs-information",
@@ -1119,7 +1155,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-18T10:39:38.196Z",
+      "lastSeenAt": "2026-12-19T10:10:47.341Z",
       "status": "open",
       "fingerprint": "3fbe02810f9cf599cc99",
       "relevance": {
@@ -1136,7 +1172,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 24
+        "deadlineDays": 23
       },
       "assessment": {
         "status": "needs-information",
@@ -1213,7 +1249,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 25
+        "deadlineDays": 24
       },
       "assessment": {
         "status": "needs-information",
@@ -1234,24 +1270,29 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-18T10:39:38.196Z",
-    "status": "ok",
+    "updatedAt": "2026-12-19T10:10:47.341Z",
+    "status": "attention",
     "reviews": {
       "pending": 0,
       "retry": 0,
       "needs-review": 13,
       "reviewed": 3,
-      "expired": 22,
+      "expired": 20,
       "inactive": 6
     },
     "radar": {
-      "pending": 1,
-      "resolved": 16,
-      "rejected": 36,
-      "expired": 138,
+      "pending": 3,
+      "resolved": 14,
+      "rejected": 39,
+      "expired": 133,
       "needs-verification": 12
     },
-    "sources": [],
+    "sources": [
+      {
+        "id": "nen",
+        "error": "4 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+      }
+    ],
     "items": [],
     "history": []
   }
