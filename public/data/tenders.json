@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T12:01:35.341Z",
+  "generatedAt": "2026-12-22T11:50:15.497Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 11,
-    "newThisRun": 5,
+    "total": 12,
+    "newThisRun": 6,
     "strong": 2,
-    "closingSoon": 0,
+    "closingSoon": 1,
     "unresolvedOrigin": 0,
     "invalidRows": 0
   },
@@ -18,13 +18,13 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 91,
+      "count": 113,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 50,
+      "count": 64,
       "warnings": []
     },
     {
@@ -37,20 +37,19 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 462,
+      "count": 567,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed; fetch failed",
+      "ok": true,
+      "count": 18,
       "warnings": []
     },
     {
       "id": "proebiz",
       "ok": true,
-      "count": 19,
+      "count": 18,
       "warnings": []
     },
     {
@@ -171,7 +170,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 8
+        "deadlineDays": 7
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -266,7 +265,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 16
+        "deadlineDays": 15
       },
       "assessment": {
         "status": "needs-information",
@@ -328,7 +327,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 15
+        "deadlineDays": 14
       },
       "assessment": {
         "status": "needs-information",
@@ -506,6 +505,81 @@
       }
     },
     {
+      "id": "zakazky-gov:RVZ2600307787",
+      "source": "zakazky-gov",
+      "sourceId": "RVZ2600307787",
+      "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600307787",
+      "title": "Rámcová dohoda strategie a plánování",
+      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
+      "summary": "Předmětem plnění veřejné zakázky je zajištění strategického plánování, řízení a koordinace marketingové komunikace zadavatele, zejména tvorby komunikační strategie a ročních komunikačních plánů, kreativních konceptů kampaní, obsahu pro vlastní komunikační kanály, mediálního plánování, vztahů s médii (PR), krizové komunikace a správy komunit, včetně nastavení měření, optimalizace a vyhodnocení komunikace, a to v souladu s Obchodně-marketingovou strategií ZP MV ČR na období 2027–2030, na základě rámcové dohody o zajištění komunikační strategie, plánování a PR.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-12-22T08:55:53.990Z",
+      "deadline": "2027-01-26T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 31010000,
+        "currency": "CZK"
+      },
+      "valueSource": null,
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [
+        "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné."
+      ],
+      "cpv": [
+        "79342000",
+        "79341000",
+        "79341400",
+        "79416000",
+        "79416200"
+      ],
+      "procedureType": "VEREJNA ZAKAZKA",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-22T11:50:15.497Z",
+      "lastSeenAt": "2026-12-22T11:50:15.497Z",
+      "status": "open",
+      "fingerprint": "8a7184598f18ed9b3a55",
+      "relevance": {
+        "score": 65,
+        "level": "good",
+        "reasons": [
+          "V poptávaném plnění je PR & komunikace, Marketing & eventy."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "pr",
+            "label": "PR & komunikace",
+            "score": 65
+          },
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 65
+          }
+        ],
+        "deadlineDays": 35
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
       "id": "zakazky-gov:RVZ2600307231",
       "source": "zakazky-gov",
       "sourceId": "RVZ2600307231",
@@ -536,7 +610,7 @@
       "procedureType": "VEREJNA ZAKAZKA",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-18T10:39:38.196Z",
-      "lastSeenAt": "2026-12-21T12:01:35.341Z",
+      "lastSeenAt": "2026-12-22T11:50:15.497Z",
       "status": "open",
       "fingerprint": "a750fa73661baa08ca51",
       "relevance": {
@@ -553,7 +627,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 37
+        "deadlineDays": 36
       },
       "assessment": {
         "status": "needs-information",
@@ -600,7 +674,7 @@
       "procedureType": "services, services",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-21T12:01:35.341Z",
+      "lastSeenAt": "2026-12-22T11:50:15.497Z",
       "status": "open",
       "fingerprint": "bf254e05fe09e3478c78",
       "relevance": {
@@ -741,7 +815,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 16
+        "deadlineDays": 15
       },
       "assessment": {
         "status": "needs-information",
@@ -821,7 +895,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 16
+        "deadlineDays": 15
       },
       "assessment": {
         "status": "needs-information",
@@ -882,7 +956,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 18
+        "deadlineDays": 17
       },
       "assessment": {
         "status": "needs-information",
@@ -992,7 +1066,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 21
+        "deadlineDays": 20
       },
       "assessment": {
         "status": "needs-information",
@@ -1069,7 +1143,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 22
+        "deadlineDays": 21
       },
       "assessment": {
         "status": "needs-information",
@@ -1090,12 +1164,12 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-21T12:01:35.341Z",
+    "updatedAt": "2026-12-22T11:50:15.497Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
       "retry": 0,
-      "needs-review": 16,
+      "needs-review": 18,
       "reviewed": 0,
       "expired": 20,
       "inactive": 5
@@ -1103,9 +1177,9 @@
     "radar": {
       "pending": 2,
       "resolved": 12,
-      "rejected": 37,
-      "expired": 126,
-      "needs-verification": 12
+      "rejected": 33,
+      "expired": 132,
+      "needs-verification": 10
     },
     "sources": [
       {
@@ -1113,8 +1187,8 @@
         "error": "NEN: selhaly všechny vyhledávací dotazy."
       },
       {
-        "id": "ezak-watchlist",
-        "error": "fetch failed; fetch failed"
+        "id": "poptavej",
+        "error": "fetch failed"
       }
     ],
     "items": [],
