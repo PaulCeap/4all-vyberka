@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:50:15.497Z",
+  "generatedAt": "2026-12-23T11:39:53.435Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
     "historyDays": 45
   },
   "stats": {
-    "total": 12,
-    "newThisRun": 6,
-    "strong": 2,
+    "total": 13,
+    "newThisRun": 5,
+    "strong": 3,
     "closingSoon": 1,
     "unresolvedOrigin": 0,
     "invalidRows": 0
@@ -18,38 +18,43 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 113,
+      "count": 77,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 64,
+      "count": 43,
       "warnings": []
     },
     {
       "id": "nen",
-      "ok": false,
-      "count": 0,
-      "error": "NEN: selhaly všechny vyhledávací dotazy.",
-      "warnings": []
+      "ok": true,
+      "count": 80,
+      "warnings": [
+        "Dotaz komunikační strategie: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dkomunika%C4%8Dn%C3%AD%20strategie: HTTP 503",
+        "Dotaz public relations: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dpublic%20relations: HTTP 503",
+        "Dotaz PR služby: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3DPR%20slu%C5%BEby: HTTP 503",
+        "Dotaz marketingové služby: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dmarketingov%C3%A9%20slu%C5%BEby: HTTP 503"
+      ],
+      "retryQueue": []
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 567,
+      "count": 609,
       "warnings": []
     },
     {
       "id": "ezak-watchlist",
       "ok": true,
-      "count": 18,
+      "count": 19,
       "warnings": []
     },
     {
       "id": "proebiz",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "warnings": []
     },
     {
@@ -144,16 +149,14 @@
         "found": 2,
         "truncated": 0
       },
-      "reviewWarnings": [
-        "fetch failed"
-      ],
+      "reviewWarnings": [],
       "cpv": [
         "79340000"
       ],
       "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-09T18:03:45.408Z",
-      "lastSeenAt": "2026-12-20T10:15:19.732Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "open",
       "fingerprint": "a932f37322fd45f8d950",
       "relevance": {
@@ -170,7 +173,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 7
+        "deadlineDays": 6
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -265,7 +268,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 15
+        "deadlineDays": 14
       },
       "assessment": {
         "status": "needs-information",
@@ -276,6 +279,140 @@
           "Rozpočet není doložený.",
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "nen:N006/26/V00041121",
+      "source": "nen",
+      "sourceId": "N006/26/V00041121",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00041121",
+      "title": "Architektonické a grafické zpracování výstavy Síla slova",
+      "buyer": "Památník národního písemnictví",
+      "summary": "Veřejná zakázka na architekta s grafikem pro prostorové a výtvarné uchopení výstavního projektu Síla slova v Muzeu literatury. Tím vznikne kompletní podklad pro VZ na realizaci výstavy.",
+      "country": "CZ",
+      "region": "Hlavní město Praha",
+      "publishedAt": "2026-12-21T09:56:00.000Z",
+      "deadline": "2027-01-18T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 280000,
+        "currency": "CZK"
+      },
+      "valueSource": "https://nen.nipez.cz/file?id=4863374961",
+      "verifiedFacts": [
+        {
+          "text": "Kontaktní osoba Jméno, e-mail, tel. kontaktní osoby objednatele Předmět plnění Popis předmětu plnění relevantního vůči požadavkům zadavatele Datum dokončení datum Hodnota zakázky Doplňte Referenční zakázka č. 2 Doplňte Objednatel zakázky Název subjektu, pro který byla referenční zakázka realizována.",
+          "url": "https://nen.nipez.cz/file?id=4863375000",
+          "kind": "qualification"
+        },
+        {
+          "text": "Předmět veřejné zakázky Předmětem veřejné zakázky je ARCHITEKTONICKÉ A GRAFICKÉ ZPRACOVÁNÍ VÝSTAVY SÍLA SLOVA.",
+          "url": "https://nen.nipez.cz/file?id=4863374961",
+          "kind": "scope"
+        },
+        {
+          "text": "VÝZVA K PODÁNÍ NABÍDEK PRO VEŘEJNOU ZAKÁZKU ARCHITEKTONICKÉ A GRAFICKÉ ZPRACOVÁNÍ VÝSTAVY SÍLA SLOVA Zadavatel, Památník národního písemnictví, IČO: 000 23 311, se sídlem Pelléova 44/22, 160 00 Praha 6, zastoupený prof.",
+          "url": "https://nen.nipez.cz/file?id=4863374961",
+          "kind": "scope"
+        },
+        {
+          "text": "Doba a místo plnění veřejné zakázky Smlouva na plnění veřejné zakázky bude uzavřena na dobu dle termínů uvedených ve smlouvě – Příloha č. 1 této výzvy.",
+          "url": "https://nen.nipez.cz/file?id=4863374961",
+          "kind": "delivery"
+        },
+        {
+          "text": "Kvalifikaci účastník doloží za pomoci dokumentu – Příloha č. 2 – Technická kvalifikace Způsob zpracování nabídky a další podmínky Nabídky se podávají pouze v elektronické podobě prostřednictvím elektronického nástroje NEN, který je profilem zadavatele.",
+          "url": "https://nen.nipez.cz/file?id=4863374961",
+          "kind": "submission"
+        },
+        {
+          "text": "Hodnotící kritérium Základním hodnotícím kritériem pro zadání veřejné zakázky je nejnižší nabídková cena 30 % a kvalita návrhu 70 %.",
+          "url": "https://nen.nipez.cz/file?id=4863374961",
+          "kind": "evaluation"
+        },
+        {
+          "text": "Příloha č. 2 – Technická kvalifikace Referenční zakázka č. 1 Doplňte Objednatel zakázky Název subjektu, pro který byla referenční zakázka realizována.",
+          "url": "https://nen.nipez.cz/file?id=4863375000",
+          "kind": "qualification"
+        },
+        {
+          "text": "Zadavatel nepřipouští varianty nabídek.",
+          "url": "https://nen.nipez.cz/file?id=4863374961",
+          "kind": "condition"
+        }
+      ],
+      "factsReviewedAt": "2026-12-23T11:39:53.435Z",
+      "reviewComplete": false,
+      "reviewCoverage": {
+        "read": 4,
+        "selected": 6,
+        "found": 6,
+        "truncated": 0
+      },
+      "reviewWarnings": [
+        "Libreto k výstavě Síla slova.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.",
+        "pudorys_sila_slova2.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
+      ],
+      "cpv": [
+        "71220000"
+      ],
+      "procedureType": "Sluzby / Otevřená výzva",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-21T12:01:35.341Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "status": "open",
+      "fingerprint": "34b3bc4bd2473eeee871",
+      "relevance": {
+        "score": 80,
+        "level": "strong",
+        "reasons": [
+          "V poptávaném plnění je Tvorba obsahu."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "content",
+            "label": "Tvorba obsahu",
+            "score": 80
+          }
+        ],
+        "deadlineDays": 26
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [
+          {
+            "text": "Kontaktní osoba Jméno, e-mail, tel. kontaktní osoby objednatele Předmět plnění Popis předmětu plnění relevantního vůči požadavkům zadavatele Datum dokončení datum Hodnota zakázky Doplňte Referenční zakázka č. 2 Doplňte Objednatel zakázky Název subjektu, pro který byla referenční zakázka realizována.",
+            "url": "https://nen.nipez.cz/file?id=4863375000",
+            "kind": "qualification"
+          },
+          {
+            "text": "Kvalifikaci účastník doloží za pomoci dokumentu – Příloha č. 2 – Technická kvalifikace Způsob zpracování nabídky a další podmínky Nabídky se podávají pouze v elektronické podobě prostřednictvím elektronického nástroje NEN, který je profilem zadavatele.",
+            "url": "https://nen.nipez.cz/file?id=4863374961",
+            "kind": "submission"
+          },
+          {
+            "text": "Příloha č. 2 – Technická kvalifikace Referenční zakázka č. 1 Doplňte Objednatel zakázky Název subjektu, pro který byla referenční zakázka realizována.",
+            "url": "https://nen.nipez.cz/file?id=4863375000",
+            "kind": "qualification"
+          }
+        ],
+        "evaluation": [
+          {
+            "text": "Hodnotící kritérium Základním hodnotícím kritériem pro zadání veřejné zakázky je nejnižší nabídková cena 30 % a kvalita návrhu 70 %.",
+            "url": "https://nen.nipez.cz/file?id=4863374961",
+            "kind": "evaluation"
+          }
+        ],
+        "gaps": [
+          "Část příloh nebyla čitelná nebo byla zkrácená."
         ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
@@ -327,7 +464,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 14
+        "deadlineDays": 13
       },
       "assessment": {
         "status": "needs-information",
@@ -338,6 +475,121 @@
           "Rozpočet není doložený.",
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "nen:N006/26/V00038139",
+      "source": "nen",
+      "sourceId": "N006/26/V00038139",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139",
+      "title": "Produkce k zajištění preventivních zdravotních vyšetření",
+      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
+      "summary": "Předmětem plnění veřejné zakázky je realizace marketingových aktivit k zajištění preventivních zdravotních vyšetření. Podrobná specifikace předmětu plnění je uvedena v návrhu rámcové dohody (viz příloha č. IV ZD_Návrh smlouvy).",
+      "country": "CZ",
+      "region": "Česká republika",
+      "publishedAt": "2026-12-02T07:33:00.000Z",
+      "deadline": "2027-01-06T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 67580000,
+        "currency": "CZK"
+      },
+      "valueSource": "nen",
+      "verifiedFacts": [
+        {
+          "text": "H04 | Produkční | 7008 | 0 | hodina | Produkční zajištění akcí v přípravě a na místě akce, koordinace personálu, techniky a logistiky.",
+          "url": "https://nen.nipez.cz/file?id=4842398480",
+          "kind": "scope"
+        },
+        {
+          "text": "P147 | Dokumenty k ochraně osobních údajů pro akci | 10 | 0 | sada | Příprava informací pro návštěvníky o zpracování osobních údajů na akci (fotografování a natáčení, rezervace, dotazníky, zdravotní vyšetření), informačních cedulí a formulářů souhlasů podle vzorů a pokynů zadavatele jako správce; pro jednu akci nebo sérii akcí se stejnými podmínkami.",
+          "url": "https://nen.nipez.cz/file?id=4842398480",
+          "kind": "scope"
+        },
+        {
+          "text": "List „3a Košík tiskovin“ ukazuje modelový soubor typických tiskovin zadavatele za 36 měsíců, ze kterého se odvozují předpokládané počty na listu 3; slouží k informaci účastníka a nelze jej měnit.",
+          "url": "https://nen.nipez.cz/file?id=4842398480",
+          "kind": "delivery"
+        },
+        {
+          "text": "Kód | Položka | Předpokládaný počet za 36 měsíců | Jednotková cena (Kč bez DPH) | Cena za předpokládaný počet (Kč bez DPH) | Měrná jednotka | Specifikace položky – nutno dodržet Řízení a produkce H01 | Vedoucí realizačního týmu (account director) | 900 | 0 | hodina | Odpovědnost za plnění rámcové dohody, plánování a koordinace dílčích objednávek, komunikace se zadavatelem, kontrola kvality.",
+          "url": "https://nen.nipez.cz/file?id=4842398480",
+          "kind": "delivery"
+        },
+        {
+          "text": "Legenda zelená buňka = povinně vyplní účastník červené číslo na listu Souhrn nabídky = celková nabídková cena (hodnotí se) Příklad vyplnění: H02 Projektový manažer (account manager) | hodina | počet 3 600 | jednotková cena 950 | cena celkem se dopočítá: 3 420 000 Kč Souhrn nabídky – Produkce k zajištění preventivních zdravotních vyšetření Účastník (obchodní firma, IČO): | Doplní účastník Část | Kč bez DPH List 1 – Hodinové sazby (modelová varianta) | 0 List 2 – Jednotkové ceny produkce (modelová varianta) | 0 List 3 – Tiskoviny: skladebná cena (modelový košík) | 0 CELKOVÁ NABÍDKOVÁ CENA (hodnotí se v kritériu B) | 0 Kontrola vyplnění Nevyplněné zelené buňky (musí být 0) | 216 Nulové nebo záporné ceny (musí být 0) | 0 Stav | NEÚPLNÉ – doplňte Nabídka s nevyplněnou zelenou buňkou na listech „1 Hodinové sazby“, „2 Jednotkové ceny“ a „3 Tiskoviny“ nebo s nulovou či zápornou cenou nesplňuje zadávací podmínky zadavatele.",
+          "url": "https://nen.nipez.cz/file?id=4842398480",
+          "kind": "price"
+        },
+        {
+          "text": "• Hodinové sazby se účtují za skutečně odpracovaný čas po půlhodinách, bez minimálního rozsahu nasazení.",
+          "url": "https://nen.nipez.cz/file?id=4842398480",
+          "kind": "condition"
+        },
+        {
+          "text": "• Náklady na plnění třetích osob, která nelze ocenit jednotkovou cenou (pronájem prostor a pozemků, správní a jiné poplatky, parkovné a pronájem parkovacích stání (i pro tým zadavatele), očkovací látky, catering, účinkující, ubytování, poštovné, výlep plakátů na plakátovacích plochách, zdravotnický dozor akce, poplatky pořadatelům akcí třetích osob včetně partnerských a účastnických poplatků, pronájem reklamních ploch a prostor pro umístění propagačních prostředků), nejsou součástí nabídkové ceny; dodavatel je účtuje bez přirážky podle Návrhu smlouvy.",
+          "url": "https://nen.nipez.cz/file?id=4842398480",
+          "kind": "submission"
+        }
+      ],
+      "factsReviewedAt": "2026-12-23T11:39:53.435Z",
+      "reviewComplete": false,
+      "reviewCoverage": {
+        "read": 4,
+        "selected": 7,
+        "found": 10,
+        "truncated": 0
+      },
+      "reviewWarnings": [
+        "Vysvetleni_ZD_č. 1_Produkce k zajištění preventivních zdravotních vyšetření.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
+        "Priloha č. VII ZD_Modelove zadani_produkcni.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
+        "Priloha č. IV ZD_Navrh smlouvy.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
+      ],
+      "cpv": [
+        "79952000"
+      ],
+      "procedureType": "Sluzby / Otevřené řízení",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "status": "open",
+      "fingerprint": "02912075eef4d6738437",
+      "relevance": {
+        "score": 65,
+        "level": "good",
+        "reasons": [
+          "V poptávaném plnění je Tvorba obsahu, Marketing & eventy."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "content",
+            "label": "Tvorba obsahu",
+            "score": 65
+          },
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 65
+          }
+        ],
+        "deadlineDays": 14
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [],
+        "evaluation": [],
+        "gaps": [
+          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená.",
+          "Část příloh nebyla čitelná nebo byla zkrácená."
         ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
@@ -438,7 +690,7 @@
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-20T10:15:19.732Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "open",
       "fingerprint": "46a6bcc330c438b319bf",
       "relevance": {
@@ -460,7 +712,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 30
+        "deadlineDays": 29
       },
       "assessment": {
         "status": "needs-information",
@@ -505,41 +757,99 @@
       }
     },
     {
-      "id": "zakazky-gov:RVZ2600307787",
-      "source": "zakazky-gov",
-      "sourceId": "RVZ2600307787",
-      "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600307787",
+      "id": "nen:N006/26/V00038069",
+      "source": "nen",
+      "sourceId": "N006/26/V00038069",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069",
       "title": "Rámcová dohoda strategie a plánování",
       "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
-      "summary": "Předmětem plnění veřejné zakázky je zajištění strategického plánování, řízení a koordinace marketingové komunikace zadavatele, zejména tvorby komunikační strategie a ročních komunikačních plánů, kreativních konceptů kampaní, obsahu pro vlastní komunikační kanály, mediálního plánování, vztahů s médii (PR), krizové komunikace a správy komunit, včetně nastavení měření, optimalizace a vyhodnocení komunikace, a to v souladu s Obchodně-marketingovou strategií ZP MV ČR na období 2027–2030, na základě rámcové dohody o zajištění komunikační strategie, plánování a PR.",
+      "summary": "Předmětem plnění veřejné zakázky je zajištění strategického plánování, řízení a koordinace marketingové komunikace zadavatele, zejména tvorby komunikační strategie a ročních komunikačních plánů, kreativních konceptů kampaní, obsahu pro vlastní komunikační kanály, mediálního plánování, vztahů s médii (PR), krizové komunikace a správy komunit, včetně nastavení měření, optimalizace a vyhodnocení komunikace, a to v souladu s Obchodně-marketingovou strategií ZP MV ČR na období 2027–2030, na základě rámcové dohody o zajištění komunikační strategie, plánování a PR",
       "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-12-22T08:55:53.990Z",
+      "region": "Česká republika",
+      "publishedAt": "2026-12-22T08:54:00.000Z",
       "deadline": "2027-01-26T09:00:00.000Z",
       "deadlineTimeKnown": true,
       "value": {
         "amount": 31010000,
         "currency": "CZK"
       },
-      "valueSource": null,
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewCoverage": null,
+      "valueSource": "nen",
+      "verifiedFacts": [
+        {
+          "text": "Účel Předmětem plnění je zajištění strategického plánování, řízení a koordinace marketingové komunikace Objednatele (dále též „211“), tvorby komunikační strategie a kreativních konceptů kampaní, produkce reklamních prvků, obsahu pro vlastní komunikační kanály a správy komunit, mediální strategie a plánování, vztahů s médii (PR) a krizové komunikace, včetně nastavení měření, optimalizace a vyhodnocení komunikace.",
+          "url": "https://nen.nipez.cz/file?id=4864265104",
+          "kind": "scope"
+        },
+        {
+          "text": "Co není předmětem plnění produkce akcí a roadshow a tisk tiskovin a materiálů, včetně materiálů pro ordinace; nákup mediálního prostoru (včetně vysílacího času) a zpracování Nákupního mediálního plánu (booking); výzkum znalosti a vnímání značky, nezávislé vyhodnocení komunikace a monitoring médií; dodávka reklamních předmětů. 4.",
+          "url": "https://nen.nipez.cz/file?id=4864265104",
+          "kind": "scope"
+        },
+        {
+          "text": "Dodavatel se zavazuje dodržovat požadavky Objednatele na kybernetickou bezpečnost a ochranu informací uvedené v příloze č. 5. pojištění Dodavatel je po celou dobu trvání rámcové dohody povinen mít sjednáno pojištění odpovědnosti za škodu způsobenou třetí osobě při výkonu činnosti, která je předmětem plnění, s pojistným plněním nejméně 5 000 000 Kč.",
+          "url": "https://nen.nipez.cz/file?id=4864265104",
+          "kind": "delivery"
+        },
+        {
+          "text": "Objednatel si v souladu s § 100 ZZVZ vyhrazuje tyto změny závazku: rámcovou dohodu ukončit písemnou výpovědí s výpovědní dobou 3 měsíců, a to bez sankce a bez nároku Dodavatele na náhradu ušlého zisku, jestliže v důsledku změny právních předpisů, přeměny Objednatele, změny jeho právního postavení, názvu, loga nebo vizuální identity nebo snížení prostředků určených na propagaci a marketing ve zdravotně pojistném plánu Objednatele nebude plnění v dosavadním rozsahu potřebné nebo je nebude možné financovat; Dodavateli náleží úhrada plnění poskytnutého do dne účinnosti změny nebo ukončení a prokazatelně vynaložených nákladů, které již nelze bezplatně stornovat; rozšířit předmět plnění specifikovaný v příloze č. 1 o plnění obdobného charakteru, které nebylo možné při zahájení Zadávacího řízení předvídat nebo specifikovat (např. z důvodu nových zákonných povinností; nebo spuštění nových marketingových akcí na základě rozhodnutí správní rady / generálního ředitele Objednatele; nebo v případě přeměny Objednatele nebo změny jeho",
+          "url": "https://nen.nipez.cz/file?id=4864265104",
+          "kind": "delivery"
+        },
+        {
+          "text": "Zadavatel stanovuje tato kritéria hodnocení a jejich váhy: A – Kvalita nabídky 60 % A1 Porozumění strategii zadavatele a cílovým skupinám 10 % A2 Strategické a kreativní řešení modelového zadání 20 % A3 Mediální strategie, měření a optimalizace 10 % A4 PR a krizová komunikace 10 % A5 Osobní prezentace 10 % B – Cena a nákladová efektivnost 40 % B1.1 Cena za výkony agentury (hodinové sazby, list 1 přílohy č.",
+          "url": "https://nen.nipez.cz/file?id=4864265180",
+          "kind": "evaluation"
+        },
+        {
+          "text": "Seznam významných služeb ................................................................................ 9",
+          "url": "https://nen.nipez.cz/file?id=4864265180",
+          "kind": "qualification"
+        },
+        {
+          "text": "Prokázání splnění kvalifikace ............................................................................. 10",
+          "url": "https://nen.nipez.cz/file?id=4864265180",
+          "kind": "qualification"
+        },
+        {
+          "text": "Zadavatel uzná i významnou službu dle bodu a) toho odstavce, jejíž poskytování dosud nebylo dokončeno, pokud její celková sjednaná hodnota pro jednoho objednatele činí nejméně 3 mil.",
+          "url": "https://nen.nipez.cz/file?id=4864265180",
+          "kind": "price"
+        },
+        {
+          "text": "Licenci podle odst. 11.1 poskytuje Dodavatel uzavřením rámcové dohody i k řešení modelového zadání, které je součástí nabídky.",
+          "url": "https://nen.nipez.cz/file?id=4864265104",
+          "kind": "submission"
+        },
+        {
+          "text": "Předpokládaný rozsah plnění Údaje jsou pouze orientační a pro Objednatele nejsou závazné; Objednatel se nezavazuje odebrat plnění v tomto ani v jiném minimálním rozsahu (odst. 2.4).",
+          "url": "https://nen.nipez.cz/file?id=4864265104",
+          "kind": "condition"
+        },
+        {
+          "text": "Ekonomická výhodnost nabídek bude hodnocena podle nejlepšího poměru nabídkové ceny a kvality.",
+          "url": "https://nen.nipez.cz/file?id=4864265180",
+          "kind": "evaluation"
+        }
+      ],
+      "factsReviewedAt": "2026-12-23T11:39:53.435Z",
+      "reviewComplete": false,
+      "reviewCoverage": {
+        "read": 5,
+        "selected": 7,
+        "found": 10,
+        "truncated": 0
+      },
       "reviewWarnings": [
-        "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné."
+        "Příloha č. IX ZD_Kampaňový manuál 211.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
+        "Priloha_VIII_ZD_Prohlaseni_o_zachovani_mlcenlivosti.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
       ],
       "cpv": [
-        "79342000",
-        "79341000",
-        "79341400",
-        "79416000",
-        "79416200"
+        "79341000"
       ],
-      "procedureType": "VEREJNA ZAKAZKA",
+      "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-22T11:50:15.497Z",
-      "lastSeenAt": "2026-12-22T11:50:15.497Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "open",
       "fingerprint": "8a7184598f18ed9b3a55",
       "relevance": {
@@ -561,16 +871,47 @@
             "score": 65
           }
         ],
-        "deadlineDays": 35
+        "deadlineDays": 34
       },
       "assessment": {
         "status": "needs-information",
         "label": "Posouzeno s omezenými podklady",
-        "requirements": [],
-        "evaluation": [],
+        "requirements": [
+          {
+            "text": "Seznam významných služeb ................................................................................ 9",
+            "url": "https://nen.nipez.cz/file?id=4864265180",
+            "kind": "qualification"
+          },
+          {
+            "text": "Prokázání splnění kvalifikace ............................................................................. 10",
+            "url": "https://nen.nipez.cz/file?id=4864265180",
+            "kind": "qualification"
+          }
+        ],
+        "evaluation": [
+          {
+            "text": "Účel Předmětem plnění je zajištění strategického plánování, řízení a koordinace marketingové komunikace Objednatele (dále též „211“), tvorby komunikační strategie a kreativních konceptů kampaní, produkce reklamních prvků, obsahu pro vlastní komunikační kanály a správy komunit, mediální strategie a plánování, vztahů s médii (PR) a krizové komunikace, včetně nastavení měření, optimalizace a vyhodnocení komunikace.",
+            "url": "https://nen.nipez.cz/file?id=4864265104",
+            "kind": "scope"
+          },
+          {
+            "text": "Co není předmětem plnění produkce akcí a roadshow a tisk tiskovin a materiálů, včetně materiálů pro ordinace; nákup mediálního prostoru (včetně vysílacího času) a zpracování Nákupního mediálního plánu (booking); výzkum znalosti a vnímání značky, nezávislé vyhodnocení komunikace a monitoring médií; dodávka reklamních předmětů. 4.",
+            "url": "https://nen.nipez.cz/file?id=4864265104",
+            "kind": "scope"
+          },
+          {
+            "text": "Zadavatel stanovuje tato kritéria hodnocení a jejich váhy: A – Kvalita nabídky 60 % A1 Porozumění strategii zadavatele a cílovým skupinám 10 % A2 Strategické a kreativní řešení modelového zadání 20 % A3 Mediální strategie, měření a optimalizace 10 % A4 PR a krizová komunikace 10 % A5 Osobní prezentace 10 % B – Cena a nákladová efektivnost 40 % B1.1 Cena za výkony agentury (hodinové sazby, list 1 přílohy č.",
+            "url": "https://nen.nipez.cz/file?id=4864265180",
+            "kind": "evaluation"
+          },
+          {
+            "text": "Ekonomická výhodnost nabídek bude hodnocena podle nejlepšího poměru nabídkové ceny a kvality.",
+            "url": "https://nen.nipez.cz/file?id=4864265180",
+            "kind": "evaluation"
+          }
+        ],
         "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+          "Část příloh nebyla čitelná nebo byla zkrácená."
         ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
@@ -610,7 +951,7 @@
       "procedureType": "VEREJNA ZAKAZKA",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-18T10:39:38.196Z",
-      "lastSeenAt": "2026-12-22T11:50:15.497Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "open",
       "fingerprint": "a750fa73661baa08ca51",
       "relevance": {
@@ -627,7 +968,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 36
+        "deadlineDays": 35
       },
       "assessment": {
         "status": "needs-information",
@@ -717,133 +1058,6 @@
       }
     },
     {
-      "id": "nen:N006/26/V00038139",
-      "source": "nen",
-      "sourceId": "N006/26/V00038139",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139",
-      "title": "Produkce k zajištění preventivních zdravotních vyšetření",
-      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
-      "summary": "Předmětem plnění veřejné zakázky je realizace marketingových aktivit k zajištění preventivních zdravotních vyšetření. Podrobná specifikace předmětu plnění je uvedena v návrhu rámcové dohody (viz příloha č. IV ZD_Návrh smlouvy).",
-      "country": "CZ",
-      "region": "Česká republika",
-      "publishedAt": "2026-12-02T07:33:00.000Z",
-      "deadline": "2027-01-06T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 67580000,
-        "currency": "CZK"
-      },
-      "valueSource": "nen",
-      "verifiedFacts": [
-        {
-          "text": "Předmětem plnění není nákup mediálního prostoru (s výjimkou pronájmu ploch pro umístění propagačních prostředků podle odst. 2.6) ani dodávka reklamních předmětů.",
-          "url": "https://nen.nipez.cz/file?id=4842398485",
-          "kind": "scope"
-        },
-        {
-          "text": "Účel Předmětem plnění je realizace marketingových aktivit Objednatele (dále též „211“), zejména akcí pro veřejnost, pro zaměstnavatele a pro klienty 211 včetně preventivních zdravotních vyšetření, odborných konferencí a seminářů, a výroba tiskovin, označení, vybavení akcí a další produkce.",
-          "url": "https://nen.nipez.cz/file?id=4842398485",
-          "kind": "scope"
-        },
-        {
-          "text": "Dodavatel se zavazuje dodržovat požadavky Objednatele na kybernetickou bezpečnost a ochranu informací uvedené v příloze č. 5 rámcové dohody. pojištění Dodavatel je po celou dobu trvání rámcové dohody povinen mít sjednáno pojištění odpovědnosti za škodu způsobenou třetí osobě při výkonu činnosti, která je předmětem plnění, včetně akcí pro veřejnost, s pojistným plněním nejméně 10 000 000 Kč.",
-          "url": "https://nen.nipez.cz/file?id=4842398485",
-          "kind": "delivery"
-        },
-        {
-          "text": "Objednatel si v souladu s § 100 vyhrazuje tyto změny závazku: rámcovou dohodu ukončit písemnou výpovědí s výpovědní dobou 3 měsíců, a to bez sankce a bez nároku Dodavatele na náhradu ušlého zisku, jestliže v důsledku změny právních předpisů, přeměny Objednatele, změny jeho právního postavení, názvu, loga nebo vizuální identity nebo snížení prostředků určených na propagaci a marketing ve zdravotně pojistném plánu Objednatele nebude plnění v dosavadním rozsahu potřebné nebo je nebude možné financovat; Dodavateli náleží úhrada plnění poskytnutého do dne účinnosti změny nebo ukončení a prokazatelně vynaložených nákladů, které již nelze bezplatně stornovat; rozšířit předmět plnění specifikovaný v příloze č. 1 o plnění obdobného charakteru, které nebylo možné při zahájení Zadávacího řízení předvídat nebo specifikovat (např. z důvodu nových zákonných povinností; nebo spuštění nových marketingových akcí na základě rozhodnutí správní rady / generálního ředitele Objednatele; nebo v případě přeměny Objednatele nebo změny jeho právní",
-          "url": "https://nen.nipez.cz/file?id=4842398485",
-          "kind": "delivery"
-        },
-        {
-          "text": "Placenou podporu návštěvnosti v médiích v rozsahu přibližně 300 000 Kč bez DPH na sérii zajistí zadavatel prostřednictvím svého mediálního dodavatele; není součástí rozpočtu série.",
-          "url": "https://nen.nipez.cz/file?id=4843596885",
-          "kind": "price"
-        },
-        {
-          "text": "Objednatel je oprávněn odmítnout navrženou změnu složení realizačního týmu v případě, že nebudou splněny požadované kvalifikační předpoklady dle Přílohy č. 3 této rámcové dohody.",
-          "url": "https://nen.nipez.cz/file?id=4842398485",
-          "kind": "qualification"
-        },
-        {
-          "text": "Poddodavatele, jehož prostřednictvím Dodavatel prokázal kvalifikaci a kterého uvádí příloha č. 4, může Dodavatel nahradit pouze s předchozím písemným souhlasem Objednatele, a to poddodavatelem s alespoň rovnocennou kvalifikací.",
-          "url": "https://nen.nipez.cz/file?id=4842398485",
-          "kind": "qualification"
-        },
-        {
-          "text": "Licenci podle odst. 11.1 poskytuje Dodavatel uzavřením rámcové dohody i k řešení modelového zadání, které je součástí nabídky.",
-          "url": "https://nen.nipez.cz/file?id=4842398485",
-          "kind": "submission"
-        },
-        {
-          "text": "Předpokládaný rozsah plnění Údaj je pouze orientační a pro Objednatele není závazný; Objednatel se nezavazuje odebrat plnění v tomto ani v jiném minimálním rozsahu (odst. 2.4).",
-          "url": "https://nen.nipez.cz/file?id=4842398485",
-          "kind": "condition"
-        }
-      ],
-      "factsReviewedAt": "2026-12-03T20:39:10.895Z",
-      "reviewComplete": true,
-      "reviewCoverage": {
-        "read": 7,
-        "selected": 7,
-        "found": 10,
-        "truncated": 0
-      },
-      "reviewWarnings": [
-        "fetch failed"
-      ],
-      "cpv": [
-        "79952000"
-      ],
-      "procedureType": "Sluzby / Otevřené řízení",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-20T10:15:19.732Z",
-      "status": "open",
-      "fingerprint": "02912075eef4d6738437",
-      "relevance": {
-        "score": 55,
-        "level": "good",
-        "reasons": [
-          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 55
-          }
-        ],
-        "deadlineDays": 15
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [
-          {
-            "text": "Objednatel je oprávněn odmítnout navrženou změnu složení realizačního týmu v případě, že nebudou splněny požadované kvalifikační předpoklady dle Přílohy č. 3 této rámcové dohody.",
-            "url": "https://nen.nipez.cz/file?id=4842398485",
-            "kind": "qualification"
-          },
-          {
-            "text": "Poddodavatele, jehož prostřednictvím Dodavatel prokázal kvalifikaci a kterého uvádí příloha č. 4, může Dodavatel nahradit pouze s předchozím písemným souhlasem Objednatele, a to poddodavatelem s alespoň rovnocennou kvalifikací.",
-            "url": "https://nen.nipez.cz/file?id=4842398485",
-            "kind": "qualification"
-          }
-        ],
-        "evaluation": [],
-        "gaps": [
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
       "id": "ted:840616-2026",
       "source": "ted",
       "sourceId": "840616-2026",
@@ -895,7 +1109,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 15
+        "deadlineDays": 14
       },
       "assessment": {
         "status": "needs-information",
@@ -956,7 +1170,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 17
+        "deadlineDays": 16
       },
       "assessment": {
         "status": "needs-information",
@@ -992,7 +1206,7 @@
         "amount": 12500000,
         "currency": "CZK"
       },
-      "valueSource": "nen",
+      "valueSource": null,
       "verifiedFacts": [
         {
           "text": "Dotaz č. 1 – Nesoulad v termínu plnění smlouvy V čl. 1.1 návrhu smlouvy je uvedeno, že předmětem plnění je zajištění mediálního prostoru pro reklamní kampaň VoZP ČR pro období srpen–září 2026.",
@@ -1049,7 +1263,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-20T10:15:19.732Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "open",
       "fingerprint": "3fbe02810f9cf599cc99",
       "relevance": {
@@ -1066,7 +1280,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 20
+        "deadlineDays": 19
       },
       "assessment": {
         "status": "needs-information",
@@ -1143,7 +1357,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 21
+        "deadlineDays": 20
       },
       "assessment": {
         "status": "needs-information",
@@ -1164,27 +1378,27 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-22T11:50:15.497Z",
+    "updatedAt": "2026-12-23T11:39:53.435Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
-      "retry": 0,
-      "needs-review": 18,
-      "reviewed": 0,
-      "expired": 20,
-      "inactive": 5
+      "retry": 3,
+      "needs-review": 14,
+      "reviewed": 1,
+      "expired": 18,
+      "inactive": 8
     },
     "radar": {
       "pending": 2,
       "resolved": 12,
-      "rejected": 33,
+      "rejected": 32,
       "expired": 132,
       "needs-verification": 10
     },
     "sources": [
       {
         "id": "nen",
-        "error": "NEN: selhaly všechny vyhledávací dotazy."
+        "error": "4 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
       },
       {
         "id": "poptavej",

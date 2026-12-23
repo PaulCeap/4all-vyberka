@@ -1,39 +1,18 @@
 {
-  "updatedAt": "2026-12-22T11:50:15.497Z",
+  "updatedAt": "2026-12-23T11:39:53.435Z",
   "counts": {
     "pending": 0,
-    "retry": 0,
-    "needs-review": 18,
-    "reviewed": 0,
-    "expired": 20,
-    "inactive": 5
+    "retry": 3,
+    "needs-review": 14,
+    "reviewed": 1,
+    "expired": 18,
+    "inactive": 8
   },
   "reviewedCount": 0,
-  "pendingCount": 0,
-  "attentionCount": 18,
-  "failedCount": 9,
-  "sourceErrors": [
-    {
-      "id": "nen:N006/26/V00040051",
-      "title": "Zajištění nákupu mediálního prostoru v nosičích reklamy Out Of Home pro marketingové kampaně RBP, zdravotní pojišťovny na roky 2027 až 2029",
-      "error": "fetch failed"
-    },
-    {
-      "id": "nen:N006/26/V00039019",
-      "title": "Plánování, nákup a realizace reklamních kampaní v mediálním prostoru 2027 - 2033",
-      "error": "fetch failed"
-    },
-    {
-      "id": "nen:N006/26/V00038139",
-      "title": "Produkce k zajištění preventivních zdravotních vyšetření",
-      "error": "fetch failed"
-    },
-    {
-      "id": "nen:N006/26/V00039332",
-      "title": "Zajištění mediálního prostoru pro marketingovou kampaň VoZP ČR, jaro 2027",
-      "error": "fetch failed"
-    }
-  ],
+  "pendingCount": 3,
+  "attentionCount": 14,
+  "failedCount": 10,
+  "sourceErrors": [],
   "tenders": [
     {
       "id": "official-profile:P26V00000072",
@@ -187,7 +166,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-12-03T09:00:00.000Z"
     },
     {
@@ -289,7 +268,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "ted:742978-2026",
@@ -342,7 +321,7 @@
       "firstQueuedAt": "2026-10-27T09:54:11.118Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -384,7 +363,7 @@
       "firstQueuedAt": "2026-10-28T10:40:53.265Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-11-26T09:00:00.000Z"
     },
     {
@@ -426,7 +405,7 @@
       "firstQueuedAt": "2026-10-28T10:40:53.265Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-11-26T09:00:00.000Z"
     },
     {
@@ -481,7 +460,7 @@
       "firstQueuedAt": "2026-11-03T12:04:45.535Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -538,7 +517,7 @@
       "firstQueuedAt": "2026-11-06T12:15:04.866Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -633,7 +612,7 @@
       "firstQueuedAt": "2026-11-07T11:11:24.717Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-11-30T09:00:00.000Z"
     },
     {
@@ -675,7 +654,7 @@
       "firstQueuedAt": "2026-11-07T11:11:24.717Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -721,7 +700,7 @@
       "firstQueuedAt": "2026-11-10T12:48:31.920Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600298722",
@@ -762,50 +741,8 @@
       "firstQueuedAt": "2026-11-11T11:58:07.364Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-11-30T10:00:00.000Z"
-    },
-    {
-      "id": "zakazky-gov:RVZ2600298542",
-      "source": "zakazky-gov",
-      "sourceId": "RVZ2600298542",
-      "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600298542",
-      "title": "Technologická agentura ČR",
-      "buyer": "Technologická agentura ČR",
-      "summary": "Předmětem plnění veřejné zakázky malého rozsahu je komplexní příprava a realizace již tradiční akce s názvem „Ceny TA ČR 2027” (dále jen „akce”) pro Technologickou agenturu ČR (dále jen ,,TA ČR”) viz https://tacr.gov.cz/o-nas/, konané 29. 4. 2027, spočívající v zajištění galavečera předávání cen TA ČR v prostorách historické budovy Národního muzea, Václavské náměstí 1700/68, 110 00 Praha 1 (dále jen „NM“). Jako téma letošního ročníku bylo zvoleno Architekti neznáma: Výzkum za hranicí jistoty. Kompletní představa o návrhu je uvedena v příloze č. 6 této Výzvy o zajištění akce „Ceny TA ČR 2027” - Program akce „Ceny TA ČR 2027” a vize celé akce. Plnění spočívá v návrhu komplexního provedení akce včetně jejího technického zajištění. SLAVNOSTNÍ GALAVEČER 29. 4. 2027 S PŘEDÁNÍM OCENĚNÍ vybraným řešitelům projektů podpořených TA ČR za mimořádné výsledky aplikovaného výzkumu a inovací, včetně technického zajištění průběhu akce, propagace partnerů akce (upřesnění dodá zadavatel v průběhu příprav), a to jak před provedením samotné akce, tak v jejím průběhu, a všech souvisejících opatření spojených s jejím pořádáním (např. tvorba scénáře akce, režie programu, kreativní návrh a řešení konceptu celého dne, sestavení a zajištění kulturního programu, dodání a obsluha techniky, dodání gastronomických služeb apod.). Při realizaci akce je základní podmínkou dodržení slavnostního charakteru předávání věcných ocenění za mimořádné výsledky aplikovaného výzkumu a inovací jednotlivým vybraným fyzickým osobám, tj. činnost vedoucí k úspěšnému naplnění cíle provozní potřeby zadavatele, dále aktivní spolupráce se zadavatelem a podle pokynů zadavatele organizační spolupráce s dalšími externími subjekty akce. Součástí realizace je audiovizuální výroba, a to včetně autorského konceptu, dramaturgie a režijního vedení. Dodávka nezahrnuje pouze technický střih, ale vyžaduje plnohodnotné režijní a dramaturgické zpracování (příprava scénáře, vedení protagonistů na place v případě natáčení spotů o projektech, kreativní vyprávění příběhu a dynamická postprodukce). Audiovizuální tvorba pro konání galavečera se skládá z: vytvoření video spotů, které budou představovat vítězné projekty. Jedná se o 4 video spoty, vše bude v českém jazyce s anglickými titulky, pořízení profesionálního dokumentačního videozáznamu z akce se zaměřením na téma akce a přítomné osobnosti, s ozvučením, titulky v angličtině a slovním doprovodem, vyhotovení profesionálního videa o TA ČR (\"otvírák\" večera). Spoty a sestřih z předchozího ročníku jsou k dispozici na tomto odkazu: https://youtu.be/iSVxTBRinxA?si=iNVUgUiVLnrZa1iC Součástí realizace je také systém online registrace a evidence hostů, online program galavečera a systém na hlasování o absolutním vítězi spočívající ve vybudování a nasazení funkčního hlasovacího systému pro potřeby hlasování o absolutním vítězi Cen TA ČR na předem připravenou stránku na webu TA ČR. Je potřeba, aby dodavatel respektoval technické požadavky zadavatele zejména na zabezpečení apod. Dodavatel služby bude kontaktovat správce webu TA ČR a zajistí vybudování a nasazení funkčního hlasovacího systému. Dodavateli nebude umožněno, aby mohl samostatně spravovat obsah webu TA ČR, jedná se pouze o jednorázový úkon spojený s případnými úpravami. Registrace a evidence hostů by měla být navržena tak, aby hosteskám při odbavování hostů na místě ušetřila práci a dovolila hladký průběh začátku akce. V případě, že dojde ke vzniku okolností vyšší moci, které Organizátor nemohl ovlivnit ani jim předejít a které znemožní, ztíží nebo zásadním způsobem ovlivní možnost konat akci v dohodnutém rozsahu nebo způsobem, jsou Smluvní strany povinny se bez zbytečného odkladu dohodnout na odpovídající úpravě rozsahu plnění, termínu konání akce nebo jiném vhodném řešení. Pokud nebude možné akci uskutečnit ani v náhradním režimu, může Zadavatel od Smlouvy odstoupit bez jakýchkoliv sankcí, přičemž Organizátor má v takovém případě nárok pouze na náhradu prokazatelně a účelně vynaložených nákladů, které byly schváleny Zadavatelem. Aktuálně je zvažováno následující náhradní řešení programu: virtuální pořad v podobném formátu jako v minulosti, kdy došlo k této situaci, s velmi originální invencí (odkaz na pořad ZDE). Premiéra vysílání bude připadat na stejný termín konání 29. 4. 2027 Rámcový program galavečera: 18:30 – 19:00 příchod hostů do NM před zahájením večerního programu a vítání hostů, podání drobného uvítacího občerstvení 19:00 – 21:00 v sále NM průběh programu – přivítání hostů – projevy, jednotlivé slavnostní předávání cen, prezentace oceněných, v průběhu celého večera zakomponovaný kulturní program vedený moderátorem 21:00 – 24:00 večerní občerstvení formou rautu pro účastníky slavnostního večera v prostorách NM a) Předmět plnění – uveden v čl. I návrhu smlouvy o zajištění akce “Ceny TA ČR 2027” (dále jen „Příloha č. 3 - Smlouva o zajištění akce Ceny TA ČR 2027“) b) Předpokládaný harmonogram plnění 11/2026–01/2027 – přípravné technické práce, precizování programu a scénáře, natáčení spotů o vítězných projektech 02–03 /2027 – prezentace akce, scénář a harmonogram akce, pozvánky hostům 04/2027 – detailní příprava, komunikace s oceněnými a hosty akce, organizace a realizace akce, PR aktivity 04–06/2027 – partnerské plnění, vrácení rollupů, vyúčtování c) Propagace a tiskoviny R...",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-11-10T14:43:30.982Z",
-      "deadline": "2026-11-23T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": null,
-      "valueSource": null,
-      "documentsUrl": null,
-      "documents": [],
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [],
-      "procedureType": "VEREJNA ZAKAZKA",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-11T11:58:07.364Z",
-      "lastSeenAt": "2026-11-11T11:58:07.364Z",
-      "status": "expired",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "verified",
-      "originConfidence": 0,
-      "candidateProfileUrls": [],
-      "fingerprint": "18c3f1e0b5bad8737aef",
-      "signature": "1a66bfb19488ef9baae38affeb7afd3a00891afb1836ee22df8ad70f2c8239cf",
-      "error": "Lhůta již uplynula.",
-      "attempts": 0,
-      "firstQueuedAt": "2026-11-11T11:58:07.364Z",
-      "lastAttemptAt": null,
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
-      "archivedAt": "2026-11-23T09:00:00.000Z"
     },
     {
       "id": "tenderarena:P26V00350436",
@@ -846,66 +783,8 @@
       "firstQueuedAt": "2026-11-11T11:58:07.364Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-11-30T10:00:00.000Z"
-    },
-    {
-      "id": "nen:N006/26/V00037104",
-      "source": "nen",
-      "sourceId": "N006/26/V00037104",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037104",
-      "title": "Radiometrické datování metodou U-Pb",
-      "buyer": "Česká geologická služba",
-      "summary": "Předmětem veřejné zakázky je průběžné poskytování odborných laboratorních služeb spočívajících v U-Pb radiometrickém datování metodou laserové ablace monazitu, xenotimu, titanitu, apatitu, rutilu a zirkonu. Plnění zahrnuje přípravu vzorků, bodové izotopové analýzy v texturně definovaných částech měřených krystalů, statistické a grafické zpracování dat a textovou i grafickou prezentaci výsledků. Jednotlivé analýzy budou zadávány podle aktuálních odborných potřeb Zadavatele formou dílčích výzev, zpravidla e-mailem. Rozsah a termín dílčího plnění si pověření pracovníci smluvních stran operativně dohodnou.",
-      "country": "CZ",
-      "region": "Hlavní město Praha",
-      "publishedAt": "2026-11-11T15:32:00.000Z",
-      "deadline": "2026-11-23T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 2000000,
-        "currency": "CZK"
-      },
-      "valueSource": "nen",
-      "documentsUrl": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037104/zadavaci-dokumentace",
-      "documents": [
-        {
-          "name": "Příloha č. 1 - Návrh smlouvy.docx",
-          "type": "Výzva k podání nabídky včetně zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4821277472"
-        },
-        {
-          "name": "Zadávací dokumentace 3231.pdf",
-          "type": "Výzva k podání nabídky včetně zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4821277482"
-        }
-      ],
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "71900000"
-      ],
-      "procedureType": "Sluzby / Otevřená výzva",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-12T12:57:06.623Z",
-      "lastSeenAt": "2026-11-12T12:57:06.623Z",
-      "status": "expired",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "verified",
-      "originConfidence": 0,
-      "candidateProfileUrls": [],
-      "fingerprint": "73ad9cab44b564725f2f",
-      "signature": "f605562efe32e257b999b994062320acaa5c7a9beca52e9fe419f688ad491003",
-      "error": "Lhůta již uplynula.",
-      "attempts": 0,
-      "firstQueuedAt": "2026-11-12T12:57:06.623Z",
-      "lastAttemptAt": null,
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
-      "archivedAt": "2026-11-23T09:00:00.000Z"
     },
     {
       "id": "nen:N006/26/V00036742",
@@ -953,7 +832,7 @@
       "firstQueuedAt": "2026-11-19T13:33:00.018Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "ted:807233-2026",
@@ -1004,7 +883,7 @@
       "firstQueuedAt": "2026-11-19T13:33:00.018Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-11-27T14:00:38.286Z"
     },
     {
@@ -1094,7 +973,7 @@
       "firstQueuedAt": "2026-11-23T14:57:51.375Z",
       "lastAttemptAt": "2026-12-17T11:05:44.728Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "nen:N006/26/V00038439",
@@ -1144,7 +1023,7 @@
       "firstQueuedAt": "2026-11-24T14:59:57.100Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600301861",
@@ -1187,7 +1066,7 @@
       "firstQueuedAt": "2026-11-25T14:38:40.534Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "tenderarena:P26V00351440",
@@ -1228,7 +1107,7 @@
       "firstQueuedAt": "2026-11-25T14:38:40.534Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-11-25T14:38:40.534Z"
     },
     {
@@ -1305,7 +1184,7 @@
       "firstQueuedAt": "2026-11-26T14:02:01.324Z",
       "lastAttemptAt": "2026-12-03T20:39:10.895Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600302572",
@@ -1350,7 +1229,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "tenderarena:P26V00351640",
@@ -1391,7 +1270,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-11-27T14:00:38.286Z"
     },
     {
@@ -1450,7 +1329,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": "2026-12-02T22:41:09.378Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -1470,7 +1349,7 @@
         "amount": 67580000,
         "currency": "CZK"
       },
-      "valueSource": "nen",
+      "valueSource": null,
       "documentsUrl": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139/zadavaci-dokumentace",
       "documents": [
         {
@@ -1482,6 +1361,11 @@
           "name": "Oznámení o změně zadávací dokumentace č.1.pdf",
           "type": "Vysvětlení zadávací dokumentace",
           "url": "https://nen.nipez.cz/file?id=4843600021"
+        },
+        {
+          "name": "Vysvetleni_ZD_č. 1_Produkce k zajištění preventivních zdravotních vyšetření.pdf",
+          "type": "Vysvětlení zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864541847"
         },
         {
           "name": "Priloha č. IV ZD_Navrh smlouvy.docx",
@@ -1517,47 +1401,35 @@
           "name": "Příloha č II ZD_Čestné prohlášení ke způsobilosti a kvalifikaci.docx",
           "type": "Zadávací dokumentace",
           "url": "https://nen.nipez.cz/file?id=4842398423"
-        },
-        {
-          "name": "Příloha č. III ZD_Prokázání technické kvalifikace.docx",
-          "type": "Zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4842398433"
         }
       ],
       "verifiedFacts": [],
       "factsReviewedAt": null,
       "reviewComplete": true,
-      "reviewCoverage": {
-        "read": 7,
-        "selected": 7,
-        "found": 10,
-        "truncated": 0
-      },
-      "reviewWarnings": [
-        "fetch failed"
-      ],
+      "reviewCoverage": null,
+      "reviewWarnings": [],
       "cpv": [
         "79952000"
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-20T10:15:19.732Z",
-      "status": "needs-review",
+      "firstSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "status": "retry",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
-      "originConfidence": 0,
+      "originConfidence": null,
       "candidateProfileUrls": [],
       "fingerprint": "02912075eef4d6738437",
-      "signature": "537ec7dd93e4989e1fe0668f15c7aa2915fb101e9c90b7037e38a1b345754e84",
-      "error": "fetch failed",
-      "attempts": 4,
+      "signature": "4bd2c39529b30e2907f90c6a68b3314b4ca1000be2cc2c25c916c9f43f2c2e30",
+      "error": "Vysvetleni_ZD_č. 1_Produkce k zajištění preventivních zdravotních vyšetření.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).; Priloha č. VII ZD_Modelove zadani_produkcni.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).; Priloha č. IV ZD_Navrh smlouvy.docx: Zdroj místo dokumentu vrátil webovou str",
+      "attempts": 1,
       "archivedAt": null,
       "firstQueuedAt": "2026-12-02T22:41:09.378Z",
-      "lastAttemptAt": "2026-12-22T11:50:15.497Z",
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "lastAttemptAt": "2026-12-23T11:39:53.435Z",
+      "nextAttemptAt": "2026-12-23T13:39:53.435Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "ted:840616-2026",
@@ -1619,7 +1491,7 @@
       "firstQueuedAt": "2026-12-03T04:00:38.112Z",
       "lastAttemptAt": "2026-12-11T21:05:28.236Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "nen:N006/26/V00039332",
@@ -1638,7 +1510,7 @@
         "amount": 12500000,
         "currency": "CZK"
       },
-      "valueSource": "nen",
+      "valueSource": null,
       "documentsUrl": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00039332/zadavaci-dokumentace",
       "documents": [
         {
@@ -1674,30 +1546,21 @@
       ],
       "verifiedFacts": [],
       "factsReviewedAt": null,
-      "reviewComplete": false,
-      "reviewCoverage": {
-        "read": 2,
-        "selected": 5,
-        "found": 6,
-        "truncated": 0
-      },
-      "reviewWarnings": [
-        "ZD.pdf: Dokument nemá dost strojově čitelného textu.",
-        "Příloha č. 2 ZD Závazný vzor návrhu Smlouvy o realizaci zakázky vč. Přílohy č. 1_verze 2.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.",
-        "Příloha č. 2 ZD – Závazný vzor návrhu Smlouvy o realizaci zakázky vč. Přílohy č. 1.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst."
-      ],
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [],
       "cpv": [
         "79340000"
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-20T10:15:19.732Z",
+      "firstSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
-      "originConfidence": 0,
+      "originConfidence": null,
       "candidateProfileUrls": [],
       "fingerprint": "3fbe02810f9cf599cc99",
       "signature": "775ff4558c1eebbdac76aa08cfb00bb6f6f4f63d0bb3b3c1caa9d4f50ab293ac",
@@ -1707,7 +1570,7 @@
       "firstQueuedAt": "2026-12-03T20:39:10.895Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "ted:768375-2026",
@@ -1766,7 +1629,7 @@
       "firstQueuedAt": "2026-12-05T13:30:31.781Z",
       "lastAttemptAt": "2026-12-05T13:30:31.781Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600304645",
@@ -1809,7 +1672,7 @@
       "firstQueuedAt": "2026-12-07T15:46:19.318Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600305043",
@@ -1854,7 +1717,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "nen:N006/26/V00039897",
@@ -1933,7 +1796,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600304843",
@@ -1978,7 +1841,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "nen:N006/26/V00040051",
@@ -2014,37 +1877,30 @@
       "verifiedFacts": [],
       "factsReviewedAt": null,
       "reviewComplete": true,
-      "reviewCoverage": {
-        "read": 1,
-        "selected": 1,
-        "found": 2,
-        "truncated": 0
-      },
-      "reviewWarnings": [
-        "fetch failed"
-      ],
+      "reviewCoverage": null,
+      "reviewWarnings": [],
       "cpv": [
         "79340000"
       ],
       "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-09T18:03:45.408Z",
-      "lastSeenAt": "2026-12-20T10:15:19.732Z",
-      "status": "needs-review",
+      "firstSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "status": "reviewed",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
-      "originConfidence": 0,
+      "originConfidence": null,
       "candidateProfileUrls": [],
       "fingerprint": "a932f37322fd45f8d950",
       "signature": "3e4c5b2d89753081ed98d0e6f6b4b201901476e8f2e679b022ccb997c5489cef",
-      "error": "fetch failed",
+      "error": null,
       "attempts": 5,
       "archivedAt": null,
       "firstQueuedAt": "2026-12-09T18:03:45.408Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "nen:N006/26/V00039019",
@@ -2084,28 +1940,21 @@
       ],
       "verifiedFacts": [],
       "factsReviewedAt": null,
-      "reviewComplete": false,
-      "reviewCoverage": {
-        "read": 2,
-        "selected": 2,
-        "found": 3,
-        "truncated": 1
-      },
-      "reviewWarnings": [
-        "ZD_Mediální agentura 2027 - 2033.zip: přečtena jen část textu kvůli délce."
-      ],
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [],
       "cpv": [
         "79341000"
       ],
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-20T10:15:19.732Z",
+      "firstSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "needs-review",
-      "discoverySource": "poptavky",
-      "discoveryUrl": "https://www.poptavky.cz/poptavka/2195099-planovani-nakup-a-realizace-reklamnich-kampani-v-medialnim-prostoru-2027-2033",
-      "originStatus": "resolved",
-      "originConfidence": 95,
+      "discoverySource": null,
+      "discoveryUrl": null,
+      "originStatus": "verified",
+      "originConfidence": null,
       "candidateProfileUrls": [],
       "fingerprint": "46a6bcc330c438b319bf",
       "signature": "59d4a4f62ddeceff897b97de8bb09be3e061776cb5a544b311633f99b780a161",
@@ -2115,7 +1964,7 @@
       "firstQueuedAt": "2026-12-14T21:13:15.416Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "ted:864731-2026",
@@ -2144,19 +1993,21 @@
       "factsReviewedAt": null,
       "reviewComplete": true,
       "reviewCoverage": null,
-      "reviewWarnings": [],
+      "reviewWarnings": [
+        "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy."
+      ],
       "cpv": [
         "79341000"
       ],
       "procedureType": "services, services",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-22T11:50:15.497Z",
+      "firstSeenAt": "2026-12-14T21:13:15.416Z",
       "lastSeenAt": "2026-12-22T11:50:15.497Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
-      "originConfidence": null,
+      "originConfidence": 0,
       "candidateProfileUrls": [
         "https://nen.nipez.cz/profil/CEZ"
       ],
@@ -2168,7 +2019,7 @@
       "firstQueuedAt": "2026-12-14T21:13:15.416Z",
       "lastAttemptAt": "2026-12-14T21:13:15.416Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600306471",
@@ -2213,7 +2064,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600306342",
@@ -2258,7 +2109,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "mediaguru:https://www.mediaguru.cz/unilever-chysta-v-roce-2027-globalni-tendr-na-medialni-agentury",
@@ -2285,8 +2136,8 @@
       "cpv": [],
       "procedureType": "Komerční výběrové řízení — mediální signál",
       "opportunityType": "market-signal",
-      "firstSeenAt": "2026-12-22T11:50:15.497Z",
-      "lastSeenAt": "2026-12-22T11:50:15.497Z",
+      "firstSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -2301,7 +2152,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307231",
@@ -2342,7 +2193,7 @@
       "procedureType": "VEREJNA ZAKAZKA",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-18T10:39:38.196Z",
-      "lastSeenAt": "2026-12-21T12:01:35.341Z",
+      "lastSeenAt": "2026-12-22T11:50:15.497Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -2357,7 +2208,7 @@
       "firstQueuedAt": "2026-12-18T10:39:38.196Z",
       "lastAttemptAt": "2026-12-19T10:10:47.341Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "ted:880459-2026",
@@ -2395,8 +2246,8 @@
       ],
       "procedureType": "services, services",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-22T11:50:15.497Z",
-      "lastSeenAt": "2026-12-22T11:50:15.497Z",
+      "firstSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -2414,7 +2265,7 @@
       "firstQueuedAt": "2026-12-18T10:39:38.196Z",
       "lastAttemptAt": "2026-12-18T10:39:38.196Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307530",
@@ -2443,7 +2294,7 @@
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-21T12:01:35.341Z",
       "lastSeenAt": "2026-12-21T12:01:35.341Z",
-      "status": "needs-review",
+      "status": "inactive",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
@@ -2451,13 +2302,13 @@
       "candidateProfileUrls": [],
       "fingerprint": "34b3bc4bd2473eeee871",
       "signature": "2c9fd5438ea74204cc856179e5816055d97320b64b8c2aa67e1aa62b9e034b5a",
-      "error": "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné.",
+      "error": "Zdroj zakázku v aktuálním sběru nepotvrdil.",
       "attempts": 0,
-      "archivedAt": null,
+      "archivedAt": "2026-12-21T12:01:35.341Z",
       "firstQueuedAt": "2026-12-21T12:01:35.341Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307787",
@@ -2486,7 +2337,7 @@
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-22T11:50:15.497Z",
       "lastSeenAt": "2026-12-22T11:50:15.497Z",
-      "status": "needs-review",
+      "status": "inactive",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
@@ -2494,13 +2345,13 @@
       "candidateProfileUrls": [],
       "fingerprint": "8a7184598f18ed9b3a55",
       "signature": "bb6cb2911f13af208a5276db2c37e1bf1e1e167dabb46bab4aad7b403353b787",
-      "error": "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné.",
+      "error": "Zdroj zakázku v aktuálním sběru nepotvrdil.",
       "attempts": 0,
-      "archivedAt": null,
+      "archivedAt": "2026-12-22T11:50:15.497Z",
       "firstQueuedAt": "2026-12-22T11:50:15.497Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     },
     {
       "id": "ted:893679-2026",
@@ -2544,7 +2395,7 @@
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-22T11:50:15.497Z",
       "lastSeenAt": "2026-12-22T11:50:15.497Z",
-      "status": "needs-review",
+      "status": "inactive",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
@@ -2554,13 +2405,244 @@
       ],
       "fingerprint": "8a7184598f18ed9b3a55",
       "signature": "297db0412e93d9b43d16d7b8736db85ee66513f750d74205d06aa5544529f357",
-      "error": "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy.",
+      "error": "Zdroj zakázku v aktuálním sběru nepotvrdil.",
       "attempts": 1,
-      "archivedAt": null,
+      "archivedAt": "2026-12-22T11:50:15.497Z",
       "firstQueuedAt": "2026-12-22T11:50:15.497Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-22T11:50:15.497Z"
+      "updatedAt": "2026-12-23T11:39:53.435Z"
+    },
+    {
+      "id": "nen:N006/26/V00041121",
+      "source": "nen",
+      "sourceId": "N006/26/V00041121",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00041121",
+      "title": "Architektonické a grafické zpracování výstavy Síla slova",
+      "buyer": "Památník národního písemnictví",
+      "summary": "Veřejná zakázka na architekta s grafikem pro prostorové a výtvarné uchopení výstavního projektu Síla slova v Muzeu literatury. Tím vznikne kompletní podklad pro VZ na realizaci výstavy.",
+      "country": "CZ",
+      "region": "Hlavní město Praha",
+      "publishedAt": "2026-12-21T09:56:00.000Z",
+      "deadline": "2027-01-18T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": null,
+      "valueSource": null,
+      "documentsUrl": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00041121/zadavaci-dokumentace",
+      "documents": [
+        {
+          "name": "Libreto k výstavě Síla slova.doc",
+          "type": "Výzva k podání nabídky včetně zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4863374986"
+        },
+        {
+          "name": "Příloha č. 1 – Návrh smlouvy.docx",
+          "type": "Výzva k podání nabídky včetně zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4863374975"
+        },
+        {
+          "name": "Příloha č. 2 – Technická kvalifikace.docx",
+          "type": "Výzva k podání nabídky včetně zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4863375000"
+        },
+        {
+          "name": "pudorys_sila_slova1.pdf",
+          "type": "Výzva k podání nabídky včetně zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4863694350"
+        },
+        {
+          "name": "pudorys_sila_slova2.pdf",
+          "type": "Výzva k podání nabídky včetně zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4863694355"
+        },
+        {
+          "name": "Výzva.docx",
+          "type": "Výzva k podání nabídky včetně zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4863374961"
+        }
+      ],
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [],
+      "cpv": [
+        "71220000"
+      ],
+      "procedureType": "Sluzby / Otevřená výzva",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-21T12:01:35.341Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "status": "retry",
+      "discoverySource": null,
+      "discoveryUrl": null,
+      "originStatus": "verified",
+      "originConfidence": 0,
+      "candidateProfileUrls": [],
+      "fingerprint": "34b3bc4bd2473eeee871",
+      "signature": "ef5cd4993325380ca47d9b49263e83426d4512485e4f56d850950f68b4db341b",
+      "error": "Libreto k výstavě Síla slova.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.; pudorys_sila_slova2.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
+      "attempts": 1,
+      "archivedAt": null,
+      "firstQueuedAt": "2026-12-23T11:39:53.435Z",
+      "lastAttemptAt": "2026-12-23T11:39:53.435Z",
+      "nextAttemptAt": "2026-12-23T13:39:53.435Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z"
+    },
+    {
+      "id": "nen:N006/26/V00038069",
+      "source": "nen",
+      "sourceId": "N006/26/V00038069",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069",
+      "title": "Rámcová dohoda strategie a plánování",
+      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
+      "summary": "Předmětem plnění veřejné zakázky je zajištění strategického plánování, řízení a koordinace marketingové komunikace zadavatele, zejména tvorby komunikační strategie a ročních komunikačních plánů, kreativních konceptů kampaní, obsahu pro vlastní komunikační kanály, mediálního plánování, vztahů s médii (PR), krizové komunikace a správy komunit, včetně nastavení měření, optimalizace a vyhodnocení komunikace, a to v souladu s Obchodně-marketingovou strategií ZP MV ČR na období 2027–2030, na základě rámcové dohody o zajištění komunikační strategie, plánování a PR",
+      "country": "CZ",
+      "region": "Česká republika",
+      "publishedAt": "2026-12-22T08:54:00.000Z",
+      "deadline": "2027-01-26T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 31010000,
+        "currency": "CZK"
+      },
+      "valueSource": "nen",
+      "documentsUrl": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069/zadavaci-dokumentace",
+      "documents": [
+        {
+          "name": "Šifrovací N006-26-V00038069 Rámcová dohoda strategie a plánování.cer",
+          "type": "Certifikát",
+          "url": "https://nen.nipez.cz/file?id=4864265090"
+        },
+        {
+          "name": "Priloha V ZD_Tabulka pro vypocet nabidkove ceny.xlsx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265195"
+        },
+        {
+          "name": "Priloha VI ZD_Čestné prohlášení - mezinárodní sankce a střetu zájmů.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265115"
+        },
+        {
+          "name": "Priloha_III_ZD_Prokazani_technicke_kvalifikace.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265143"
+        },
+        {
+          "name": "Priloha_IV_ZD_Navrh_smlouvy.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265104"
+        },
+        {
+          "name": "Priloha_VIII_ZD_Prohlaseni_o_zachovani_mlcenlivosti.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265131"
+        },
+        {
+          "name": "Příloha č. I ZD_Úvodní list nabídky.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265190"
+        },
+        {
+          "name": "Příloha č II ZD_Čestné prohlášení ke způsobilosti a kvalifikaci.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265097"
+        },
+        {
+          "name": "Příloha č. IX ZD_Kampaňový manuál 211.pdf",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265122"
+        },
+        {
+          "name": "ZD_Ramcova_dohoda_strategie_a_planovani.pdf",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864265180"
+        }
+      ],
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [],
+      "cpv": [
+        "79341000"
+      ],
+      "procedureType": "Sluzby / Otevřené řízení",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-22T11:50:15.497Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "status": "retry",
+      "discoverySource": null,
+      "discoveryUrl": null,
+      "originStatus": "verified",
+      "originConfidence": 0,
+      "candidateProfileUrls": [],
+      "fingerprint": "8a7184598f18ed9b3a55",
+      "signature": "777e5ffdb783066fceef807306654cef15428424c220bd0d116215e8e17716a2",
+      "error": "Příloha č. IX ZD_Kampaňový manuál 211.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).; Priloha_VIII_ZD_Prohlaseni_o_zachovani_mlcenlivosti.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
+      "attempts": 1,
+      "archivedAt": null,
+      "firstQueuedAt": "2026-12-23T11:39:53.435Z",
+      "lastAttemptAt": "2026-12-23T11:39:53.435Z",
+      "nextAttemptAt": "2026-12-23T13:39:53.435Z",
+      "updatedAt": "2026-12-23T11:39:53.435Z"
+    },
+    {
+      "id": "ted:896544-2026",
+      "source": "ted",
+      "sourceId": "896544-2026",
+      "url": "https://ted.europa.eu/cs/notice/-/detail/896544-2026",
+      "title": "Česko, Belgie – Průzkum trhu a ekonomický průzkum; průzkum veřejného mínění a statistiky – Market and economic research; polling and statistics EUSPA/OP/06/26 Provision of technical and business support for space downstream market development",
+      "buyer": "European Union Agency for the Space Programme European Commission, DG DEFIS - Defence Industry and Space",
+      "summary": "Provision of technical and business support for space downstream market development Description: The objective of this procurement is the provision of technical and business support services in the area of Space downstream market development through Framework Contracts. The tender will be structured in 5 lots: - Lot 1: Monitoring of the EU competitiveness in space, user technologies, and user relationship - Lot2: Studies in all market segments and support to Research and Innovation - Lot 3: Proof of Concept and user support - Lot 4: CASSINI Business Accelerator and Manufacturing Accelerator - Lot 5: CASSINI space commercialisation support, business and investment networks. Disclaimer: the description of the nature and scope of the services and supplies of the procurement is only indicative, aimed at outlining the tender in broad terms and it may need substantial adjustments. Therefore, it shall not be considered final nor binding. The scope of this lot is to provide technical and business support in matters related to the EU Space Programme market and technology assessment and forecasting, including the monitoring of the EU space sector and its share of the global economy and contributing to the ‘EU Competitive Compass Coordination Tool’. The lot also addresses actions addressing the identification, network establishment, consultations and engagement of the users of the EU Space Programme, i.e. ‘User Relationship Management’. The scope of this lot is to provide technical, economic, policy, regulatory, market and business support to foster the user uptake and market development of the services, applications, solutions and data provided under the EU Space Programme across all market segments and user communities, including the governmental ones for which secure, reliable and resilient EU space-enabled services are typically required. In addition, the Contractor will also provide technical and business support in the field of EU Space downstream innovative applications and user technology conceptualization and development. The scope of this lot is to provide support in the definition and implementation of proofs-of-concept, pilot projects, testing and validation campaigns, assessment of user segment and market readiness, service uptake and adoption initiatives, as well as preparation of technical inputs and documentation, user guidelines, and identification of lessons learned and recommendations to improve operational readiness, user adoption, service performance and future service evolution. The scope of this lot is to provide the Contracting Authority support with the implementation of the European Union's Space Entrepreneurship Initiative ‘CASSINI’, objective of which is to strengthen commercialisation, industrialisation, private investment and market growth for European space companies. The contractor will support with the implementation of two complementary acceleration actions: (i) CASSINI Business Accelerator and (ii) CASSINI Manufacturing Accelerator. The scope of this lot is to provide support with fostering innovation, entrepreneurship, investment, business development, market uptake and skills development within the European space ecosystem, thereby maximising the economic and societal impact of the EU Space Programme. The objective is to strengthen the competitiveness and growth of European space companies, facilitate access to markets, customers, industrial partners, and private investment, expand and diversify the CASSINI stakeholder network, strengthening the availability of a qualified entities, and promote the uptake of EU space data, services, and technologies across new user communities and market segments.",
+      "country": "CZ",
+      "region": "Česko",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "deadline": "2027-04-01T15:00:59.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 93300000,
+        "currency": "EUR"
+      },
+      "valueSource": null,
+      "documentsUrl": null,
+      "documents": [
+        {
+          "name": "Zadávací oznámení TED.pdf",
+          "type": "",
+          "url": "https://ted.europa.eu/cs/notice/896544-2026/pdf"
+        }
+      ],
+      "verifiedFacts": [],
+      "factsReviewedAt": null,
+      "reviewComplete": true,
+      "reviewCoverage": null,
+      "reviewWarnings": [],
+      "cpv": [
+        "79300000"
+      ],
+      "procedureType": "services, services, services, services, services, services",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "status": "needs-review",
+      "discoverySource": null,
+      "discoveryUrl": null,
+      "originStatus": "verified",
+      "originConfidence": null,
+      "candidateProfileUrls": [
+        "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/bde2ecc3-cce4-4395-bb49-28fd8bcc987c-CN?#anchorDocuments"
+      ],
+      "fingerprint": "30167c2ebc19a1903b7d",
+      "signature": "8fc694cc95727afbbf925d7c5f136a403df50b644330af6f9660a5a8a73bc0d1",
+      "error": "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy.",
+      "attempts": 1,
+      "archivedAt": null,
+      "firstQueuedAt": "2026-12-23T11:39:53.435Z",
+      "lastAttemptAt": "2026-12-23T11:39:53.435Z",
+      "nextAttemptAt": null,
+      "updatedAt": "2026-12-23T11:39:53.435Z"
     }
   ]
 }
