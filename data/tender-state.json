@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:39:53.435Z",
+  "generatedAt": "2026-12-24T11:43:50.984Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -18,31 +18,26 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 77,
+      "count": 6,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 43,
+      "count": 4,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
       "count": 80,
-      "warnings": [
-        "Dotaz komunikační strategie: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dkomunika%C4%8Dn%C3%AD%20strategie: HTTP 503",
-        "Dotaz public relations: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dpublic%20relations: HTTP 503",
-        "Dotaz PR služby: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3DPR%20slu%C5%BEby: HTTP 503",
-        "Dotaz marketingové služby: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dmarketingov%C3%A9%20slu%C5%BEby: HTTP 503"
-      ],
+      "warnings": [],
       "retryQueue": []
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 609,
+      "count": 625,
       "warnings": []
     },
     {
@@ -186,7 +181,7 @@
       "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-09T18:03:45.408Z",
-      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-24T11:43:50.984Z",
       "status": "open",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -208,7 +203,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 6
+        "deadlineDays": 5
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -310,7 +305,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 14
+        "deadlineDays": 13
       },
       "assessment": {
         "status": "needs-information",
@@ -422,7 +417,7 @@
           "kind": "condition"
         }
       ],
-      "factsReviewedAt": "2026-12-23T11:39:53.435Z",
+      "factsReviewedAt": "2026-12-24T11:43:50.984Z",
       "reviewComplete": false,
       "reviewCoverage": {
         "read": 4,
@@ -432,7 +427,7 @@
       },
       "reviewWarnings": [
         "Libreto k výstavě Síla slova.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.",
-        "pudorys_sila_slova2.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
+        "pudorys_sila_slova2.pdf: Dokument nemá dost strojově čitelného textu."
       ],
       "cpv": [
         "71220000"
@@ -445,9 +440,12 @@
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
-      "originConfidence": 0,
+      "originConfidence": null,
       "candidateProfileUrls": [],
       "fingerprint": "34b3bc4bd2473eeee871",
+      "duplicateSources": [
+        "nen"
+      ],
       "relevance": {
         "score": 80,
         "level": "strong",
@@ -462,7 +460,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 26
+        "deadlineDays": 25
       },
       "assessment": {
         "status": "needs-information",
@@ -551,7 +549,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 13
+        "deadlineDays": 12
       },
       "assessment": {
         "status": "needs-information",
@@ -562,182 +560,6 @@
           "Rozpočet není doložený.",
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
-        ],
-        "internalChecks": [
-          "Porovnat požadované reference s našimi.",
-          "Ověřit kapacitu týmu a náklady realizace."
-        ],
-        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
-      }
-    },
-    {
-      "id": "nen:N006/26/V00038139",
-      "source": "nen",
-      "sourceId": "N006/26/V00038139",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139",
-      "title": "Produkce k zajištění preventivních zdravotních vyšetření",
-      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
-      "summary": "Předmětem plnění veřejné zakázky je realizace marketingových aktivit k zajištění preventivních zdravotních vyšetření. Podrobná specifikace předmětu plnění je uvedena v návrhu rámcové dohody (viz příloha č. IV ZD_Návrh smlouvy).",
-      "country": "CZ",
-      "region": "Česká republika",
-      "publishedAt": "2026-12-02T07:33:00.000Z",
-      "deadline": "2027-01-06T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": {
-        "amount": 67580000,
-        "currency": "CZK"
-      },
-      "valueSource": "nen",
-      "documentsUrl": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139/zadavaci-dokumentace",
-      "documents": [
-        {
-          "name": "Šifrovací N006-26-V00038139 Produkce k zajištění preventivních zdravot.cer",
-          "type": "Certifikát",
-          "url": "https://nen.nipez.cz/file?id=4842398444"
-        },
-        {
-          "name": "Oznámení o změně zadávací dokumentace č.1.pdf",
-          "type": "Vysvětlení zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4843600021"
-        },
-        {
-          "name": "Vysvetleni_ZD_č. 1_Produkce k zajištění preventivních zdravotních vyšetření.pdf",
-          "type": "Vysvětlení zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4864541847"
-        },
-        {
-          "name": "Priloha č. IV ZD_Navrh smlouvy.docx",
-          "type": "Zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4842398485"
-        },
-        {
-          "name": "Priloha č. VI ZD_Čestné prohlášení - mezinárodní sankce a střetu zájmů.docx",
-          "type": "Zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4842398413"
-        },
-        {
-          "name": "Priloha č. VII ZD_Modelove zadani_produkcni.docx",
-          "type": "Zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4843596885"
-        },
-        {
-          "name": "Priloha č. VIII ZD_Kampanovy manual 211.pdf",
-          "type": "Zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4843596891"
-        },
-        {
-          "name": "Priloha č.V ZD_Tabulka pro vypocet nabidkove ceny.xlsx",
-          "type": "Zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4842398480"
-        },
-        {
-          "name": "Příloha č. I ZD_Úvodní list nabídky.docx",
-          "type": "Zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4842398428"
-        },
-        {
-          "name": "Příloha č II ZD_Čestné prohlášení ke způsobilosti a kvalifikaci.docx",
-          "type": "Zadávací dokumentace",
-          "url": "https://nen.nipez.cz/file?id=4842398423"
-        }
-      ],
-      "verifiedFacts": [
-        {
-          "text": "H04 | Produkční | 7008 | 0 | hodina | Produkční zajištění akcí v přípravě a na místě akce, koordinace personálu, techniky a logistiky.",
-          "url": "https://nen.nipez.cz/file?id=4842398480",
-          "kind": "scope"
-        },
-        {
-          "text": "P147 | Dokumenty k ochraně osobních údajů pro akci | 10 | 0 | sada | Příprava informací pro návštěvníky o zpracování osobních údajů na akci (fotografování a natáčení, rezervace, dotazníky, zdravotní vyšetření), informačních cedulí a formulářů souhlasů podle vzorů a pokynů zadavatele jako správce; pro jednu akci nebo sérii akcí se stejnými podmínkami.",
-          "url": "https://nen.nipez.cz/file?id=4842398480",
-          "kind": "scope"
-        },
-        {
-          "text": "List „3a Košík tiskovin“ ukazuje modelový soubor typických tiskovin zadavatele za 36 měsíců, ze kterého se odvozují předpokládané počty na listu 3; slouží k informaci účastníka a nelze jej měnit.",
-          "url": "https://nen.nipez.cz/file?id=4842398480",
-          "kind": "delivery"
-        },
-        {
-          "text": "Kód | Položka | Předpokládaný počet za 36 měsíců | Jednotková cena (Kč bez DPH) | Cena za předpokládaný počet (Kč bez DPH) | Měrná jednotka | Specifikace položky – nutno dodržet Řízení a produkce H01 | Vedoucí realizačního týmu (account director) | 900 | 0 | hodina | Odpovědnost za plnění rámcové dohody, plánování a koordinace dílčích objednávek, komunikace se zadavatelem, kontrola kvality.",
-          "url": "https://nen.nipez.cz/file?id=4842398480",
-          "kind": "delivery"
-        },
-        {
-          "text": "Legenda zelená buňka = povinně vyplní účastník červené číslo na listu Souhrn nabídky = celková nabídková cena (hodnotí se) Příklad vyplnění: H02 Projektový manažer (account manager) | hodina | počet 3 600 | jednotková cena 950 | cena celkem se dopočítá: 3 420 000 Kč Souhrn nabídky – Produkce k zajištění preventivních zdravotních vyšetření Účastník (obchodní firma, IČO): | Doplní účastník Část | Kč bez DPH List 1 – Hodinové sazby (modelová varianta) | 0 List 2 – Jednotkové ceny produkce (modelová varianta) | 0 List 3 – Tiskoviny: skladebná cena (modelový košík) | 0 CELKOVÁ NABÍDKOVÁ CENA (hodnotí se v kritériu B) | 0 Kontrola vyplnění Nevyplněné zelené buňky (musí být 0) | 216 Nulové nebo záporné ceny (musí být 0) | 0 Stav | NEÚPLNÉ – doplňte Nabídka s nevyplněnou zelenou buňkou na listech „1 Hodinové sazby“, „2 Jednotkové ceny“ a „3 Tiskoviny“ nebo s nulovou či zápornou cenou nesplňuje zadávací podmínky zadavatele.",
-          "url": "https://nen.nipez.cz/file?id=4842398480",
-          "kind": "price"
-        },
-        {
-          "text": "• Hodinové sazby se účtují za skutečně odpracovaný čas po půlhodinách, bez minimálního rozsahu nasazení.",
-          "url": "https://nen.nipez.cz/file?id=4842398480",
-          "kind": "condition"
-        },
-        {
-          "text": "• Náklady na plnění třetích osob, která nelze ocenit jednotkovou cenou (pronájem prostor a pozemků, správní a jiné poplatky, parkovné a pronájem parkovacích stání (i pro tým zadavatele), očkovací látky, catering, účinkující, ubytování, poštovné, výlep plakátů na plakátovacích plochách, zdravotnický dozor akce, poplatky pořadatelům akcí třetích osob včetně partnerských a účastnických poplatků, pronájem reklamních ploch a prostor pro umístění propagačních prostředků), nejsou součástí nabídkové ceny; dodavatel je účtuje bez přirážky podle Návrhu smlouvy.",
-          "url": "https://nen.nipez.cz/file?id=4842398480",
-          "kind": "submission"
-        }
-      ],
-      "factsReviewedAt": "2026-12-23T11:39:53.435Z",
-      "reviewComplete": false,
-      "reviewCoverage": {
-        "read": 4,
-        "selected": 7,
-        "found": 10,
-        "truncated": 0
-      },
-      "reviewWarnings": [
-        "Vysvetleni_ZD_č. 1_Produkce k zajištění preventivních zdravotních vyšetření.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
-        "Priloha č. VII ZD_Modelove zadani_produkcni.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
-        "Priloha č. IV ZD_Navrh smlouvy.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
-      ],
-      "cpv": [
-        "79952000"
-      ],
-      "procedureType": "Sluzby / Otevřené řízení",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-23T11:39:53.435Z",
-      "status": "open",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "verified",
-      "originConfidence": null,
-      "candidateProfileUrls": [],
-      "fingerprint": "02912075eef4d6738437",
-      "duplicateSources": [
-        "nen"
-      ],
-      "relevance": {
-        "score": 65,
-        "level": "good",
-        "reasons": [
-          "V poptávaném plnění je Tvorba obsahu, Marketing & eventy."
-        ],
-        "negativeSignals": [],
-        "categories": [
-          {
-            "id": "content",
-            "label": "Tvorba obsahu",
-            "score": 65
-          },
-          {
-            "id": "marketing",
-            "label": "Marketing & eventy",
-            "score": 65
-          }
-        ],
-        "deadlineDays": 14
-      },
-      "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
-        "requirements": [],
-        "evaluation": [],
-        "gaps": [
-          "Kvalifikační požadavky nejsou ve výtahu ověřené.",
-          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená.",
-          "Část příloh nebyla čitelná nebo byla zkrácená."
         ],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
@@ -856,7 +678,7 @@
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-24T11:43:50.984Z",
       "status": "open",
       "discoverySource": "poptavky",
       "discoveryUrl": "https://www.poptavky.cz/poptavka/2195099-planovani-nakup-a-realizace-reklamnich-kampani-v-medialnim-prostoru-2027-2033",
@@ -886,7 +708,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 29
+        "deadlineDays": 28
       },
       "assessment": {
         "status": "needs-information",
@@ -1058,18 +880,15 @@
           "kind": "evaluation"
         }
       ],
-      "factsReviewedAt": "2026-12-23T11:39:53.435Z",
-      "reviewComplete": false,
+      "factsReviewedAt": "2026-12-24T11:43:50.984Z",
+      "reviewComplete": true,
       "reviewCoverage": {
-        "read": 5,
+        "read": 7,
         "selected": 7,
         "found": 10,
         "truncated": 0
       },
-      "reviewWarnings": [
-        "Příloha č. IX ZD_Kampaňový manuál 211.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
-        "Priloha_VIII_ZD_Prohlaseni_o_zachovani_mlcenlivosti.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
-      ],
+      "reviewWarnings": [],
       "cpv": [
         "79341000"
       ],
@@ -1106,11 +925,11 @@
             "score": 65
           }
         ],
-        "deadlineDays": 34
+        "deadlineDays": 33
       },
       "assessment": {
-        "status": "needs-information",
-        "label": "Posouzeno s omezenými podklady",
+        "status": "ready-for-decision",
+        "label": "Podklady připravené k rozhodnutí",
         "requirements": [
           {
             "text": "Seznam významných služeb ................................................................................ 9",
@@ -1145,9 +964,7 @@
             "kind": "evaluation"
           }
         ],
-        "gaps": [
-          "Část příloh nebyla čitelná nebo byla zkrácená."
-        ],
+        "gaps": [],
         "internalChecks": [
           "Porovnat požadované reference s našimi.",
           "Ověřit kapacitu týmu a náklady realizace."
@@ -1194,7 +1011,7 @@
       "procedureType": "VEREJNA ZAKAZKA",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-18T10:39:38.196Z",
-      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-24T11:43:50.984Z",
       "status": "open",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -1220,7 +1037,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 35
+        "deadlineDays": 34
       },
       "assessment": {
         "status": "needs-information",
@@ -1391,7 +1208,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 14
+        "deadlineDays": 13
       },
       "assessment": {
         "status": "needs-information",
@@ -1400,6 +1217,192 @@
         "evaluation": [],
         "gaps": [
           "Kvalifikační požadavky nejsou ve výtahu ověřené.",
+          "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
+        ],
+        "internalChecks": [
+          "Porovnat požadované reference s našimi.",
+          "Ověřit kapacitu týmu a náklady realizace."
+        ],
+        "explanation": "Shoda vyjadřuje oborovou relevanci. Rozpočet je hodnota zadání, nikoli odhad zisku nebo šance na výhru."
+      }
+    },
+    {
+      "id": "nen:N006/26/V00038139",
+      "source": "nen",
+      "sourceId": "N006/26/V00038139",
+      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139",
+      "title": "Produkce k zajištění preventivních zdravotních vyšetření",
+      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
+      "summary": "Předmětem plnění veřejné zakázky je realizace marketingových aktivit k zajištění preventivních zdravotních vyšetření. Podrobná specifikace předmětu plnění je uvedena v návrhu rámcové dohody (viz příloha č. IV ZD_Návrh smlouvy).",
+      "country": "CZ",
+      "region": "Česká republika",
+      "publishedAt": "2026-12-02T07:33:00.000Z",
+      "deadline": "2027-01-06T09:00:00.000Z",
+      "deadlineTimeKnown": true,
+      "value": {
+        "amount": 67580000,
+        "currency": "CZK"
+      },
+      "valueSource": "nen",
+      "documentsUrl": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139/zadavaci-dokumentace",
+      "documents": [
+        {
+          "name": "Šifrovací N006-26-V00038139 Produkce k zajištění preventivních zdravot.cer",
+          "type": "Certifikát",
+          "url": "https://nen.nipez.cz/file?id=4842398444"
+        },
+        {
+          "name": "Oznámení o změně zadávací dokumentace č.1.pdf",
+          "type": "Vysvětlení zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4843600021"
+        },
+        {
+          "name": "Vysvetleni_ZD_č. 1_Produkce k zajištění preventivních zdravotních vyšetření.pdf",
+          "type": "Vysvětlení zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4864541847"
+        },
+        {
+          "name": "Priloha č. IV ZD_Navrh smlouvy.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4842398485"
+        },
+        {
+          "name": "Priloha č. VI ZD_Čestné prohlášení - mezinárodní sankce a střetu zájmů.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4842398413"
+        },
+        {
+          "name": "Priloha č. VII ZD_Modelove zadani_produkcni.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4843596885"
+        },
+        {
+          "name": "Priloha č. VIII ZD_Kampanovy manual 211.pdf",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4843596891"
+        },
+        {
+          "name": "Priloha č.V ZD_Tabulka pro vypocet nabidkove ceny.xlsx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4842398480"
+        },
+        {
+          "name": "Příloha č. I ZD_Úvodní list nabídky.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4842398428"
+        },
+        {
+          "name": "Příloha č II ZD_Čestné prohlášení ke způsobilosti a kvalifikaci.docx",
+          "type": "Zadávací dokumentace",
+          "url": "https://nen.nipez.cz/file?id=4842398423"
+        }
+      ],
+      "verifiedFacts": [
+        {
+          "text": "Předmětem plnění není nákup mediálního prostoru (s výjimkou pronájmu ploch pro umístění propagačních prostředků podle odst. 2.6) ani dodávka reklamních předmětů.",
+          "url": "https://nen.nipez.cz/file?id=4842398485",
+          "kind": "scope"
+        },
+        {
+          "text": "Účel Předmětem plnění je realizace marketingových aktivit Objednatele (dále též „211“), zejména akcí pro veřejnost, pro zaměstnavatele a pro klienty 211 včetně preventivních zdravotních vyšetření, odborných konferencí a seminářů, a výroba tiskovin, označení, vybavení akcí a další produkce.",
+          "url": "https://nen.nipez.cz/file?id=4842398485",
+          "kind": "scope"
+        },
+        {
+          "text": "Dodavatel se zavazuje dodržovat požadavky Objednatele na kybernetickou bezpečnost a ochranu informací uvedené v příloze č. 5 rámcové dohody. pojištění Dodavatel je po celou dobu trvání rámcové dohody povinen mít sjednáno pojištění odpovědnosti za škodu způsobenou třetí osobě při výkonu činnosti, která je předmětem plnění, včetně akcí pro veřejnost, s pojistným plněním nejméně 10 000 000 Kč.",
+          "url": "https://nen.nipez.cz/file?id=4842398485",
+          "kind": "delivery"
+        },
+        {
+          "text": "Objednatel si v souladu s § 100 vyhrazuje tyto změny závazku: rámcovou dohodu ukončit písemnou výpovědí s výpovědní dobou 3 měsíců, a to bez sankce a bez nároku Dodavatele na náhradu ušlého zisku, jestliže v důsledku změny právních předpisů, přeměny Objednatele, změny jeho právního postavení, názvu, loga nebo vizuální identity nebo snížení prostředků určených na propagaci a marketing ve zdravotně pojistném plánu Objednatele nebude plnění v dosavadním rozsahu potřebné nebo je nebude možné financovat; Dodavateli náleží úhrada plnění poskytnutého do dne účinnosti změny nebo ukončení a prokazatelně vynaložených nákladů, které již nelze bezplatně stornovat; rozšířit předmět plnění specifikovaný v příloze č. 1 o plnění obdobného charakteru, které nebylo možné při zahájení Zadávacího řízení předvídat nebo specifikovat (např. z důvodu nových zákonných povinností; nebo spuštění nových marketingových akcí na základě rozhodnutí správní rady / generálního ředitele Objednatele; nebo v případě přeměny Objednatele nebo změny jeho právní",
+          "url": "https://nen.nipez.cz/file?id=4842398485",
+          "kind": "delivery"
+        },
+        {
+          "text": "Ubytování lze účtovat jen za podmínek odst. 9.3 Návrhu smlouvy: bez přirážky a agenturní provize, po předchozím schválení zadavatelem v dílčí objednávce nebo písemně a s doložením skutečné ceny kopií faktury třetí osoby; u položky nad 50 000 Kč bez DPH po předložení nejméně tří cenových nabídek.",
+          "url": "https://nen.nipez.cz/file?id=4864541847",
+          "kind": "price"
+        },
+        {
+          "text": "Objednatel je oprávněn odmítnout navrženou změnu složení realizačního týmu v případě, že nebudou splněny požadované kvalifikační předpoklady dle Přílohy č. 3 této rámcové dohody.",
+          "url": "https://nen.nipez.cz/file?id=4842398485",
+          "kind": "qualification"
+        },
+        {
+          "text": "Poddodavatele, jehož prostřednictvím Dodavatel prokázal kvalifikaci a kterého uvádí příloha č. 4, může Dodavatel nahradit pouze s předchozím písemným souhlasem Objednatele, a to poddodavatelem s alespoň rovnocennou kvalifikací.",
+          "url": "https://nen.nipez.cz/file?id=4842398485",
+          "kind": "qualification"
+        },
+        {
+          "text": "Licenci podle odst. 11.1 poskytuje Dodavatel uzavřením rámcové dohody i k řešení modelového zadání, které je součástí nabídky.",
+          "url": "https://nen.nipez.cz/file?id=4842398485",
+          "kind": "submission"
+        },
+        {
+          "text": "Předpokládaný rozsah plnění Údaj je pouze orientační a pro Objednatele není závazný; Objednatel se nezavazuje odebrat plnění v tomto ani v jiném minimálním rozsahu (odst. 2.4).",
+          "url": "https://nen.nipez.cz/file?id=4842398485",
+          "kind": "condition"
+        }
+      ],
+      "factsReviewedAt": "2026-12-24T11:43:50.984Z",
+      "reviewComplete": true,
+      "reviewCoverage": {
+        "read": 7,
+        "selected": 7,
+        "found": 10,
+        "truncated": 0
+      },
+      "reviewWarnings": [],
+      "cpv": [
+        "79952000"
+      ],
+      "procedureType": "Sluzby / Otevřené řízení",
+      "opportunityType": "public-tender",
+      "firstSeenAt": "2026-12-02T22:41:09.378Z",
+      "lastSeenAt": "2026-12-24T11:43:50.984Z",
+      "status": "open",
+      "discoverySource": null,
+      "discoveryUrl": null,
+      "originStatus": "verified",
+      "originConfidence": null,
+      "candidateProfileUrls": [],
+      "fingerprint": "02912075eef4d6738437",
+      "duplicateSources": [
+        "nen"
+      ],
+      "relevance": {
+        "score": 55,
+        "level": "good",
+        "reasons": [
+          "Možná spolupráce nebo dílčí plnění. Podklady uvádějí Marketing & eventy."
+        ],
+        "negativeSignals": [],
+        "categories": [
+          {
+            "id": "marketing",
+            "label": "Marketing & eventy",
+            "score": 55
+          }
+        ],
+        "deadlineDays": 13
+      },
+      "assessment": {
+        "status": "needs-information",
+        "label": "Posouzeno s omezenými podklady",
+        "requirements": [
+          {
+            "text": "Objednatel je oprávněn odmítnout navrženou změnu složení realizačního týmu v případě, že nebudou splněny požadované kvalifikační předpoklady dle Přílohy č. 3 této rámcové dohody.",
+            "url": "https://nen.nipez.cz/file?id=4842398485",
+            "kind": "qualification"
+          },
+          {
+            "text": "Poddodavatele, jehož prostřednictvím Dodavatel prokázal kvalifikaci a kterého uvádí příloha č. 4, může Dodavatel nahradit pouze s předchozím písemným souhlasem Objednatele, a to poddodavatelem s alespoň rovnocennou kvalifikací.",
+            "url": "https://nen.nipez.cz/file?id=4842398485",
+            "kind": "qualification"
+          }
+        ],
+        "evaluation": [],
+        "gaps": [
           "Pravidla hodnocení nabídek nejsou ve výtahu ověřená."
         ],
         "internalChecks": [
@@ -1459,7 +1462,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 16
+        "deadlineDays": 15
       },
       "assessment": {
         "status": "needs-information",
@@ -1585,7 +1588,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-23T11:39:53.435Z",
+      "lastSeenAt": "2026-12-24T11:43:50.984Z",
       "status": "open",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -1607,7 +1610,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 19
+        "deadlineDays": 18
       },
       "assessment": {
         "status": "needs-information",
@@ -1691,7 +1694,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 20
+        "deadlineDays": 19
       },
       "assessment": {
         "status": "needs-information",
@@ -1712,28 +1715,24 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-23T11:39:53.435Z",
+    "updatedAt": "2026-12-24T11:43:50.984Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
-      "retry": 3,
-      "needs-review": 14,
-      "reviewed": 1,
+      "retry": 0,
+      "needs-review": 15,
+      "reviewed": 3,
       "expired": 18,
       "inactive": 8
     },
     "radar": {
       "pending": 2,
-      "resolved": 12,
-      "rejected": 32,
-      "expired": 132,
-      "needs-verification": 10
+      "resolved": 10,
+      "rejected": 31,
+      "expired": 130,
+      "needs-verification": 9
     },
     "sources": [
-      {
-        "id": "nen",
-        "error": "4 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
-      },
       {
         "id": "poptavej",
         "error": "fetch failed"
@@ -1748,6 +1747,24 @@
         "deadline": "2026-11-26T22:59:00.000Z",
         "status": "resolved",
         "reason": "Spojeno s ověřeným originálem."
+      },
+      {
+        "id": "poptavej:VZ001163",
+        "title": "Eventová agentura",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ001163/eventova-agentura",
+        "deadline": "2026-12-23T22:59:00.000Z",
+        "archivedAt": "2026-12-23T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavky:2197159",
+        "title": "Poptávám: fotografie výrobků pro web",
+        "url": "https://www.poptavky.cz/poptavka/2197159-poptavam-fotografie-vyrobku-pro-web",
+        "deadline": null,
+        "archivedAt": "2026-12-23T13:45:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "ted:896544-2026",
@@ -1804,18 +1821,18 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "ted:893679-2026",
+        "id": "zakazky-gov:RVZ2600307787",
         "title": "Rámcová dohoda strategie a plánování",
-        "url": "https://ted.europa.eu/cs/notice/-/detail/893679-2026",
+        "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600307787",
         "deadline": "2027-01-26T09:00:00.000Z",
         "archivedAt": "2026-12-22T11:50:15.497Z",
         "status": "limited",
         "reason": "Zdroj zakázku v aktuálním sběru nepotvrdil."
       },
       {
-        "id": "zakazky-gov:RVZ2600307787",
+        "id": "ted:893679-2026",
         "title": "Rámcová dohoda strategie a plánování",
-        "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600307787",
+        "url": "https://ted.europa.eu/cs/notice/-/detail/893679-2026",
         "deadline": "2027-01-26T09:00:00.000Z",
         "archivedAt": "2026-12-22T11:50:15.497Z",
         "status": "limited",
@@ -1831,9 +1848,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ750024",
-        "title": "Výroba a dodání propagačních předmětů",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ750024/vyroba-a-dodani-propagacnich-predmetu",
+        "id": "poptavej:VZ781597",
+        "title": "Zavedení DNS – Nákup mediálního prostoru",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ781597/zavedeni-dns-nakup-medialniho-prostoru",
         "deadline": "2026-12-21T22:59:00.000Z",
         "archivedAt": "2026-12-21T22:59:00.000Z",
         "status": "expired",
@@ -1849,9 +1866,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ781597",
-        "title": "Zavedení DNS – Nákup mediálního prostoru",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ781597/zavedeni-dns-nakup-medialniho-prostoru",
+        "id": "poptavej:VZ750024",
+        "title": "Výroba a dodání propagačních předmětů",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ750024/vyroba-a-dodani-propagacnich-predmetu",
         "deadline": "2026-12-21T22:59:00.000Z",
         "archivedAt": "2026-12-21T22:59:00.000Z",
         "status": "expired",
@@ -1939,20 +1956,20 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "nen:N006/26/V00027713",
-        "title": "Audiovizuální technika - nákup",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027713",
-        "status": "unverified",
-        "archivedAt": "2026-12-19T10:10:47.341Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
         "id": "nen:N006/26/V00038958",
         "title": "Nákup videokonferenčního zařízení",
         "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038958",
         "status": "unverified",
         "archivedAt": "2026-12-19T10:10:47.341Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). The operation was aborted due to timeout"
+      },
+      {
+        "id": "nen:N006/26/V00027713",
+        "title": "Audiovizuální technika - nákup",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027713",
+        "status": "unverified",
+        "archivedAt": "2026-12-19T10:10:47.341Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
         "id": "poptavky:2199675",
@@ -1973,9 +1990,9 @@
         "reason": "Původní zadání se zatím nepodařilo ověřit."
       },
       {
-        "id": "poptavej:VZ880547",
-        "title": "Expozice na zahraniční veletrh",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ880547/expozice-na-zahranicni-veletrh",
+        "id": "poptavej:VZ581188",
+        "title": "Zajištění realizace výstavní expozice na veletrhu",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ581188/zajisteni-realizace-vystavni-expozice-na-veletrhu",
         "deadline": "2026-12-18T22:59:00.000Z",
         "archivedAt": "2026-12-18T22:59:00.000Z",
         "status": "expired",
@@ -1991,9 +2008,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ581188",
-        "title": "Zajištění realizace výstavní expozice na veletrhu",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ581188/zajisteni-realizace-vystavni-expozice-na-veletrhu",
+        "id": "poptavej:VZ880547",
+        "title": "Expozice na zahraniční veletrh",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ880547/expozice-na-zahranicni-veletrh",
         "deadline": "2026-12-18T22:59:00.000Z",
         "archivedAt": "2026-12-18T22:59:00.000Z",
         "status": "expired",
@@ -2027,22 +2044,13 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "poptavej:VZ636943",
-        "title": "Produkce – hospitality a guest service manager",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ636943/produkce-hospitality-a-guest-service-manager",
-        "deadline": "2027-01-06T22:59:00.000Z",
+        "id": "poptavej:VZ968653",
+        "title": "Realizace stánku",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ968653/realizace-stanku",
+        "deadline": "2027-01-08T22:59:00.000Z",
         "archivedAt": "2026-12-18T11:00:00.000Z",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
-      },
-      {
-        "id": "poptavej:VZ916210",
-        "title": "Dodávka a realizace expozice a interiérů v 1. NP",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ916210/dodavka-a-realizace-expozice-a-interieru-v-1-np",
-        "deadline": "2027-01-25T22:59:00.000Z",
-        "archivedAt": "2026-12-18T11:00:00.000Z",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+        "status": "unverified",
+        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
       },
       {
         "id": "poptavej:VZ946100",
@@ -2054,13 +2062,22 @@
         "reason": "Původní zadání se zatím nepodařilo ověřit."
       },
       {
-        "id": "poptavej:VZ968653",
-        "title": "Realizace stánku",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ968653/realizace-stanku",
-        "deadline": "2027-01-08T22:59:00.000Z",
+        "id": "poptavej:VZ916210",
+        "title": "Dodávka a realizace expozice a interiérů v 1. NP",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ916210/dodavka-a-realizace-expozice-a-interieru-v-1-np",
+        "deadline": "2027-01-25T22:59:00.000Z",
         "archivedAt": "2026-12-18T11:00:00.000Z",
-        "status": "unverified",
-        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      },
+      {
+        "id": "poptavej:VZ636943",
+        "title": "Produkce – hospitality a guest service manager",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ636943/produkce-hospitality-a-guest-service-manager",
+        "deadline": "2027-01-06T22:59:00.000Z",
+        "archivedAt": "2026-12-18T11:00:00.000Z",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
         "id": "ted:880459-2026",
@@ -2081,9 +2098,9 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "poptavky:2197455",
-        "title": "Tiskopisy STANDARD SKLAD 3",
-        "url": "https://www.poptavky.cz/poptavka/2197455-tiskopisy-standard-sklad-3",
+        "id": "poptavky:2180255",
+        "title": "Expozice na zahraniční veletrh APAIE 2027",
+        "url": "https://www.poptavky.cz/poptavka/2180255-expozice-na-zahranicni-veletrh-apaie-2027",
         "deadline": "2026-12-18T09:00:00.000Z",
         "archivedAt": "2026-12-18T09:00:00.000Z",
         "status": "expired",
@@ -2099,9 +2116,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2180255",
-        "title": "Expozice na zahraniční veletrh APAIE 2027",
-        "url": "https://www.poptavky.cz/poptavka/2180255-expozice-na-zahranicni-veletrh-apaie-2027",
+        "id": "poptavky:2197455",
+        "title": "Tiskopisy STANDARD SKLAD 3",
+        "url": "https://www.poptavky.cz/poptavka/2197455-tiskopisy-standard-sklad-3",
         "deadline": "2026-12-18T09:00:00.000Z",
         "archivedAt": "2026-12-18T09:00:00.000Z",
         "status": "expired",
@@ -2153,13 +2170,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2188147",
-        "title": "Reprezentace a propagace statutárního města",
-        "url": "https://www.poptavky.cz/poptavka/2188147-reprezentace-a-propagace-statutarniho-mesta",
+        "id": "zakazky-gov:RVZ2600304843",
+        "title": "Reprezentace a propagace statutárního města Mostu - PTK",
+        "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600304843",
         "deadline": "2026-12-17T09:00:00.000Z",
         "archivedAt": "2026-12-17T09:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+        "reason": "Lhůta již uplynula."
       },
       {
         "id": "poptavky:2191423",
@@ -2171,13 +2188,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "zakazky-gov:RVZ2600304843",
-        "title": "Reprezentace a propagace statutárního města Mostu - PTK",
-        "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600304843",
+        "id": "poptavky:2188147",
+        "title": "Reprezentace a propagace statutárního města",
+        "url": "https://www.poptavky.cz/poptavka/2188147-reprezentace-a-propagace-statutarniho-mesta",
         "deadline": "2026-12-17T09:00:00.000Z",
         "archivedAt": "2026-12-17T09:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta již uplynula."
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "poptavky:2191297",
@@ -2198,105 +2215,9 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "nen:N006/24/V00009235",
-        "title": "RD - Preventivní periodické prohlídky a opravy EZS v roce 2024 - 2025",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-24-V00009235",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00029840",
-        "title": "Pronájem videostěny pro odborný útvar",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029840",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/25/V00023654",
-        "title": "Papír pro produkční digitální tiskové stroje",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00023654",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/19/V00036263",
-        "title": "Poskytnutí audiovizuálních materiálů za účelem propagace venkova České republiky Jaromírem Jágrem.",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036263",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (2 pokusů). fetch failed"
-      },
-      {
-        "id": "nen:N006/25/V00003857",
-        "title": "RD - preventivní periodické prohlídky a opravy kamerového systému v letech 2025 -  2026",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00003857",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00007531",
-        "title": "Navýšení pamětí DDR4 u produkčních a testovacích serverů Azure Local Gen 10",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00007531",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/20/V00022839",
-        "title": "Realizace a propagace globálního online výukového programu pro cestovní kanceláře a touroperátory/Implementation and promotion of a global e-learning programme for travel agencies and tour operators",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00022839",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00030699",
-        "title": "Audiovizuální zařízení pro GŘ HZS",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030699",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00028358",
-        "title": "Opravy, pravidelná preventivní údržba, odborné prohlídky a odborné zkoušky výtahů, vyprošťovací služba v budově OSSZ Trutnov",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00028358",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/17/V00010142",
-        "title": "Outdoorová reklamní kampaň k projektu Předjaří v Královské zahradě 2018",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-17-V00010142",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/P00000236",
-        "title": "Předběžné tržní konzultace - Edukační centrum, audiovizuální technika",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000236",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (2 pokusů). fetch failed"
-      },
-      {
-        "id": "nen:N006/20/V00009364",
-        "title": "Poskytnutí audiovizuálních materiálů za účelem propagace golfových hřišť České republiky golfistkou Klárou Spilkovou",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00009364",
-        "status": "unverified",
-        "archivedAt": "2026-12-16T15:29:32.565Z",
-        "reason": "Zdroj neposkytl detail (2 pokusů). fetch failed"
-      },
-      {
-        "id": "nen:N006/26/V00024209",
-        "title": "Dukla sportovní – rekonstrukce basketbalové haly - dodávka a instalace zobrazovací, časoměrné, audiovizuální a řídicí technologie",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024209",
+        "id": "nen:N006/26/V00010851",
+        "title": "REALIZACE TIŠŠÍHO PYROMUZIKÁLNÍHO OHŇOSTROJE A DOPROVODNÉHO MULTIMEDIÁLNÍHO PROGRAMU V RÁMCI XXXII. MĚSTSKÝCH SLAVNOSTÍ PARDUBICE 2026",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00010851",
         "status": "unverified",
         "archivedAt": "2026-12-16T15:29:32.565Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
@@ -2310,21 +2231,108 @@
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
-        "id": "nen:N006/26/V00010851",
-        "title": "REALIZACE TIŠŠÍHO PYROMUZIKÁLNÍHO OHŇOSTROJE A DOPROVODNÉHO MULTIMEDIÁLNÍHO PROGRAMU V RÁMCI XXXII. MĚSTSKÝCH SLAVNOSTÍ PARDUBICE 2026",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00010851",
+        "id": "nen:N006/26/V00024209",
+        "title": "Dukla sportovní – rekonstrukce basketbalové haly - dodávka a instalace zobrazovací, časoměrné, audiovizuální a řídicí technologie",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024209",
         "status": "unverified",
         "archivedAt": "2026-12-16T15:29:32.565Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
-        "id": "poptavky:2197159",
-        "title": "Poptávám: fotografie výrobků pro web",
-        "url": "https://www.poptavky.cz/poptavka/2197159-poptavam-fotografie-vyrobku-pro-web",
-        "deadline": null,
-        "archivedAt": "2026-12-16T13:45:00.000Z",
+        "id": "nen:N006/20/V00009364",
+        "title": "Poskytnutí audiovizuálních materiálů za účelem propagace golfových hřišť České republiky golfistkou Klárou Spilkovou",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00009364",
         "status": "unverified",
-        "reason": "Komerční poptávka: doplnit ověřeného zadavatele a původní zadání; agregátor je pouze tip."
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (2 pokusů). fetch failed"
+      },
+      {
+        "id": "nen:N006/26/P00000236",
+        "title": "Předběžné tržní konzultace - Edukační centrum, audiovizuální technika",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000236",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (2 pokusů). fetch failed"
+      },
+      {
+        "id": "nen:N006/17/V00010142",
+        "title": "Outdoorová reklamní kampaň k projektu Předjaří v Královské zahradě 2018",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-17-V00010142",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/26/V00028358",
+        "title": "Opravy, pravidelná preventivní údržba, odborné prohlídky a odborné zkoušky výtahů, vyprošťovací služba v budově OSSZ Trutnov",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00028358",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/26/V00030699",
+        "title": "Audiovizuální zařízení pro GŘ HZS",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030699",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/20/V00022839",
+        "title": "Realizace a propagace globálního online výukového programu pro cestovní kanceláře a touroperátory/Implementation and promotion of a global e-learning programme for travel agencies and tour operators",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-20-V00022839",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/26/V00007531",
+        "title": "Navýšení pamětí DDR4 u produkčních a testovacích serverů Azure Local Gen 10",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00007531",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/25/V00003857",
+        "title": "RD - preventivní periodické prohlídky a opravy kamerového systému v letech 2025 -  2026",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00003857",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/19/V00036263",
+        "title": "Poskytnutí audiovizuálních materiálů za účelem propagace venkova České republiky Jaromírem Jágrem.",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036263",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (2 pokusů). fetch failed"
+      },
+      {
+        "id": "nen:N006/25/V00023654",
+        "title": "Papír pro produkční digitální tiskové stroje",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00023654",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/26/V00029840",
+        "title": "Pronájem videostěny pro odborný útvar",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029840",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/24/V00009235",
+        "title": "RD - Preventivní periodické prohlídky a opravy EZS v roce 2024 - 2025",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-24-V00009235",
+        "status": "unverified",
+        "archivedAt": "2026-12-16T15:29:32.565Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
         "id": "poptavky:2196841",
@@ -2336,19 +2344,10 @@
         "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
       },
       {
-        "id": "poptavej:VZ051313",
-        "title": "Obnova a rozšíření expozic muzea",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ051313/obnova-a-rozsireni-expozic-muzea",
-        "deadline": "2027-01-18T22:59:00.000Z",
-        "archivedAt": "2026-12-16T11:00:00.000Z",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
-      },
-      {
-        "id": "poptavej:VZ332272",
-        "title": "Výroba, instalace, demontáž a ekologická likvidace fundu výstavy",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ332272/vyroba-instalace-demontaz-a-ekologicka-likvidace-fundu-vystavy",
-        "deadline": "2027-01-05T22:59:00.000Z",
+        "id": "poptavej:VZ397167",
+        "title": "Komplexní zajištění POS materiálů se značkou KLASA a Regionální potravina",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ397167/komplexni-zajisteni-pos-materialu-se-znackou-klasa-a-regionalni-potravina",
+        "deadline": "2027-02-01T22:59:00.000Z",
         "archivedAt": "2026-12-16T11:00:00.000Z",
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
@@ -2363,10 +2362,19 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "poptavej:VZ397167",
-        "title": "Komplexní zajištění POS materiálů se značkou KLASA a Regionální potravina",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ397167/komplexni-zajisteni-pos-materialu-se-znackou-klasa-a-regionalni-potravina",
-        "deadline": "2027-02-01T22:59:00.000Z",
+        "id": "poptavej:VZ332272",
+        "title": "Výroba, instalace, demontáž a ekologická likvidace fundu výstavy",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ332272/vyroba-instalace-demontaz-a-ekologicka-likvidace-fundu-vystavy",
+        "deadline": "2027-01-05T22:59:00.000Z",
+        "archivedAt": "2026-12-16T11:00:00.000Z",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
+      },
+      {
+        "id": "poptavej:VZ051313",
+        "title": "Obnova a rozšíření expozic muzea",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ051313/obnova-a-rozsireni-expozic-muzea",
+        "deadline": "2027-01-18T22:59:00.000Z",
         "archivedAt": "2026-12-16T11:00:00.000Z",
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
@@ -2453,15 +2461,6 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "poptavky:2188465",
-        "title": "Poptávám: tisk knih, 300 výtisků",
-        "url": "https://www.poptavky.cz/poptavka/2188465-poptavam-tisk-knih-300-vytisku",
-        "deadline": null,
-        "archivedAt": "2026-12-15T09:00:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
         "id": "nen:N006/26/V00039897",
         "title": "Stálé propagační plochy pro projekty Národního muzea",
         "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00039897",
@@ -2469,6 +2468,15 @@
         "archivedAt": "2026-12-15T09:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta již uplynula."
+      },
+      {
+        "id": "poptavky:2188465",
+        "title": "Poptávám: tisk knih, 300 výtisků",
+        "url": "https://www.poptavky.cz/poptavka/2188465-poptavam-tisk-knih-300-vytisku",
+        "deadline": null,
+        "archivedAt": "2026-12-15T09:00:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "poptavky:2195431",
@@ -2507,9 +2515,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ539304",
-        "title": "Interpretace produktu",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ539304/interpretace-produktu",
+        "id": "poptavej:VZ745979",
+        "title": "Facilitace odborných pracovních skupin Řídicího výboru při tvorbě Integrované strategie rozvoje",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ745979/facilitace-odbornych-pracovnich-skupin-ridiciho-vyboru-pri-tvorbe-integrovane-strategie-rozvoje",
         "deadline": "2026-12-14T22:59:00.000Z",
         "archivedAt": "2026-12-14T22:59:00.000Z",
         "status": "expired",
@@ -2525,18 +2533,18 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ745979",
-        "title": "Facilitace odborných pracovních skupin Řídicího výboru při tvorbě Integrované strategie rozvoje",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ745979/facilitace-odbornych-pracovnich-skupin-ridiciho-vyboru-pri-tvorbe-integrovane-strategie-rozvoje",
+        "id": "poptavej:VZ539304",
+        "title": "Interpretace produktu",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ539304/interpretace-produktu",
         "deadline": "2026-12-14T22:59:00.000Z",
         "archivedAt": "2026-12-14T22:59:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "nen:N006/23/V00018587",
-        "title": "Provedení outdoorové reklamní kampaně k Vinobraní na Pražském hradě",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00018587",
+        "id": "nen:N006/22/V00030541",
+        "title": "Nákup jednotky natáčení AHRS a jednotky navigační INS 22627/2022-PA",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00030541",
         "status": "unverified",
         "archivedAt": "2026-12-14T21:13:15.416Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
@@ -2550,9 +2558,9 @@
         "reason": "Zdroj neposkytl detail (2 pokusů). fetch failed"
       },
       {
-        "id": "nen:N006/22/V00030541",
-        "title": "Nákup jednotky natáčení AHRS a jednotky navigační INS 22627/2022-PA",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00030541",
+        "id": "nen:N006/23/V00018587",
+        "title": "Provedení outdoorové reklamní kampaně k Vinobraní na Pražském hradě",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00018587",
         "status": "unverified",
         "archivedAt": "2026-12-14T21:13:15.416Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
@@ -2576,13 +2584,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ210347",
-        "title": "Plánování, nákup a realizace reklamních kampaní v mediálním prostoru",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ210347/planovani-nakup-a-realizace-reklamnich-kampani-v-medialnim-prostoru",
-        "deadline": "2027-01-20T22:59:00.000Z",
+        "id": "poptavky:2179113",
+        "title": "Zajištění inzertního a PR mediálního prostoru",
+        "url": "https://www.poptavky.cz/poptavka/2179113-zajisteni-inzertniho-a-pr-medialniho-prostoru",
+        "deadline": "2026-12-14T11:00:00.000Z",
         "archivedAt": "2026-12-14T11:00:00.000Z",
-        "status": "resolved",
-        "reason": "Spojeno s ověřeným originálem."
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "zakazky-gov:RVZ2600302572",
@@ -2594,13 +2602,13 @@
         "reason": "Lhůta již uplynula."
       },
       {
-        "id": "poptavky:2179113",
-        "title": "Zajištění inzertního a PR mediálního prostoru",
-        "url": "https://www.poptavky.cz/poptavka/2179113-zajisteni-inzertniho-a-pr-medialniho-prostoru",
-        "deadline": "2026-12-14T11:00:00.000Z",
+        "id": "poptavej:VZ210347",
+        "title": "Plánování, nákup a realizace reklamních kampaní v mediálním prostoru",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ210347/planovani-nakup-a-realizace-reklamnich-kampani-v-medialnim-prostoru",
+        "deadline": "2027-01-20T22:59:00.000Z",
         "archivedAt": "2026-12-14T11:00:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+        "status": "resolved",
+        "reason": "Spojeno s ověřeným originálem."
       },
       {
         "id": "poptavky:2193917",
@@ -2608,6 +2616,15 @@
         "url": "https://www.poptavky.cz/poptavka/2193917-brnensky-metropolitan-20272028",
         "deadline": "2027-01-13T08:00:00.000Z",
         "archivedAt": "2026-12-14T08:47:00.000Z",
+        "status": "resolved",
+        "reason": "Spojeno s ověřeným originálem."
+      },
+      {
+        "id": "poptavky:2193583",
+        "title": "Dodávky suvenýrů a prodejních předmětů",
+        "url": "https://www.poptavky.cz/poptavka/2193583-dodavky-suvenyru-a-prodejnich-predmetu",
+        "deadline": "2027-01-13T09:00:00.000Z",
+        "archivedAt": "2026-12-14T07:18:00.000Z",
         "status": "resolved",
         "reason": "Spojeno s ověřeným originálem."
       },
@@ -2621,15 +2638,6 @@
         "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
       },
       {
-        "id": "poptavky:2193583",
-        "title": "Dodávky suvenýrů a prodejních předmětů",
-        "url": "https://www.poptavky.cz/poptavka/2193583-dodavky-suvenyru-a-prodejnich-predmetu",
-        "deadline": "2027-01-13T09:00:00.000Z",
-        "archivedAt": "2026-12-14T07:18:00.000Z",
-        "status": "resolved",
-        "reason": "Spojeno s ověřeným originálem."
-      },
-      {
         "id": "poptavky:2193497",
         "title": "Realizace veletržních expozic",
         "url": "https://www.poptavky.cz/poptavka/2193497-realizace-veletrznich-expozic",
@@ -2639,81 +2647,9 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "nen:N006/23/V00015692",
-        "title": "Zajištění revizí, oprav, pravidelných preventivních prohlídek a servisu klimatizací pro pracoviště ČSSZ Ústí nad Labem a OSSZ v jeho působnosti",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00015692",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00040342",
-        "title": "Pořízení podpory CISCO pro videokonferenční jednotky - opětovné vyhlášení",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00040342",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/23/V00020184",
-        "title": "Nákup fotografického materiálu pro OPP VHÚ Praha",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00020184",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/21/V00025732",
-        "title": "SLZM- Pořízení propagace 2021",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00025732",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/18/V00002096",
-        "title": "Outdoorová reklamní kampaň k projektu Zahájení letní sezóny 2018",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-18-V00002096",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00033995",
-        "title": "Preventivní požární hlídky",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00033995",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/19/V00036260",
-        "title": "Poskytnutí audiovizuálních materiálů za účelem propagace gastronomie České republiky Ondřejem Synkem",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036260",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/25/V00032688",
-        "title": "Vytvoření animovaných videomanuálů pro projekt EURES+3Z Up!",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00032688",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/19/V00036182",
-        "title": "Propagace České republiky v rámci projektu Ambasador osobnosti tenistky Petry Kvitové",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036182",
-        "status": "unverified",
-        "archivedAt": "2026-12-13T19:16:36.212Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/21/V00021565",
-        "title": "Věznice Plzeň - Opravy, servis a preventivní prohlídky plošin - opakovaná výzva",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00021565",
+        "id": "nen:N006/19/V00001027",
+        "title": "Zajištění HW vybavení pro Preventivní tým kybernetické bezpečnosti - pásková zálohovací knihovna",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00001027",
         "status": "unverified",
         "archivedAt": "2026-12-13T19:16:36.212Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
@@ -2727,25 +2663,97 @@
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
-        "id": "nen:N006/19/V00001027",
-        "title": "Zajištění HW vybavení pro Preventivní tým kybernetické bezpečnosti - pásková zálohovací knihovna",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00001027",
+        "id": "nen:N006/21/V00021565",
+        "title": "Věznice Plzeň - Opravy, servis a preventivní prohlídky plošin - opakovaná výzva",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00021565",
         "status": "unverified",
         "archivedAt": "2026-12-13T19:16:36.212Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
-        "id": "nen:N006/25/V00004084",
-        "title": "Provádění periodických preventivních prohlídek zařízení kuchyňského bloku",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00004084",
+        "id": "nen:N006/19/V00036182",
+        "title": "Propagace České republiky v rámci projektu Ambasador osobnosti tenistky Petry Kvitové",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036182",
         "status": "unverified",
-        "archivedAt": "2026-12-12T19:51:52.878Z",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/25/V00032688",
+        "title": "Vytvoření animovaných videomanuálů pro projekt EURES+3Z Up!",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00032688",
+        "status": "unverified",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/19/V00036260",
+        "title": "Poskytnutí audiovizuálních materiálů za účelem propagace gastronomie České republiky Ondřejem Synkem",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036260",
+        "status": "unverified",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/26/V00033995",
+        "title": "Preventivní požární hlídky",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00033995",
+        "status": "unverified",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/18/V00002096",
+        "title": "Outdoorová reklamní kampaň k projektu Zahájení letní sezóny 2018",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-18-V00002096",
+        "status": "unverified",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/21/V00025732",
+        "title": "SLZM- Pořízení propagace 2021",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00025732",
+        "status": "unverified",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/23/V00020184",
+        "title": "Nákup fotografického materiálu pro OPP VHÚ Praha",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00020184",
+        "status": "unverified",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/26/V00040342",
+        "title": "Pořízení podpory CISCO pro videokonferenční jednotky - opětovné vyhlášení",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00040342",
+        "status": "unverified",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/23/V00015692",
+        "title": "Zajištění revizí, oprav, pravidelných preventivních prohlídek a servisu klimatizací pro pracoviště ČSSZ Ústí nad Labem a OSSZ v jeho působnosti",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-23-V00015692",
+        "status": "unverified",
+        "archivedAt": "2026-12-13T19:16:36.212Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
         "id": "nen:N006/26/V00037075",
         "title": "Instalace audio a video techniky",
         "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037075",
+        "status": "unverified",
+        "archivedAt": "2026-12-12T19:51:52.878Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/25/V00004084",
+        "title": "Provádění periodických preventivních prohlídek zařízení kuchyňského bloku",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00004084",
         "status": "unverified",
         "archivedAt": "2026-12-12T19:51:52.878Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
@@ -2760,15 +2768,6 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ814862",
-        "title": "Metropolitan - periodika",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ814862/metropolitan-periodika",
-        "deadline": "2027-01-13T22:59:00.000Z",
-        "archivedAt": "2026-12-11T11:00:00.000Z",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
-      },
-      {
         "id": "poptavky:2185141",
         "title": "Dodávky novin a časopisů",
         "url": "https://www.poptavky.cz/poptavka/2185141-dodavky-novin-a-casopisu",
@@ -2776,6 +2775,15 @@
         "archivedAt": "2026-12-11T11:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ814862",
+        "title": "Metropolitan - periodika",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ814862/metropolitan-periodika",
+        "deadline": "2027-01-13T22:59:00.000Z",
+        "archivedAt": "2026-12-11T11:00:00.000Z",
+        "status": "rejected",
+        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
         "id": "poptavky:2176705",
@@ -2805,19 +2813,10 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ001163",
-        "title": "Eventová agentura",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ001163/eventova-agentura",
-        "deadline": "2026-12-23T22:59:00.000Z",
-        "archivedAt": "2026-12-10T11:00:00.000Z",
-        "status": "rejected",
-        "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
-      },
-      {
-        "id": "poptavej:VZ728350",
-        "title": "Tisk POS materiálů",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ728350/tisk-pos-materialu",
-        "deadline": "2026-12-24T22:59:00.000Z",
+        "id": "poptavej:VZ158755",
+        "title": "Dodávky suvenýrů a prodejních předmětů",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ158755/dodavky-suvenyru-a-prodejnich-predmetu",
+        "deadline": "2027-01-13T22:59:00.000Z",
         "archivedAt": "2026-12-10T11:00:00.000Z",
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
@@ -2832,10 +2831,10 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "poptavej:VZ158755",
-        "title": "Dodávky suvenýrů a prodejních předmětů",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ158755/dodavky-suvenyru-a-prodejnich-predmetu",
-        "deadline": "2027-01-13T22:59:00.000Z",
+        "id": "poptavej:VZ728350",
+        "title": "Tisk POS materiálů",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ728350/tisk-pos-materialu",
+        "deadline": "2026-12-24T22:59:00.000Z",
         "archivedAt": "2026-12-10T11:00:00.000Z",
         "status": "rejected",
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
@@ -2904,15 +2903,6 @@
         "reason": "Spojeno s ověřeným originálem."
       },
       {
-        "id": "poptavej:VZ749880",
-        "title": "Dodávka periodického tisku",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ749880/dodavka-periodickeho-tisku",
-        "deadline": "2026-12-08T22:59:00.000Z",
-        "archivedAt": "2026-12-08T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
         "id": "poptavej:VZ233050",
         "title": "Dodavatel zajištění obsahové, vizuální a multimediální komunikace",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ233050/dodavatel-zajisteni-obsahove-vizualni-a-multimedialni-komunikace",
@@ -2922,12 +2912,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "nen:N006/19/V00036248",
-        "title": "Poskytnutí audiovizuálních materiálů za účelem propagace lázeňství České republiky Gabrielou Koukalovou",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036248",
-        "status": "unverified",
-        "archivedAt": "2026-12-08T15:42:11.459Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+        "id": "poptavej:VZ749880",
+        "title": "Dodávka periodického tisku",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ749880/dodavka-periodickeho-tisku",
+        "deadline": "2026-12-08T22:59:00.000Z",
+        "archivedAt": "2026-12-08T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "nen:N006/22/V00023790",
@@ -2938,13 +2929,12 @@
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
-        "id": "poptavej:VZ431551",
-        "title": "Zajištění reklamních ploch",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ431551/zajisteni-reklamnich-ploch",
-        "deadline": "2027-01-12T22:59:00.000Z",
-        "archivedAt": "2026-12-08T11:00:00.000Z",
+        "id": "nen:N006/19/V00036248",
+        "title": "Poskytnutí audiovizuálních materiálů za účelem propagace lázeňství České republiky Gabrielou Koukalovou",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-19-V00036248",
         "status": "unverified",
-        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
+        "archivedAt": "2026-12-08T15:42:11.459Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
         "id": "poptavky:2181035",
@@ -2954,6 +2944,15 @@
         "archivedAt": "2026-12-08T11:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ431551",
+        "title": "Zajištění reklamních ploch",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ431551/zajisteni-reklamnich-ploch",
+        "deadline": "2027-01-12T22:59:00.000Z",
+        "archivedAt": "2026-12-08T11:00:00.000Z",
+        "status": "unverified",
+        "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
       },
       {
         "id": "poptavky:2181357",
@@ -2974,18 +2973,18 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2172871",
-        "title": "Nákup odborných periodik",
-        "url": "https://www.poptavky.cz/poptavka/2172871-nakup-odbornych-periodik",
+        "id": "poptavky:2179371",
+        "title": "Samolepicí štítky na nebezpečný odpad",
+        "url": "https://www.poptavky.cz/poptavka/2179371-samolepici-stitky-na-nebezpecny-odpad",
         "deadline": "2026-12-08T08:00:00.000Z",
         "archivedAt": "2026-12-08T08:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2179371",
-        "title": "Samolepicí štítky na nebezpečný odpad",
-        "url": "https://www.poptavky.cz/poptavka/2179371-samolepici-stitky-na-nebezpecny-odpad",
+        "id": "poptavky:2172871",
+        "title": "Nákup odborných periodik",
+        "url": "https://www.poptavky.cz/poptavka/2172871-nakup-odbornych-periodik",
         "deadline": "2026-12-08T08:00:00.000Z",
         "archivedAt": "2026-12-08T08:00:00.000Z",
         "status": "expired",
@@ -3019,36 +3018,9 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "poptavej:VZ382641",
-        "title": "Tiskařské služby - publikace",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ382641/tiskarske-sluzby-publikace",
-        "deadline": "2026-12-07T22:59:00.000Z",
-        "archivedAt": "2026-12-07T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ402973",
-        "title": "Tiskařské a polygrafické služby",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ402973/tiskarske-a-polygraficke-sluzby",
-        "deadline": "2026-12-07T22:59:00.000Z",
-        "archivedAt": "2026-12-07T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ156498",
-        "title": "Výroba zpravodajských videoreportáží a fotodokumentace",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ156498/vyroba-zpravodajskych-videoreportazi-a-fotodokumentace",
-        "deadline": "2026-12-07T22:59:00.000Z",
-        "archivedAt": "2026-12-07T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ611847",
-        "title": "Realizace výstavy",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ611847/realizace-vystavy",
+        "id": "poptavej:VZ209402",
+        "title": "Technické a organizační zajištění akcí",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ209402/technicke-a-organizacni-zajisteni-akci",
         "deadline": "2026-12-07T22:59:00.000Z",
         "archivedAt": "2026-12-07T22:59:00.000Z",
         "status": "expired",
@@ -3064,9 +3036,36 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ209402",
-        "title": "Technické a organizační zajištění akcí",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ209402/technicke-a-organizacni-zajisteni-akci",
+        "id": "poptavej:VZ611847",
+        "title": "Realizace výstavy",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ611847/realizace-vystavy",
+        "deadline": "2026-12-07T22:59:00.000Z",
+        "archivedAt": "2026-12-07T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ156498",
+        "title": "Výroba zpravodajských videoreportáží a fotodokumentace",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ156498/vyroba-zpravodajskych-videoreportazi-a-fotodokumentace",
+        "deadline": "2026-12-07T22:59:00.000Z",
+        "archivedAt": "2026-12-07T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ402973",
+        "title": "Tiskařské a polygrafické služby",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ402973/tiskarske-a-polygraficke-sluzby",
+        "deadline": "2026-12-07T22:59:00.000Z",
+        "archivedAt": "2026-12-07T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ382641",
+        "title": "Tiskařské služby - publikace",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ382641/tiskarske-sluzby-publikace",
         "deadline": "2026-12-07T22:59:00.000Z",
         "archivedAt": "2026-12-07T22:59:00.000Z",
         "status": "expired",
@@ -3082,15 +3081,6 @@
         "reason": "Podklady nepopisují konkrétní službu 4all."
       },
       {
-        "id": "poptavky:2170471",
-        "title": "Grafické zpracování, tisk a dodávání",
-        "url": "https://www.poptavky.cz/poptavka/2170471-graficke-zpracovani-tisk-a-dodavani",
-        "deadline": "2026-12-07T14:00:00.000Z",
-        "archivedAt": "2026-12-07T14:00:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
         "id": "nen:N006/26/V00036742",
         "title": "Městský zpravodaj Jílovská sova, grafické zpracování, tisk a dodávání",
         "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036742",
@@ -3098,6 +3088,15 @@
         "archivedAt": "2026-12-07T14:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta již uplynula."
+      },
+      {
+        "id": "poptavky:2170471",
+        "title": "Grafické zpracování, tisk a dodávání",
+        "url": "https://www.poptavky.cz/poptavka/2170471-graficke-zpracovani-tisk-a-dodavani",
+        "deadline": "2026-12-07T14:00:00.000Z",
+        "archivedAt": "2026-12-07T14:00:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "poptavky:2179807",
@@ -3109,27 +3108,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "nen:N006/26/V00038638",
-        "title": "Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038638",
-        "deadline": "2026-12-07T09:00:00.000Z",
-        "archivedAt": "2026-12-07T09:00:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta již uplynula."
-      },
-      {
-        "id": "poptavky:2181559",
-        "title": "Ttisk periodika včetně distribuce",
-        "url": "https://www.poptavky.cz/poptavka/2181559-ttisk-periodika-vcetne-distribuce",
-        "deadline": "2026-12-07T09:00:00.000Z",
-        "archivedAt": "2026-12-07T09:00:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavky:2179203",
-        "title": "Realizace výstavy",
-        "url": "https://www.poptavky.cz/poptavka/2179203-realizace-vystavy",
+        "id": "poptavky:2174461",
+        "title": "Chemické inženýrství",
+        "url": "https://www.poptavky.cz/poptavka/2174461-chemicke-inzenyrstvi",
         "deadline": "2026-12-07T09:00:00.000Z",
         "archivedAt": "2026-12-07T09:00:00.000Z",
         "status": "expired",
@@ -3145,13 +3126,31 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2174461",
-        "title": "Chemické inženýrství",
-        "url": "https://www.poptavky.cz/poptavka/2174461-chemicke-inzenyrstvi",
+        "id": "poptavky:2179203",
+        "title": "Realizace výstavy",
+        "url": "https://www.poptavky.cz/poptavka/2179203-realizace-vystavy",
         "deadline": "2026-12-07T09:00:00.000Z",
         "archivedAt": "2026-12-07T09:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavky:2181559",
+        "title": "Ttisk periodika včetně distribuce",
+        "url": "https://www.poptavky.cz/poptavka/2181559-ttisk-periodika-vcetne-distribuce",
+        "deadline": "2026-12-07T09:00:00.000Z",
+        "archivedAt": "2026-12-07T09:00:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "nen:N006/26/V00038638",
+        "title": "Výroba zpravodajských videoreportáží a fotodokumentace pro obec Petrovice u Karviné v období 2027 - 2030",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038638",
+        "deadline": "2026-12-07T09:00:00.000Z",
+        "archivedAt": "2026-12-07T09:00:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta již uplynula."
       },
       {
         "id": "poptavky:2179641",
@@ -3172,15 +3171,6 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "ted:768375-2026",
-        "title": "Technické a organizační zajištění akcí OPŽP a OPST 2027 - 2029",
-        "url": "https://ted.europa.eu/cs/notice/-/detail/768375-2026",
-        "deadline": "2026-12-07T07:00:00.000Z",
-        "archivedAt": "2026-12-07T07:00:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta již uplynula."
-      },
-      {
         "id": "nen:N006/26/V00021404",
         "title": "Technické a organizační zajištění akcí OPŽP a OPST 2027 - 2029",
         "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00021404",
@@ -3190,45 +3180,18 @@
         "reason": "Lhůta již uplynula."
       },
       {
-        "id": "poptavej:VZ106100",
-        "title": "Monitoring médií",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ106100/monitoring-medii",
-        "deadline": "2026-12-04T22:59:00.000Z",
-        "archivedAt": "2026-12-04T22:59:00.000Z",
+        "id": "ted:768375-2026",
+        "title": "Technické a organizační zajištění akcí OPŽP a OPST 2027 - 2029",
+        "url": "https://ted.europa.eu/cs/notice/-/detail/768375-2026",
+        "deadline": "2026-12-07T07:00:00.000Z",
+        "archivedAt": "2026-12-07T07:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+        "reason": "Lhůta již uplynula."
       },
       {
-        "id": "poptavej:VZ913956",
-        "title": "Dodávka tiskovin",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ913956/dodavka-tiskovin",
-        "deadline": "2026-12-04T22:59:00.000Z",
-        "archivedAt": "2026-12-04T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ579778",
-        "title": "Dospělá trika – sítotisk",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ579778/dospela-trika-sitotisk",
-        "deadline": "2026-12-04T22:59:00.000Z",
-        "archivedAt": "2026-12-04T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ093003",
-        "title": "Tašky - sítotisk",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ093003/tasky-sitotisk",
-        "deadline": "2026-12-04T22:59:00.000Z",
-        "archivedAt": "2026-12-04T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ786325",
-        "title": "Dětská trika – sítotisk",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ786325/detska-trika-sitotisk",
+        "id": "poptavej:VZ864716",
+        "title": "Správa webu",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ864716/sprava-webu",
         "deadline": "2026-12-04T22:59:00.000Z",
         "archivedAt": "2026-12-04T22:59:00.000Z",
         "status": "expired",
@@ -3244,9 +3207,45 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ864716",
-        "title": "Správa webu",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ864716/sprava-webu",
+        "id": "poptavej:VZ786325",
+        "title": "Dětská trika – sítotisk",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ786325/detska-trika-sitotisk",
+        "deadline": "2026-12-04T22:59:00.000Z",
+        "archivedAt": "2026-12-04T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ093003",
+        "title": "Tašky - sítotisk",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ093003/tasky-sitotisk",
+        "deadline": "2026-12-04T22:59:00.000Z",
+        "archivedAt": "2026-12-04T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ579778",
+        "title": "Dospělá trika – sítotisk",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ579778/dospela-trika-sitotisk",
+        "deadline": "2026-12-04T22:59:00.000Z",
+        "archivedAt": "2026-12-04T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ913956",
+        "title": "Dodávka tiskovin",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ913956/dodavka-tiskovin",
+        "deadline": "2026-12-04T22:59:00.000Z",
+        "archivedAt": "2026-12-04T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ106100",
+        "title": "Monitoring médií",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ106100/monitoring-medii",
         "deadline": "2026-12-04T22:59:00.000Z",
         "archivedAt": "2026-12-04T22:59:00.000Z",
         "status": "expired",
@@ -3262,13 +3261,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "nen:N006/26/V00038439",
-        "title": "Poptávkové řízení - Monitoring médií",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038439",
+        "id": "poptavky:2174203",
+        "title": "Dodávka tiskovin pro Národní muzeum",
+        "url": "https://www.poptavky.cz/poptavka/2174203-dodavka-tiskovin-pro-narodni-muzeum",
         "deadline": "2026-12-04T09:00:00.000Z",
         "archivedAt": "2026-12-04T09:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta již uplynula."
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "poptavky:2175289",
@@ -3280,13 +3279,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2174203",
-        "title": "Dodávka tiskovin pro Národní muzeum",
-        "url": "https://www.poptavky.cz/poptavka/2174203-dodavka-tiskovin-pro-narodni-muzeum",
+        "id": "nen:N006/26/V00038439",
+        "title": "Poptávkové řízení - Monitoring médií",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038439",
         "deadline": "2026-12-04T09:00:00.000Z",
         "archivedAt": "2026-12-04T09:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+        "reason": "Lhůta již uplynula."
       },
       {
         "id": "poptavky:2185171",
@@ -3316,41 +3315,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "nen:N006/22/V00022428",
-        "title": "Nákup fotografické a videokomunikační techniky",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00022428",
-        "status": "unverified",
-        "archivedAt": "2026-12-03T20:39:10.895Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/16/V00001067",
-        "title": "Reklamní kampaň Vinobraní na Pražském hradě 2016",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-16-V00001067",
-        "status": "unverified",
-        "archivedAt": "2026-12-03T20:39:10.895Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00012881",
-        "title": "Nákup reprodukčního a projekčního vybavení",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00012881",
-        "status": "unverified",
-        "archivedAt": "2026-12-03T20:39:10.895Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00032530",
-        "title": "Dodavatel produkčních služeb pro r. 2027 a 2028",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032530",
-        "status": "unverified",
-        "archivedAt": "2026-12-03T20:39:10.895Z",
-        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
-      },
-      {
-        "id": "nen:N006/26/V00030276",
-        "title": "NMVP, Kolibiska – objekt pro multimediální prezentaci, Identifikační číslo 134V151000170",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030276",
+        "id": "nen:N006/26/V00034664",
+        "title": "Podpora stávajícího on premise řešení audiovizuálních (AVK) konferencí  ",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00034664",
         "status": "unverified",
         "archivedAt": "2026-12-03T20:39:10.895Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
@@ -3364,9 +3331,41 @@
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
       },
       {
-        "id": "nen:N006/26/V00034664",
-        "title": "Podpora stávajícího on premise řešení audiovizuálních (AVK) konferencí  ",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00034664",
+        "id": "nen:N006/26/V00030276",
+        "title": "NMVP, Kolibiska – objekt pro multimediální prezentaci, Identifikační číslo 134V151000170",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030276",
+        "status": "unverified",
+        "archivedAt": "2026-12-03T20:39:10.895Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/26/V00032530",
+        "title": "Dodavatel produkčních služeb pro r. 2027 a 2028",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032530",
+        "status": "unverified",
+        "archivedAt": "2026-12-03T20:39:10.895Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/26/V00012881",
+        "title": "Nákup reprodukčního a projekčního vybavení",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00012881",
+        "status": "unverified",
+        "archivedAt": "2026-12-03T20:39:10.895Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/16/V00001067",
+        "title": "Reklamní kampaň Vinobraní na Pražském hradě 2016",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-16-V00001067",
+        "status": "unverified",
+        "archivedAt": "2026-12-03T20:39:10.895Z",
+        "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
+      },
+      {
+        "id": "nen:N006/22/V00022428",
+        "title": "Nákup fotografické a videokomunikační techniky",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-V00022428",
         "status": "unverified",
         "archivedAt": "2026-12-03T20:39:10.895Z",
         "reason": "Zdroj neposkytl detail (1 pokusů). HTTP 503"
@@ -3390,15 +3389,6 @@
         "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
       },
       {
-        "id": "official-profile:P26V00000072",
-        "title": "Zajištění realizace marketingové strategie pro rok 2027",
-        "url": "https://www.e-zakazky.cz/profil-zadavatele/01d47fe3-916b-4869-bc75-c097dc0eefe1/zakazka/P26V00000072",
-        "deadline": "2026-12-03T09:00:00.000Z",
-        "archivedAt": "2026-12-03T09:00:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta již uplynula."
-      },
-      {
         "id": "poptavky:2170881",
         "title": "Dodávka tiskových služeb – plakáty a velkoplošný tisk",
         "url": "https://www.poptavky.cz/poptavka/2170881-dodavka-tiskovych-sluzeb-plakaty-a-velkoplosny-tisk",
@@ -3406,6 +3396,15 @@
         "archivedAt": "2026-12-03T09:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "official-profile:P26V00000072",
+        "title": "Zajištění realizace marketingové strategie pro rok 2027",
+        "url": "https://www.e-zakazky.cz/profil-zadavatele/01d47fe3-916b-4869-bc75-c097dc0eefe1/zakazka/P26V00000072",
+        "deadline": "2026-12-03T09:00:00.000Z",
+        "archivedAt": "2026-12-03T09:00:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta již uplynula."
       },
       {
         "id": "poptavky:2176465",
@@ -3462,10 +3461,10 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2175303",
-        "title": "Poptávám: výrobu a dodání medailí, 1.000 ks",
-        "url": "https://www.poptavky.cz/poptavka/2175303-poptavam-vyrobu-a-dodani-medaili-1000-ks",
-        "deadline": null,
+        "id": "poptavky:2175283",
+        "title": "Dodávka a další služby distributora zahraničních periodik",
+        "url": "https://www.poptavky.cz/poptavka/2175283-dodavka-a-dalsi-sluzby-distributora-zahranicnich-periodik",
+        "deadline": "2026-12-02T11:00:00.000Z",
         "archivedAt": "2026-12-02T11:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
@@ -3480,10 +3479,10 @@
         "reason": "Originál se nepodařilo jednoznačně ověřit po opakovaných pokusech. Vyžaduje kontrolu zdroje."
       },
       {
-        "id": "poptavky:2175283",
-        "title": "Dodávka a další služby distributora zahraničních periodik",
-        "url": "https://www.poptavky.cz/poptavka/2175283-dodavka-a-dalsi-sluzby-distributora-zahranicnich-periodik",
-        "deadline": "2026-12-02T11:00:00.000Z",
+        "id": "poptavky:2175303",
+        "title": "Poptávám: výrobu a dodání medailí, 1.000 ks",
+        "url": "https://www.poptavky.cz/poptavka/2175303-poptavam-vyrobu-a-dodani-medaili-1000-ks",
+        "deadline": null,
         "archivedAt": "2026-12-02T11:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
@@ -3507,9 +3506,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ468975",
-        "title": "Grafické a ilustrační zpracování didaktických materiálů",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ468975/graficke-a-ilustracni-zpracovani-didaktickych-materialu",
+        "id": "poptavej:VZ108729",
+        "title": "Dodávka razítek",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ108729/dodavka-razitek",
         "deadline": "2026-12-01T22:59:00.000Z",
         "archivedAt": "2026-12-01T22:59:00.000Z",
         "status": "expired",
@@ -3525,36 +3524,18 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ108729",
-        "title": "Dodávka razítek",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ108729/dodavka-razitek",
+        "id": "poptavej:VZ468975",
+        "title": "Grafické a ilustrační zpracování didaktických materiálů",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ468975/graficke-a-ilustracni-zpracovani-didaktickych-materialu",
         "deadline": "2026-12-01T22:59:00.000Z",
         "archivedAt": "2026-12-01T22:59:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "ted:813301-2026",
-        "title": "Dynamický nákupní systém – Nákup mediálního prostoru",
-        "url": "https://ted.europa.eu/cs/notice/-/detail/813301-2026",
-        "deadline": null,
-        "archivedAt": "2026-12-01T22:52:24.746Z",
-        "status": "inactive",
-        "reason": "Rámec DNS bez doložené otevřené lhůty. Samostatnou výzvu posuzujeme zvlášť."
-      },
-      {
-        "id": "mediaguru:https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
-        "title": "Pivovary Zubr hledají PR agenturu pro český a slovenský trh",
-        "url": "https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
-        "deadline": null,
-        "archivedAt": "2026-12-01T22:52:24.746Z",
-        "status": "expired",
-        "reason": "Bez doložené lhůty a mimo období pro nové příležitosti."
-      },
-      {
-        "id": "ted:774958-2026",
+        "id": "ted:742978-2026",
         "title": "DNS – Komunikační a marketingové aktivity",
-        "url": "https://ted.europa.eu/cs/notice/-/detail/774958-2026",
+        "url": "https://ted.europa.eu/cs/notice/-/detail/742978-2026",
         "deadline": null,
         "archivedAt": "2026-12-01T22:52:24.746Z",
         "status": "inactive",
@@ -3570,9 +3551,27 @@
         "reason": "NEN nedokládá otevřenou lhůtu pro podání."
       },
       {
-        "id": "ted:742978-2026",
+        "id": "ted:774958-2026",
         "title": "DNS – Komunikační a marketingové aktivity",
-        "url": "https://ted.europa.eu/cs/notice/-/detail/742978-2026",
+        "url": "https://ted.europa.eu/cs/notice/-/detail/774958-2026",
+        "deadline": null,
+        "archivedAt": "2026-12-01T22:52:24.746Z",
+        "status": "inactive",
+        "reason": "Rámec DNS bez doložené otevřené lhůty. Samostatnou výzvu posuzujeme zvlášť."
+      },
+      {
+        "id": "mediaguru:https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
+        "title": "Pivovary Zubr hledají PR agenturu pro český a slovenský trh",
+        "url": "https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
+        "deadline": null,
+        "archivedAt": "2026-12-01T22:52:24.746Z",
+        "status": "expired",
+        "reason": "Bez doložené lhůty a mimo období pro nové příležitosti."
+      },
+      {
+        "id": "ted:813301-2026",
+        "title": "Dynamický nákupní systém – Nákup mediálního prostoru",
+        "url": "https://ted.europa.eu/cs/notice/-/detail/813301-2026",
         "deadline": null,
         "archivedAt": "2026-12-01T22:52:24.746Z",
         "status": "inactive",
@@ -3615,45 +3614,9 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2152136",
-        "title": "PTK Eventy - Zajištění mediálního prostoru a marketingového plnění v rámci významných sportovních a kulturních akcí v roce 2027",
-        "url": "https://www.poptavky.cz/poptavka/2152136-ptk-eventy-zajisteni-medialniho-prostoru-a-marketingoveho-plneni-v-ramci-vyznamnych-sportovnich-a-kulturnich-akci-v-roce-2027",
-        "deadline": "2026-11-30T22:59:00.000Z",
-        "archivedAt": "2026-11-30T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ422905",
-        "title": "Kampaň - vytvoření komunikační strategie",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ422905/kampan-vytvoreni-komunikacni-strategie",
-        "deadline": "2026-11-30T22:59:00.000Z",
-        "archivedAt": "2026-11-30T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ121484",
-        "title": "Komplexní realizace a správa akviziční kampaně přes digitální kanály",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ121484/komplexni-realizace-a-sprava-akvizicni-kampane-pres-digitalni-kanaly",
-        "deadline": "2026-11-30T22:59:00.000Z",
-        "archivedAt": "2026-11-30T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ451105",
-        "title": "Marketingová kampaň - přeshraniční projekt",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ451105/marketingova-kampan-preshranicni-projekt",
-        "deadline": "2026-11-30T22:59:00.000Z",
-        "archivedAt": "2026-11-30T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavej:VZ271539",
-        "title": "Tiskopisy pro poštovní provoz",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ271539/tiskopisy-pro-postovni-provoz",
+        "id": "poptavej:VZ265032",
+        "title": "Reklamní předměty",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ265032/reklamni-predmety",
         "deadline": "2026-11-30T22:59:00.000Z",
         "archivedAt": "2026-11-30T22:59:00.000Z",
         "status": "expired",
@@ -3669,20 +3632,47 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ265032",
-        "title": "Reklamní předměty",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ265032/reklamni-predmety",
+        "id": "poptavej:VZ271539",
+        "title": "Tiskopisy pro poštovní provoz",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ271539/tiskopisy-pro-postovni-provoz",
         "deadline": "2026-11-30T22:59:00.000Z",
         "archivedAt": "2026-11-30T22:59:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2172551",
-        "title": "Poptávám: reklamní polepy na výlohu, 9 x 3 m",
-        "url": "https://www.poptavky.cz/poptavka/2172551-poptavam-reklamni-polepy-na-vylohu-9-x-3-m",
-        "deadline": null,
-        "archivedAt": "2026-11-30T15:15:00.000Z",
+        "id": "poptavej:VZ451105",
+        "title": "Marketingová kampaň - přeshraniční projekt",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ451105/marketingova-kampan-preshranicni-projekt",
+        "deadline": "2026-11-30T22:59:00.000Z",
+        "archivedAt": "2026-11-30T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ121484",
+        "title": "Komplexní realizace a správa akviziční kampaně přes digitální kanály",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ121484/komplexni-realizace-a-sprava-akvizicni-kampane-pres-digitalni-kanaly",
+        "deadline": "2026-11-30T22:59:00.000Z",
+        "archivedAt": "2026-11-30T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavej:VZ422905",
+        "title": "Kampaň - vytvoření komunikační strategie",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ422905/kampan-vytvoreni-komunikacni-strategie",
+        "deadline": "2026-11-30T22:59:00.000Z",
+        "archivedAt": "2026-11-30T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavky:2152136",
+        "title": "PTK Eventy - Zajištění mediálního prostoru a marketingového plnění v rámci významných sportovních a kulturních akcí v roce 2027",
+        "url": "https://www.poptavky.cz/poptavka/2152136-ptk-eventy-zajisteni-medialniho-prostoru-a-marketingoveho-plneni-v-ramci-vyznamnych-sportovnich-a-kulturnich-akci-v-roce-2027",
+        "deadline": "2026-11-30T22:59:00.000Z",
+        "archivedAt": "2026-11-30T22:59:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
@@ -3690,6 +3680,15 @@
         "id": "poptavky:2172523",
         "title": "Poptávám: tisk samolepek, 200 ks",
         "url": "https://www.poptavky.cz/poptavka/2172523-poptavam-tisk-samolepek-200-ks",
+        "deadline": null,
+        "archivedAt": "2026-11-30T15:15:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+      },
+      {
+        "id": "poptavky:2172551",
+        "title": "Poptávám: reklamní polepy na výlohu, 9 x 3 m",
+        "url": "https://www.poptavky.cz/poptavka/2172551-poptavam-reklamni-polepy-na-vylohu-9-x-3-m",
         "deadline": null,
         "archivedAt": "2026-11-30T15:15:00.000Z",
         "status": "expired",
@@ -3723,13 +3722,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "tenderarena:P26V00350436",
-        "title": "Marketingová kampaň - přeshraniční projekt Gotická stezka, ATCZ00122",
-        "url": "https://tenderarena.cz/dodavatel/zakazka/929711",
+        "id": "poptavky:2161088",
+        "title": "Marketingová kampaň",
+        "url": "https://www.poptavky.cz/poptavka/2161088-marketingova-kampan",
         "deadline": "2026-11-30T10:00:00.000Z",
         "archivedAt": "2026-11-30T10:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta již uplynula."
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "zakazky-gov:RVZ2600298722",
@@ -3741,22 +3740,22 @@
         "reason": "Lhůta již uplynula."
       },
       {
-        "id": "poptavky:2161088",
-        "title": "Marketingová kampaň",
-        "url": "https://www.poptavky.cz/poptavka/2161088-marketingova-kampan",
+        "id": "tenderarena:P26V00350436",
+        "title": "Marketingová kampaň - přeshraniční projekt Gotická stezka, ATCZ00122",
+        "url": "https://tenderarena.cz/dodavatel/zakazka/929711",
         "deadline": "2026-11-30T10:00:00.000Z",
         "archivedAt": "2026-11-30T10:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+        "reason": "Lhůta již uplynula."
       },
       {
-        "id": "nen:N006/26/V00036531",
-        "title": "Kampaň 2027",
-        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036531",
+        "id": "poptavky:2170935",
+        "title": "Poptávkové řízení - Reklamní předměty ÚVN II",
+        "url": "https://www.poptavky.cz/poptavka/2170935-poptavkove-rizeni-reklamni-predmety-uvn-ii",
         "deadline": "2026-11-30T09:00:00.000Z",
         "archivedAt": "2026-11-30T09:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta již uplynula."
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "poptavky:2164051",
@@ -3768,13 +3767,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2170935",
-        "title": "Poptávkové řízení - Reklamní předměty ÚVN II",
-        "url": "https://www.poptavky.cz/poptavka/2170935-poptavkove-rizeni-reklamni-predmety-uvn-ii",
+        "id": "nen:N006/26/V00036531",
+        "title": "Kampaň 2027",
+        "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036531",
         "deadline": "2026-11-30T09:00:00.000Z",
         "archivedAt": "2026-11-30T09:00:00.000Z",
         "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
+        "reason": "Lhůta již uplynula."
       },
       {
         "id": "poptavky:2179185",
@@ -3795,19 +3794,19 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "tenderarena:P26V00351640",
-        "title": "Zajištění inzertního a PR mediálního prostoru v rámci tištěných titulů MAFRA",
-        "url": "https://tenderarena.cz/dodavatel/zakazka/929264",
-        "deadline": "2026-12-14T11:00:00.000Z",
+        "id": "ted:807233-2026",
+        "title": "KOMPLETNÍ VÝROBA REGIONÁLNÍHO ČASOPISU STOP MČ PRAHA 13 PRO OBDOBÍ 2027-2029 VČETNĚ REALIZACE JEHO MULTIMEDIÁLNÍHO OBSAHU",
+        "url": "https://ted.europa.eu/cs/notice/-/detail/807233-2026",
+        "deadline": "2026-12-21T10:00:00.000Z",
         "archivedAt": "2026-11-27T14:00:38.286Z",
         "status": "expired",
         "reason": "Lhůta již uplynula."
       },
       {
-        "id": "ted:807233-2026",
-        "title": "KOMPLETNÍ VÝROBA REGIONÁLNÍHO ČASOPISU STOP MČ PRAHA 13 PRO OBDOBÍ 2027-2029 VČETNĚ REALIZACE JEHO MULTIMEDIÁLNÍHO OBSAHU",
-        "url": "https://ted.europa.eu/cs/notice/-/detail/807233-2026",
-        "deadline": "2026-12-21T10:00:00.000Z",
+        "id": "tenderarena:P26V00351640",
+        "title": "Zajištění inzertního a PR mediálního prostoru v rámci tištěných titulů MAFRA",
+        "url": "https://tenderarena.cz/dodavatel/zakazka/929264",
+        "deadline": "2026-12-14T11:00:00.000Z",
         "archivedAt": "2026-11-27T14:00:38.286Z",
         "status": "expired",
         "reason": "Lhůta již uplynula."
@@ -3831,19 +3830,19 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavej:VZ403332",
-        "title": "Zajištění inzertního a PR mediálního prostoru v rámci tištěných titulů",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ403332/zajisteni-inzertniho-a-pr-medialniho-prostoru-v-ramci-tistenych-titulu",
-        "deadline": "2026-12-14T22:59:00.000Z",
+        "id": "poptavej:VZ081943",
+        "title": "Zajištění komplexních služeb v oblasti náboru",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ081943/zajisteni-komplexnich-sluzeb-v-oblasti-naboru",
+        "deadline": "2026-12-08T22:59:00.000Z",
         "archivedAt": "2026-11-27T11:00:00.000Z",
         "status": "resolved",
         "reason": "Spojeno s ověřeným originálem."
       },
       {
-        "id": "poptavej:VZ081943",
-        "title": "Zajištění komplexních služeb v oblasti náboru",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ081943/zajisteni-komplexnich-sluzeb-v-oblasti-naboru",
-        "deadline": "2026-12-08T22:59:00.000Z",
+        "id": "poptavej:VZ403332",
+        "title": "Zajištění inzertního a PR mediálního prostoru v rámci tištěných titulů",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ403332/zajisteni-inzertniho-a-pr-medialniho-prostoru-v-ramci-tistenych-titulu",
+        "deadline": "2026-12-14T22:59:00.000Z",
         "archivedAt": "2026-11-27T11:00:00.000Z",
         "status": "resolved",
         "reason": "Spojeno s ověřeným originálem."
@@ -3885,18 +3884,18 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "tenderarena:P26V00349386",
+        "id": "zakazky-gov:RVZ2600295484",
         "title": "DNS – Komunikační a marketingové aktivity",
-        "url": "https://tenderarena.cz/dodavatel/zakazka/925983",
+        "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600295484",
         "deadline": "2026-11-26T09:00:00.000Z",
         "archivedAt": "2026-11-26T09:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta již uplynula."
       },
       {
-        "id": "zakazky-gov:RVZ2600295484",
+        "id": "tenderarena:P26V00349386",
         "title": "DNS – Komunikační a marketingové aktivity",
-        "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600295484",
+        "url": "https://tenderarena.cz/dodavatel/zakazka/925983",
         "deadline": "2026-11-26T09:00:00.000Z",
         "archivedAt": "2026-11-26T09:00:00.000Z",
         "status": "expired",
@@ -3912,15 +3911,6 @@
         "reason": "Předběžný popis nedokládá službu 4ALL. Znovu se posoudí při změně zdroje nebo pravidel."
       },
       {
-        "id": "poptavej:VZ150933",
-        "title": "Dodávka formulářů",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ150933/dodavka-formularu",
-        "deadline": "2026-11-25T22:59:00.000Z",
-        "archivedAt": "2026-11-25T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
         "id": "poptavej:VZ137128",
         "title": "Reklamní předměty",
         "url": "https://www.poptavej.cz/verejna-zakazka/VZ137128/reklamni-predmety",
@@ -3930,13 +3920,13 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "zakazky-gov:RVZ2600301861",
-        "title": "Cobrand letištního salónku na Terminálu 2 // The co-branding of the airport lounge at Terminal 2",
-        "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600301861",
-        "deadline": "2027-01-15T11:00:00.000Z",
-        "archivedAt": "2026-11-25T14:38:40.534Z",
-        "status": "rejected",
-        "reason": "Zadání hledá partnera pro spojení značek, nedokládá nákup agenturní služby."
+        "id": "poptavej:VZ150933",
+        "title": "Dodávka formulářů",
+        "url": "https://www.poptavej.cz/verejna-zakazka/VZ150933/dodavka-formularu",
+        "deadline": "2026-11-25T22:59:00.000Z",
+        "archivedAt": "2026-11-25T22:59:00.000Z",
+        "status": "expired",
+        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
         "id": "tenderarena:P26V00351440",
@@ -3946,6 +3936,15 @@
         "archivedAt": "2026-11-25T14:38:40.534Z",
         "status": "limited",
         "reason": "Zdroj zakázku v aktuálním sběru nepotvrdil."
+      },
+      {
+        "id": "zakazky-gov:RVZ2600301861",
+        "title": "Cobrand letištního salónku na Terminálu 2 // The co-branding of the airport lounge at Terminal 2",
+        "url": "https://zakazky.gov.cz/verejne-zakazky/detail-zakazky/RVZ2600301861",
+        "deadline": "2027-01-15T11:00:00.000Z",
+        "archivedAt": "2026-11-25T14:38:40.534Z",
+        "status": "rejected",
+        "reason": "Zadání hledá partnera pro spojení značek, nedokládá nákup agenturní služby."
       },
       {
         "id": "poptavky:2164387",
@@ -3975,18 +3974,18 @@
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2160070",
-        "title": "Dodávka formulářů",
-        "url": "https://www.poptavky.cz/poptavka/2160070-dodavka-formularu",
+        "id": "poptavky:2161489",
+        "title": "Poptávkové řízení - Reklamní předměty",
+        "url": "https://www.poptavky.cz/poptavka/2161489-poptavkove-rizeni-reklamni-predmety",
         "deadline": "2026-11-25T09:00:00.000Z",
         "archivedAt": "2026-11-25T09:00:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       },
       {
-        "id": "poptavky:2161489",
-        "title": "Poptávkové řízení - Reklamní předměty",
-        "url": "https://www.poptavky.cz/poptavka/2161489-poptavkove-rizeni-reklamni-predmety",
+        "id": "poptavky:2160070",
+        "title": "Dodávka formulářů",
+        "url": "https://www.poptavky.cz/poptavka/2160070-dodavka-formularu",
         "deadline": "2026-11-25T09:00:00.000Z",
         "archivedAt": "2026-11-25T09:00:00.000Z",
         "status": "expired",
@@ -4007,60 +4006,6 @@
         "url": "https://www.poptavky.cz/poptavka/2166585-poptavam-polep-vozu-audi-tt-1-auto",
         "deadline": null,
         "archivedAt": "2026-11-25T07:45:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavky:2144280",
-        "title": "Nová interaktivní expozice",
-        "url": "https://www.poptavky.cz/poptavka/2144280-nova-interaktivni-expozice",
-        "deadline": "2026-11-24T09:00:00.000Z",
-        "archivedAt": "2026-11-24T09:00:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavky:2172867",
-        "title": "Kampaň 2027",
-        "url": "https://www.poptavky.cz/poptavka/2172867-kampan-2027",
-        "deadline": "2026-11-30T09:00:00.000Z",
-        "archivedAt": "2026-11-24T06:07:00.000Z",
-        "status": "resolved",
-        "reason": "Spojeno s ověřeným originálem."
-      },
-      {
-        "id": "poptavky:2172763",
-        "title": "Dynamický nákupní systém – Nákup mediálního prostoru",
-        "url": "https://www.poptavky.cz/poptavka/2172763-dynamicky-nakupni-system-nakup-medialniho-prostoru",
-        "deadline": "2026-12-21T09:00:00.000Z",
-        "archivedAt": "2026-11-24T05:08:00.000Z",
-        "status": "resolved",
-        "reason": "Spojeno s ověřeným originálem."
-      },
-      {
-        "id": "poptavej:VZ390522",
-        "title": "Příprava galavečera",
-        "url": "https://www.poptavej.cz/verejna-zakazka/VZ390522/priprava-galavecera",
-        "deadline": "2026-11-23T22:59:00.000Z",
-        "archivedAt": "2026-11-23T22:59:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavky:2165733",
-        "title": "Poptávám: pronájem billboardu, 1 x",
-        "url": "https://www.poptavky.cz/poptavka/2165733-poptavam-pronajem-billboardu-1-x",
-        "deadline": null,
-        "archivedAt": "2026-11-23T15:30:00.000Z",
-        "status": "expired",
-        "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
-      },
-      {
-        "id": "poptavky:2165203",
-        "title": "Poptávám: potisk plavkoviny",
-        "url": "https://www.poptavky.cz/poptavka/2165203-poptavam-potisk-plavkoviny",
-        "deadline": null,
-        "archivedAt": "2026-11-23T11:45:00.000Z",
         "status": "expired",
         "reason": "Lhůta uplynula nebo je tip bez doložené lhůty starší než 7 dní."
       }

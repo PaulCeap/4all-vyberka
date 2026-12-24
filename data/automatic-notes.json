@@ -364,7 +364,7 @@
     }
   },
   "nen:N006/26/V00038139": {
-    "reviewedAt": "2026-12-23T11:39:53.435Z",
+    "reviewedAt": "2026-12-24T11:43:50.984Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4842398428",
       "https://nen.nipez.cz/file?id=4842398480",
@@ -376,52 +376,63 @@
     ],
     "method": "automatic-extraction",
     "reviewVersion": "2026-12-03-1",
-    "summary": "H04 | Produkční | 7008 | 0 | hodina | Produkční zajištění akcí v přípravě a na místě akce, koordinace personálu, techniky a logistiky.",
+    "summary": "Předmětem plnění není nákup mediálního prostoru (s výjimkou pronájmu ploch pro umístění propagačních prostředků podle odst. 2.6) ani dodávka reklamních předmětů.",
     "facts": [
       {
-        "text": "H04 | Produkční | 7008 | 0 | hodina | Produkční zajištění akcí v přípravě a na místě akce, koordinace personálu, techniky a logistiky.",
-        "url": "https://nen.nipez.cz/file?id=4842398480",
+        "text": "Předmětem plnění není nákup mediálního prostoru (s výjimkou pronájmu ploch pro umístění propagačních prostředků podle odst. 2.6) ani dodávka reklamních předmětů.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
         "kind": "scope"
       },
       {
-        "text": "P147 | Dokumenty k ochraně osobních údajů pro akci | 10 | 0 | sada | Příprava informací pro návštěvníky o zpracování osobních údajů na akci (fotografování a natáčení, rezervace, dotazníky, zdravotní vyšetření), informačních cedulí a formulářů souhlasů podle vzorů a pokynů zadavatele jako správce; pro jednu akci nebo sérii akcí se stejnými podmínkami.",
-        "url": "https://nen.nipez.cz/file?id=4842398480",
+        "text": "Účel Předmětem plnění je realizace marketingových aktivit Objednatele (dále též „211“), zejména akcí pro veřejnost, pro zaměstnavatele a pro klienty 211 včetně preventivních zdravotních vyšetření, odborných konferencí a seminářů, a výroba tiskovin, označení, vybavení akcí a další produkce.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
         "kind": "scope"
       },
       {
-        "text": "List „3a Košík tiskovin“ ukazuje modelový soubor typických tiskovin zadavatele za 36 měsíců, ze kterého se odvozují předpokládané počty na listu 3; slouží k informaci účastníka a nelze jej měnit.",
-        "url": "https://nen.nipez.cz/file?id=4842398480",
+        "text": "Dodavatel se zavazuje dodržovat požadavky Objednatele na kybernetickou bezpečnost a ochranu informací uvedené v příloze č. 5 rámcové dohody. pojištění Dodavatel je po celou dobu trvání rámcové dohody povinen mít sjednáno pojištění odpovědnosti za škodu způsobenou třetí osobě při výkonu činnosti, která je předmětem plnění, včetně akcí pro veřejnost, s pojistným plněním nejméně 10 000 000 Kč.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
         "kind": "delivery"
       },
       {
-        "text": "Kód | Položka | Předpokládaný počet za 36 měsíců | Jednotková cena (Kč bez DPH) | Cena za předpokládaný počet (Kč bez DPH) | Měrná jednotka | Specifikace položky – nutno dodržet Řízení a produkce H01 | Vedoucí realizačního týmu (account director) | 900 | 0 | hodina | Odpovědnost za plnění rámcové dohody, plánování a koordinace dílčích objednávek, komunikace se zadavatelem, kontrola kvality.",
-        "url": "https://nen.nipez.cz/file?id=4842398480",
+        "text": "Objednatel si v souladu s § 100 vyhrazuje tyto změny závazku: rámcovou dohodu ukončit písemnou výpovědí s výpovědní dobou 3 měsíců, a to bez sankce a bez nároku Dodavatele na náhradu ušlého zisku, jestliže v důsledku změny právních předpisů, přeměny Objednatele, změny jeho právního postavení, názvu, loga nebo vizuální identity nebo snížení prostředků určených na propagaci a marketing ve zdravotně pojistném plánu Objednatele nebude plnění v dosavadním rozsahu potřebné nebo je nebude možné financovat; Dodavateli náleží úhrada plnění poskytnutého do dne účinnosti změny nebo ukončení a prokazatelně vynaložených nákladů, které již nelze bezplatně stornovat; rozšířit předmět plnění specifikovaný v příloze č. 1 o plnění obdobného charakteru, které nebylo možné při zahájení Zadávacího řízení předvídat nebo specifikovat (např. z důvodu nových zákonných povinností; nebo spuštění nových marketingových akcí na základě rozhodnutí správní rady / generálního ředitele Objednatele; nebo v případě přeměny Objednatele nebo změny jeho právní",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
         "kind": "delivery"
       },
       {
-        "text": "Legenda zelená buňka = povinně vyplní účastník červené číslo na listu Souhrn nabídky = celková nabídková cena (hodnotí se) Příklad vyplnění: H02 Projektový manažer (account manager) | hodina | počet 3 600 | jednotková cena 950 | cena celkem se dopočítá: 3 420 000 Kč Souhrn nabídky – Produkce k zajištění preventivních zdravotních vyšetření Účastník (obchodní firma, IČO): | Doplní účastník Část | Kč bez DPH List 1 – Hodinové sazby (modelová varianta) | 0 List 2 – Jednotkové ceny produkce (modelová varianta) | 0 List 3 – Tiskoviny: skladebná cena (modelový košík) | 0 CELKOVÁ NABÍDKOVÁ CENA (hodnotí se v kritériu B) | 0 Kontrola vyplnění Nevyplněné zelené buňky (musí být 0) | 216 Nulové nebo záporné ceny (musí být 0) | 0 Stav | NEÚPLNÉ – doplňte Nabídka s nevyplněnou zelenou buňkou na listech „1 Hodinové sazby“, „2 Jednotkové ceny“ a „3 Tiskoviny“ nebo s nulovou či zápornou cenou nesplňuje zadávací podmínky zadavatele.",
-        "url": "https://nen.nipez.cz/file?id=4842398480",
+        "text": "Ubytování lze účtovat jen za podmínek odst. 9.3 Návrhu smlouvy: bez přirážky a agenturní provize, po předchozím schválení zadavatelem v dílčí objednávce nebo písemně a s doložením skutečné ceny kopií faktury třetí osoby; u položky nad 50 000 Kč bez DPH po předložení nejméně tří cenových nabídek.",
+        "url": "https://nen.nipez.cz/file?id=4864541847",
         "kind": "price"
       },
       {
-        "text": "• Hodinové sazby se účtují za skutečně odpracovaný čas po půlhodinách, bez minimálního rozsahu nasazení.",
-        "url": "https://nen.nipez.cz/file?id=4842398480",
-        "kind": "condition"
+        "text": "Objednatel je oprávněn odmítnout navrženou změnu složení realizačního týmu v případě, že nebudou splněny požadované kvalifikační předpoklady dle Přílohy č. 3 této rámcové dohody.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "qualification"
       },
       {
-        "text": "• Náklady na plnění třetích osob, která nelze ocenit jednotkovou cenou (pronájem prostor a pozemků, správní a jiné poplatky, parkovné a pronájem parkovacích stání (i pro tým zadavatele), očkovací látky, catering, účinkující, ubytování, poštovné, výlep plakátů na plakátovacích plochách, zdravotnický dozor akce, poplatky pořadatelům akcí třetích osob včetně partnerských a účastnických poplatků, pronájem reklamních ploch a prostor pro umístění propagačních prostředků), nejsou součástí nabídkové ceny; dodavatel je účtuje bez přirážky podle Návrhu smlouvy.",
-        "url": "https://nen.nipez.cz/file?id=4842398480",
+        "text": "Poddodavatele, jehož prostřednictvím Dodavatel prokázal kvalifikaci a kterého uvádí příloha č. 4, může Dodavatel nahradit pouze s předchozím písemným souhlasem Objednatele, a to poddodavatelem s alespoň rovnocennou kvalifikací.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "qualification"
+      },
+      {
+        "text": "Licenci podle odst. 11.1 poskytuje Dodavatel uzavřením rámcové dohody i k řešení modelového zadání, které je součástí nabídky.",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
         "kind": "submission"
+      },
+      {
+        "text": "Předpokládaný rozsah plnění Údaj je pouze orientační a pro Objednatele není závazný; Objednatel se nezavazuje odebrat plnění v tomto ani v jiném minimálním rozsahu (odst. 2.4).",
+        "url": "https://nen.nipez.cz/file?id=4842398485",
+        "kind": "condition"
       }
     ],
-    "complete": false,
-    "warnings": [
-      "Vysvetleni_ZD_č. 1_Produkce k zajištění preventivních zdravotních vyšetření.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
-      "Priloha č. VII ZD_Modelove zadani_produkcni.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
-      "Priloha č. IV ZD_Navrh smlouvy.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
-    ],
+    "value": {
+      "amount": 1500000,
+      "currency": "CZK"
+    },
+    "valueSource": "https://nen.nipez.cz/file?id=4842398485",
+    "complete": true,
+    "warnings": [],
     "coverage": {
-      "read": 4,
+      "read": 7,
       "selected": 7,
       "found": 10,
       "truncated": 0
@@ -717,7 +728,7 @@
     }
   },
   "nen:N006/26/V00041121": {
-    "reviewedAt": "2026-12-23T11:39:53.435Z",
+    "reviewedAt": "2026-12-24T11:43:50.984Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4863374961",
       "https://nen.nipez.cz/file?id=4863374975",
@@ -779,7 +790,7 @@
     "complete": false,
     "warnings": [
       "Libreto k výstavě Síla slova.doc: Starý DOC/RTF zatím neumíme bezpečně přečíst.",
-      "pudorys_sila_slova2.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
+      "pudorys_sila_slova2.pdf: Dokument nemá dost strojově čitelného textu."
     ],
     "coverage": {
       "read": 4,
@@ -789,7 +800,7 @@
     }
   },
   "nen:N006/26/V00038069": {
-    "reviewedAt": "2026-12-23T11:39:53.435Z",
+    "reviewedAt": "2026-12-24T11:43:50.984Z",
     "documentSnapshot": [
       "https://nen.nipez.cz/file?id=4864265104",
       "https://nen.nipez.cz/file?id=4864265122",
@@ -859,13 +870,10 @@
         "kind": "evaluation"
       }
     ],
-    "complete": false,
-    "warnings": [
-      "Příloha č. IX ZD_Kampaňový manuál 211.pdf: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba).",
-      "Priloha_VIII_ZD_Prohlaseni_o_zachovani_mlcenlivosti.docx: Zdroj místo dokumentu vrátil webovou stránku (přihlášení nebo chyba)."
-    ],
+    "complete": true,
+    "warnings": [],
     "coverage": {
-      "read": 5,
+      "read": 7,
       "selected": 7,
       "found": 10,
       "truncated": 0
