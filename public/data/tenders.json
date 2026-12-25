@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T11:43:50.984Z",
+  "generatedAt": "2026-12-25T11:40:03.060Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -18,13 +18,13 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 6,
+      "count": 1,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 4,
+      "count": 1,
       "warnings": []
     },
     {
@@ -37,7 +37,7 @@
     {
       "id": "ted",
       "ok": true,
-      "count": 625,
+      "count": 528,
       "warnings": []
     },
     {
@@ -151,7 +151,7 @@
       "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-09T18:03:45.408Z",
-      "lastSeenAt": "2026-12-24T11:43:50.984Z",
+      "lastSeenAt": "2026-12-25T11:40:03.060Z",
       "status": "open",
       "fingerprint": "a932f37322fd45f8d950",
       "relevance": {
@@ -168,7 +168,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 5
+        "deadlineDays": 4
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -263,7 +263,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 13
+        "deadlineDays": 12
       },
       "assessment": {
         "status": "needs-information",
@@ -377,7 +377,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 25
+        "deadlineDays": 24
       },
       "assessment": {
         "status": "needs-information",
@@ -459,7 +459,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 12
+        "deadlineDays": 11
       },
       "assessment": {
         "status": "needs-information",
@@ -570,7 +570,7 @@
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-24T11:43:50.984Z",
+      "lastSeenAt": "2026-12-25T11:40:03.060Z",
       "status": "open",
       "fingerprint": "46a6bcc330c438b319bf",
       "relevance": {
@@ -592,7 +592,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 28
+        "deadlineDays": 27
       },
       "assessment": {
         "status": "needs-information",
@@ -748,7 +748,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 33
+        "deadlineDays": 32
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -826,7 +826,7 @@
       "procedureType": "VEREJNA ZAKAZKA",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-18T10:39:38.196Z",
-      "lastSeenAt": "2026-12-24T11:43:50.984Z",
+      "lastSeenAt": "2026-12-25T11:40:03.060Z",
       "status": "open",
       "fingerprint": "a750fa73661baa08ca51",
       "relevance": {
@@ -843,7 +843,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 34
+        "deadlineDays": 33
       },
       "assessment": {
         "status": "needs-information",
@@ -984,7 +984,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 13
+        "deadlineDays": 12
       },
       "assessment": {
         "status": "needs-information",
@@ -1082,7 +1082,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-24T11:43:50.984Z",
+      "lastSeenAt": "2026-12-25T11:40:03.060Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -1099,7 +1099,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 13
+        "deadlineDays": 12
       },
       "assessment": {
         "status": "needs-information",
@@ -1170,7 +1170,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 15
+        "deadlineDays": 14
       },
       "assessment": {
         "status": "needs-information",
@@ -1263,7 +1263,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-24T11:43:50.984Z",
+      "lastSeenAt": "2026-12-25T11:40:03.060Z",
       "status": "open",
       "fingerprint": "3fbe02810f9cf599cc99",
       "relevance": {
@@ -1280,7 +1280,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 18
+        "deadlineDays": 17
       },
       "assessment": {
         "status": "needs-information",
@@ -1357,7 +1357,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 19
+        "deadlineDays": 18
       },
       "assessment": {
         "status": "needs-information",
@@ -1378,7 +1378,7 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-24T11:43:50.984Z",
+    "updatedAt": "2026-12-25T11:40:03.060Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
@@ -1391,8 +1391,8 @@
     "radar": {
       "pending": 2,
       "resolved": 10,
-      "rejected": 31,
-      "expired": 130,
+      "rejected": 28,
+      "expired": 127,
       "needs-verification": 9
     },
     "sources": [
