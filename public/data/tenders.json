@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T11:40:03.060Z",
+  "generatedAt": "2026-12-26T11:07:04.630Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -17,27 +17,46 @@
   "sources": [
     {
       "id": "zakazky-gov",
-      "ok": true,
-      "count": 1,
+      "ok": false,
+      "count": 0,
+      "error": "Zakázky GOV změnily formát odpovědi.",
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 80,
-      "warnings": [],
-      "retryQueue": []
+      "count": 79,
+      "warnings": [
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00004084: HTTP 503"
+      ],
+      "retryQueue": [
+        {
+          "code": "N006/25/V00004084",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00004084",
+          "title": "Provádění periodických preventivních prohlídek zařízení kuchyňského bloku",
+          "summary": {
+            "kod": "N006/25/V00004084",
+            "nazev": "Provádění periodických preventivních prohlídek zařízení kuchyňského bloku",
+            "zadavatelNazev": "Ministerstvo obrany",
+            "podaniLhuta": "2025-02-21T07:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-26T11:07:04.630Z",
+          "lastAttemptAt": "2026-12-26T11:07:04.630Z",
+          "error": "HTTP 503"
+        }
+      ]
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 528,
+      "count": 447,
       "warnings": []
     },
     {
@@ -151,7 +170,7 @@
       "procedureType": "Sluzby / Zjednodušené podlimitní řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-09T18:03:45.408Z",
-      "lastSeenAt": "2026-12-25T11:40:03.060Z",
+      "lastSeenAt": "2026-12-26T11:07:04.630Z",
       "status": "open",
       "fingerprint": "a932f37322fd45f8d950",
       "relevance": {
@@ -168,7 +187,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 4
+        "deadlineDays": 3
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -263,7 +282,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 12
+        "deadlineDays": 11
       },
       "assessment": {
         "status": "needs-information",
@@ -377,7 +396,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 24
+        "deadlineDays": 23
       },
       "assessment": {
         "status": "needs-information",
@@ -459,7 +478,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 11
+        "deadlineDays": 10
       },
       "assessment": {
         "status": "needs-information",
@@ -570,7 +589,7 @@
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-25T11:40:03.060Z",
+      "lastSeenAt": "2026-12-26T11:07:04.630Z",
       "status": "open",
       "fingerprint": "46a6bcc330c438b319bf",
       "relevance": {
@@ -592,7 +611,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 27
+        "deadlineDays": 26
       },
       "assessment": {
         "status": "needs-information",
@@ -748,7 +767,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 32
+        "deadlineDays": 31
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -826,7 +845,7 @@
       "procedureType": "VEREJNA ZAKAZKA",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-18T10:39:38.196Z",
-      "lastSeenAt": "2026-12-25T11:40:03.060Z",
+      "lastSeenAt": "2026-12-26T11:07:04.630Z",
       "status": "open",
       "fingerprint": "a750fa73661baa08ca51",
       "relevance": {
@@ -843,7 +862,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 33
+        "deadlineDays": 32
       },
       "assessment": {
         "status": "needs-information",
@@ -984,7 +1003,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 12
+        "deadlineDays": 11
       },
       "assessment": {
         "status": "needs-information",
@@ -1082,7 +1101,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-25T11:40:03.060Z",
+      "lastSeenAt": "2026-12-26T11:07:04.630Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -1099,7 +1118,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 12
+        "deadlineDays": 11
       },
       "assessment": {
         "status": "needs-information",
@@ -1170,7 +1189,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 14
+        "deadlineDays": 13
       },
       "assessment": {
         "status": "needs-information",
@@ -1263,7 +1282,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-25T11:40:03.060Z",
+      "lastSeenAt": "2026-12-26T11:07:04.630Z",
       "status": "open",
       "fingerprint": "3fbe02810f9cf599cc99",
       "relevance": {
@@ -1280,7 +1299,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 17
+        "deadlineDays": 16
       },
       "assessment": {
         "status": "needs-information",
@@ -1357,7 +1376,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 18
+        "deadlineDays": 17
       },
       "assessment": {
         "status": "needs-information",
@@ -1378,27 +1397,31 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-25T11:40:03.060Z",
+    "updatedAt": "2026-12-26T11:07:04.630Z",
     "status": "attention",
     "reviews": {
       "pending": 0,
       "retry": 0,
       "needs-review": 15,
       "reviewed": 3,
-      "expired": 18,
-      "inactive": 8
+      "expired": 16,
+      "inactive": 7
     },
     "radar": {
-      "pending": 2,
-      "resolved": 10,
-      "rejected": 28,
-      "expired": 127,
+      "pending": 3,
+      "resolved": 11,
+      "rejected": 30,
+      "expired": 122,
       "needs-verification": 9
     },
     "sources": [
       {
-        "id": "poptavej",
-        "error": "fetch failed"
+        "id": "zakazky-gov",
+        "error": "Zakázky GOV změnily formát odpovědi."
+      },
+      {
+        "id": "nen",
+        "error": "1 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
       }
     ],
     "items": [],
