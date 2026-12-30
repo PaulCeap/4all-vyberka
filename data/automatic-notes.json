@@ -103,31 +103,6 @@
       "truncated": 0
     }
   },
-  "nen:N006/26/V00036531": {
-    "reviewedAt": "2026-11-24T14:59:57.100Z",
-    "documentSnapshot": [
-      "https://nen.nipez.cz/file?id=4830480531",
-      "https://nen.nipez.cz/file?id=4832759144",
-      "https://nen.nipez.cz/file?id=4832759149"
-    ],
-    "method": "automatic-extraction",
-    "reviewVersion": "2026-10-24-2",
-    "summary": "Nákup mediálního prostoru není předmětem plnění této veřejné zakázky.",
-    "facts": [
-      {
-        "text": "Nákup mediálního prostoru není předmětem plnění této veřejné zakázky.",
-        "url": "https://nen.nipez.cz/file?id=4830480531",
-        "kind": "scope"
-      },
-      {
-        "text": "Dotaz č. 4 – Ceny médií a obsah mediálního rozpočtu 3 300 000 Kč (brief, str. 19 a 23; formulář, list „Specifikace produkce“, položka P09) a) Z jakých cen má uchazeč při výpočtu parametrů B2 vycházet: z ceníkových cen provozovatelů médií, nebo z odhadu reálně dosažitelných cen po slevách? b) Zahrnuje mediální rozpočet 3 300 000 Kč bez DPH i odměnu a poplatky dodavatele médií (agenturní odměna, ad serving, technologické poplatky, verifikace viditelnosti a bezpečnosti značky)? c) Zahrnuje tento rozpočet i poplatky vydavatelů za nativní a obsahové formáty (formulář uvádí u položky P09, že je „zajišťuje dodavatel médií“)? d) Smlouva (Příloha č. 1, část D) nezapočítává do tolerance „prokázanou změnu ceníků provozovatelů médií mezi podáním nabídky a vyhlášením dílčí zakázky“.",
-        "url": "https://nen.nipez.cz/file?id=4832759144",
-        "kind": "price"
-      }
-    ],
-    "complete": true,
-    "warnings": []
-  },
   "nen:N006/26/V00036742": {
     "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [

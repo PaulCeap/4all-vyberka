@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T12:50:07.768Z",
+  "generatedAt": "2026-12-30T12:00:24.922Z",
   "project": "4ALL Výběrka",
   "filters": {
     "minimumScore": 42,
@@ -10,7 +10,7 @@
     "total": 11,
     "newThisRun": 5,
     "strong": 2,
-    "closingSoon": 1,
+    "closingSoon": 4,
     "unresolvedOrigin": 0,
     "invalidRows": 0
   },
@@ -18,26 +18,77 @@
     {
       "id": "zakazky-gov",
       "ok": true,
-      "count": 41,
+      "count": 50,
       "warnings": []
     },
     {
       "id": "tenderarena",
       "ok": true,
-      "count": 27,
+      "count": 30,
       "warnings": []
     },
     {
       "id": "nen",
       "ok": true,
-      "count": 80,
-      "warnings": [],
-      "retryQueue": []
+      "count": 77,
+      "warnings": [
+        "Dotaz sociální sítě: https://nen.nipez.cz/verejne-zakazky/p%3Avz%3AstavZP%3Dneukoncena%26query%3Dsoci%C3%A1ln%C3%AD%20s%C3%ADt%C4%9B: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-P00000204: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00023927: HTTP 503",
+        "Detail: https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00021565: HTTP 503"
+      ],
+      "retryQueue": [
+        {
+          "code": "N006/22/P00000204",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-22-P00000204",
+          "title": "Předběžná tržní konzultace - Multimediální webové konzole jednacích sálů ",
+          "summary": {
+            "kod": "N006/22/P00000204",
+            "nazev": "Předběžná tržní konzultace - Multimediální webové konzole jednacích sálů ",
+            "zadavatelNazev": "Česká republika - Kancelář Poslanecké sněmovny",
+            "podaniLhuta": null
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-30T12:00:24.922Z",
+          "lastAttemptAt": "2026-12-30T12:00:24.922Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/21/V00023927",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00023927",
+          "title": "Provádění preventivní dezinsekce a deratizace depozitárních a výstavních prostor objektů NM 2021-2022",
+          "summary": {
+            "kod": "N006/21/V00023927",
+            "nazev": "Provádění preventivní dezinsekce a deratizace depozitárních a výstavních prostor objektů NM 2021-2022",
+            "zadavatelNazev": "Národní muzeum",
+            "podaniLhuta": null
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-30T12:00:24.922Z",
+          "lastAttemptAt": "2026-12-30T12:00:24.922Z",
+          "error": "HTTP 503"
+        },
+        {
+          "code": "N006/21/V00021565",
+          "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-21-V00021565",
+          "title": "Věznice Plzeň - Opravy, servis a preventivní prohlídky plošin - opakovaná výzva",
+          "summary": {
+            "kod": "N006/21/V00021565",
+            "nazev": "Věznice Plzeň - Opravy, servis a preventivní prohlídky plošin - opakovaná výzva",
+            "zadavatelNazev": "Vězeňská služba České republiky",
+            "podaniLhuta": "2021-09-01T09:00:00"
+          },
+          "attempts": 1,
+          "firstFailedAt": "2026-12-30T12:00:24.922Z",
+          "lastAttemptAt": "2026-12-30T12:00:24.922Z",
+          "error": "HTTP 503"
+        }
+      ]
     },
     {
       "id": "ted",
       "ok": true,
-      "count": 424,
+      "count": 364,
       "warnings": []
     },
     {
@@ -109,7 +160,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 8
+        "deadlineDays": 7
       },
       "assessment": {
         "status": "needs-information",
@@ -223,7 +274,7 @@
             "score": 80
           }
         ],
-        "deadlineDays": 20
+        "deadlineDays": 19
       },
       "assessment": {
         "status": "needs-information",
@@ -305,7 +356,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 7
+        "deadlineDays": 6
       },
       "assessment": {
         "status": "needs-information",
@@ -416,7 +467,7 @@
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-14T21:13:15.416Z",
-      "lastSeenAt": "2026-12-29T12:50:07.768Z",
+      "lastSeenAt": "2026-12-30T12:00:24.922Z",
       "status": "open",
       "fingerprint": "46a6bcc330c438b319bf",
       "relevance": {
@@ -438,7 +489,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 22
+        "deadlineDays": 21
       },
       "assessment": {
         "status": "needs-information",
@@ -594,7 +645,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 28
+        "deadlineDays": 27
       },
       "assessment": {
         "status": "ready-for-decision",
@@ -689,7 +740,7 @@
             "score": 65
           }
         ],
-        "deadlineDays": 29
+        "deadlineDays": 28
       },
       "assessment": {
         "status": "needs-information",
@@ -760,7 +811,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 8
+        "deadlineDays": 7
       },
       "assessment": {
         "status": "needs-information",
@@ -858,7 +909,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-02T22:41:09.378Z",
-      "lastSeenAt": "2026-12-29T12:50:07.768Z",
+      "lastSeenAt": "2026-12-30T12:00:24.922Z",
       "status": "open",
       "fingerprint": "02912075eef4d6738437",
       "relevance": {
@@ -875,7 +926,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 8
+        "deadlineDays": 7
       },
       "assessment": {
         "status": "needs-information",
@@ -946,7 +997,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 10
+        "deadlineDays": 9
       },
       "assessment": {
         "status": "needs-information",
@@ -1039,7 +1090,7 @@
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-03T04:00:38.112Z",
-      "lastSeenAt": "2026-12-29T12:50:07.768Z",
+      "lastSeenAt": "2026-12-30T12:00:24.922Z",
       "status": "open",
       "fingerprint": "3fbe02810f9cf599cc99",
       "relevance": {
@@ -1056,7 +1107,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 13
+        "deadlineDays": 12
       },
       "assessment": {
         "status": "needs-information",
@@ -1133,7 +1184,7 @@
             "score": 55
           }
         ],
-        "deadlineDays": 14
+        "deadlineDays": 13
       },
       "assessment": {
         "status": "needs-information",
@@ -1154,24 +1205,29 @@
     }
   ],
   "processing": {
-    "updatedAt": "2026-12-29T12:50:07.768Z",
-    "status": "ok",
+    "updatedAt": "2026-12-30T12:00:24.922Z",
+    "status": "attention",
     "reviews": {
       "pending": 0,
       "retry": 0,
       "needs-review": 12,
       "reviewed": 2,
-      "expired": 17,
+      "expired": 14,
       "inactive": 8
     },
     "radar": {
-      "pending": 0,
-      "resolved": 13,
-      "rejected": 28,
-      "expired": 122,
+      "pending": 1,
+      "resolved": 12,
+      "rejected": 25,
+      "expired": 120,
       "needs-verification": 8
     },
-    "sources": [],
+    "sources": [
+      {
+        "id": "nen",
+        "error": "4 dotazů nebo detailů se nepodařilo načíst; ostatní výsledky byly zpracovány."
+      }
+    ],
     "items": [],
     "history": []
   }
