@@ -1,18 +1,29 @@
 {
-  "updatedAt": "2026-12-30T12:00:24.922Z",
+  "updatedAt": "2026-12-31T12:30:34.192Z",
   "counts": {
     "pending": 0,
-    "retry": 0,
-    "needs-review": 12,
-    "reviewed": 2,
-    "expired": 14,
+    "retry": 2,
+    "needs-review": 11,
+    "reviewed": 0,
+    "expired": 15,
     "inactive": 8
   },
   "reviewedCount": 0,
-  "pendingCount": 0,
-  "attentionCount": 12,
-  "failedCount": 6,
-  "sourceErrors": [],
+  "pendingCount": 2,
+  "attentionCount": 11,
+  "failedCount": 8,
+  "sourceErrors": [
+    {
+      "id": "nen:N006/26/V00038069",
+      "title": "Rámcová dohoda strategie a plánování",
+      "error": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069/zadavaci-dokumentace: HTTP 503"
+    },
+    {
+      "id": "nen:N006/26/V00038139",
+      "title": "Produkce k zajištění preventivních zdravotních vyšetření",
+      "error": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139/zadavaci-dokumentace: HTTP 503"
+    }
+  ],
   "tenders": [
     {
       "id": "official-profile:P26V00000072",
@@ -166,7 +177,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z",
+      "updatedAt": "2026-12-31T12:30:34.192Z",
       "archivedAt": "2026-12-03T09:00:00.000Z"
     },
     {
@@ -268,7 +279,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "ted:742978-2026",
@@ -321,7 +332,7 @@
       "firstQueuedAt": "2026-10-27T09:54:11.118Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z",
+      "updatedAt": "2026-12-31T12:30:34.192Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -376,7 +387,7 @@
       "firstQueuedAt": "2026-11-03T12:04:45.535Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z",
+      "updatedAt": "2026-12-31T12:30:34.192Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -433,7 +444,7 @@
       "firstQueuedAt": "2026-11-06T12:15:04.866Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z",
+      "updatedAt": "2026-12-31T12:30:34.192Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -475,7 +486,7 @@
       "firstQueuedAt": "2026-11-07T11:11:24.717Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z",
+      "updatedAt": "2026-12-31T12:30:34.192Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -521,7 +532,7 @@
       "firstQueuedAt": "2026-11-10T12:48:31.920Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00036742",
@@ -569,7 +580,7 @@
       "firstQueuedAt": "2026-11-19T13:33:00.018Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00037809",
@@ -658,7 +669,7 @@
       "firstQueuedAt": "2026-11-23T14:57:51.375Z",
       "lastAttemptAt": "2026-12-17T11:05:44.728Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00038439",
@@ -708,7 +719,7 @@
       "firstQueuedAt": "2026-11-24T14:59:57.100Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600301861",
@@ -751,7 +762,7 @@
       "firstQueuedAt": "2026-11-25T14:38:40.534Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00038638",
@@ -827,7 +838,7 @@
       "firstQueuedAt": "2026-11-26T14:02:01.324Z",
       "lastAttemptAt": "2026-12-03T20:39:10.895Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600302572",
@@ -872,7 +883,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "ted:813301-2026",
@@ -930,7 +941,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": "2026-12-02T22:41:09.378Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z",
+      "updatedAt": "2026-12-31T12:30:34.192Z",
       "archivedAt": "2026-12-01T22:52:24.746Z"
     },
     {
@@ -1014,9 +1025,9 @@
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-30T12:00:24.922Z",
-      "lastSeenAt": "2026-12-30T12:00:24.922Z",
-      "status": "reviewed",
+      "firstSeenAt": "2026-12-31T12:30:34.192Z",
+      "lastSeenAt": "2026-12-31T12:30:34.192Z",
+      "status": "retry",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
@@ -1024,13 +1035,13 @@
       "candidateProfileUrls": [],
       "fingerprint": "02912075eef4d6738437",
       "signature": "4bd2c39529b30e2907f90c6a68b3314b4ca1000be2cc2c25c916c9f43f2c2e30",
-      "error": null,
-      "attempts": 1,
+      "error": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139/zadavaci-dokumentace: HTTP 503",
+      "attempts": 2,
       "archivedAt": null,
       "firstQueuedAt": "2026-12-02T22:41:09.378Z",
-      "lastAttemptAt": "2026-12-23T11:39:53.435Z",
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "lastAttemptAt": "2026-12-31T12:30:34.192Z",
+      "nextAttemptAt": "2026-12-31T16:30:34.192Z",
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "ted:840616-2026",
@@ -1092,7 +1103,7 @@
       "firstQueuedAt": "2026-12-03T04:00:38.112Z",
       "lastAttemptAt": "2026-12-11T21:05:28.236Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00039332",
@@ -1155,8 +1166,8 @@
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-30T12:00:24.922Z",
-      "lastSeenAt": "2026-12-30T12:00:24.922Z",
+      "firstSeenAt": "2026-12-31T12:30:34.192Z",
+      "lastSeenAt": "2026-12-31T12:30:34.192Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -1171,7 +1182,7 @@
       "firstQueuedAt": "2026-12-03T20:39:10.895Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "ted:768375-2026",
@@ -1230,7 +1241,7 @@
       "firstQueuedAt": "2026-12-05T13:30:31.781Z",
       "lastAttemptAt": "2026-12-05T13:30:31.781Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600304645",
@@ -1259,7 +1270,7 @@
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-07T15:46:19.318Z",
       "lastSeenAt": "2026-12-07T15:46:19.318Z",
-      "status": "needs-review",
+      "status": "expired",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
@@ -1267,13 +1278,13 @@
       "candidateProfileUrls": [],
       "fingerprint": "43c8874d38e325c2391a",
       "signature": "f2e7d753e617eb3999b6ddd4e903c6585af9cf181d33ff1d25da846503aeb784",
-      "error": "Posouzeno podle oznámení. Čitelné přílohy ve zdroji nejsou dostupné.",
+      "error": "Lhůta již uplynula.",
       "attempts": 0,
-      "archivedAt": null,
+      "archivedAt": "2026-12-31T12:00:00.000Z",
       "firstQueuedAt": "2026-12-07T15:46:19.318Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600305043",
@@ -1318,7 +1329,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00039897",
@@ -1397,7 +1408,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600304843",
@@ -1442,7 +1453,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00040051",
@@ -1501,7 +1512,7 @@
       "firstQueuedAt": "2026-12-09T18:03:45.408Z",
       "lastAttemptAt": "2026-12-28T13:26:49.620Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00039019",
@@ -1549,8 +1560,8 @@
       ],
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-30T12:00:24.922Z",
-      "lastSeenAt": "2026-12-30T12:00:24.922Z",
+      "firstSeenAt": "2026-12-31T12:30:34.192Z",
+      "lastSeenAt": "2026-12-31T12:30:34.192Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -1565,7 +1576,7 @@
       "firstQueuedAt": "2026-12-14T21:13:15.416Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "ted:864731-2026",
@@ -1620,7 +1631,7 @@
       "firstQueuedAt": "2026-12-14T21:13:15.416Z",
       "lastAttemptAt": "2026-12-14T21:13:15.416Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600306471",
@@ -1665,7 +1676,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600306342",
@@ -1710,7 +1721,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "mediaguru:https://www.mediaguru.cz/unilever-chysta-v-roce-2027-globalni-tendr-na-medialni-agentury",
@@ -1753,7 +1764,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307231",
@@ -1809,7 +1820,7 @@
       "firstQueuedAt": "2026-12-18T10:39:38.196Z",
       "lastAttemptAt": "2026-12-19T10:10:47.341Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "ted:880459-2026",
@@ -1866,7 +1877,7 @@
       "firstQueuedAt": "2026-12-18T10:39:38.196Z",
       "lastAttemptAt": "2026-12-18T10:39:38.196Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307530",
@@ -1909,7 +1920,7 @@
       "firstQueuedAt": "2026-12-21T12:01:35.341Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307787",
@@ -1952,7 +1963,7 @@
       "firstQueuedAt": "2026-12-22T11:50:15.497Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "ted:893679-2026",
@@ -2012,7 +2023,7 @@
       "firstQueuedAt": "2026-12-22T11:50:15.497Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00041121",
@@ -2096,7 +2107,7 @@
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
       "lastAttemptAt": "2026-12-24T11:43:50.984Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "nen:N006/26/V00038069",
@@ -2186,7 +2197,7 @@
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-22T11:50:15.497Z",
       "lastSeenAt": "2026-12-23T11:39:53.435Z",
-      "status": "reviewed",
+      "status": "retry",
       "discoverySource": "poptavej",
       "discoveryUrl": "https://www.poptavej.cz/verejna-zakazka/VZ528886/ramcova-dohoda-strategie-a-planovani",
       "originStatus": "resolved",
@@ -2194,13 +2205,13 @@
       "candidateProfileUrls": [],
       "fingerprint": "8a7184598f18ed9b3a55",
       "signature": "777e5ffdb783066fceef807306654cef15428424c220bd0d116215e8e17716a2",
-      "error": null,
-      "attempts": 1,
+      "error": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069/zadavaci-dokumentace: HTTP 503",
+      "attempts": 2,
       "archivedAt": null,
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
-      "lastAttemptAt": "2026-12-23T11:39:53.435Z",
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "lastAttemptAt": "2026-12-31T12:30:34.192Z",
+      "nextAttemptAt": "2026-12-31T16:30:34.192Z",
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     },
     {
       "id": "ted:896544-2026",
@@ -2238,8 +2249,8 @@
       ],
       "procedureType": "services, services, services, services, services, services",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-30T12:00:24.922Z",
-      "lastSeenAt": "2026-12-30T12:00:24.922Z",
+      "firstSeenAt": "2026-12-31T12:30:34.192Z",
+      "lastSeenAt": "2026-12-31T12:30:34.192Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -2256,7 +2267,7 @@
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
       "lastAttemptAt": "2026-12-23T11:39:53.435Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-30T12:00:24.922Z"
+      "updatedAt": "2026-12-31T12:30:34.192Z"
     }
   ]
 }
