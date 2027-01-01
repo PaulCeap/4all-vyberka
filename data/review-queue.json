@@ -1,29 +1,18 @@
 {
-  "updatedAt": "2026-12-31T12:30:34.192Z",
+  "updatedAt": "2027-01-01T12:58:14.068Z",
   "counts": {
     "pending": 0,
-    "retry": 2,
-    "needs-review": 11,
-    "reviewed": 0,
-    "expired": 15,
-    "inactive": 8
+    "retry": 0,
+    "needs-review": 10,
+    "reviewed": 2,
+    "expired": 14,
+    "inactive": 5
   },
   "reviewedCount": 0,
-  "pendingCount": 2,
-  "attentionCount": 11,
-  "failedCount": 8,
-  "sourceErrors": [
-    {
-      "id": "nen:N006/26/V00038069",
-      "title": "Rámcová dohoda strategie a plánování",
-      "error": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069/zadavaci-dokumentace: HTTP 503"
-    },
-    {
-      "id": "nen:N006/26/V00038139",
-      "title": "Produkce k zajištění preventivních zdravotních vyšetření",
-      "error": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139/zadavaci-dokumentace: HTTP 503"
-    }
-  ],
+  "pendingCount": 0,
+  "attentionCount": 10,
+  "failedCount": 5,
+  "sourceErrors": [],
   "tenders": [
     {
       "id": "official-profile:P26V00000072",
@@ -177,7 +166,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z",
+      "updatedAt": "2027-01-01T12:58:14.068Z",
       "archivedAt": "2026-12-03T09:00:00.000Z"
     },
     {
@@ -279,215 +268,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
-    },
-    {
-      "id": "ted:742978-2026",
-      "source": "ted",
-      "sourceId": "742978-2026",
-      "url": "https://ted.europa.eu/cs/notice/-/detail/742978-2026",
-      "title": "DNS – Komunikační a marketingové aktivity",
-      "buyer": "Ministerstvo zdravotnictví",
-      "summary": "Předmětem této veřejné zakázky je zavedení dynamického nákupního systému za účelem zajišťování komunikačních a marketingových aktivit podporujících informovanost, vzdělávání a osvětu odborné i laické veřejnosti v oblasti digitalizace zdravotnictví a projektů realizovaných Národním centrem elektronického zdravotnictví (NCEZ). Předmětem plnění dílčích veřejných zakázek zadávaných v rámci DNS bude poskytování služeb odpovídajících jednotlivým kategoriím DNS dle aktuálních potřeb zadavatele. Jednotlivé kategorie DNS představují okruhy komunikačních a marketingových aktivit, jejichž podrobnější vymezení je uvedeno v kapitole 3.2 této zadávací dokumentace. Dílčí veřejné zakázky budou zadávány v rámci jednotlivých kategorií DNS podle aktuálních potřeb zadavatele. Zadavatel může současně zadávat veřejné zakázky ve více kategoriích DNS. Podrobná specifikace předmětu plnění, rozsahu požadovaných služeb, technických podmínek, obchodních podmínek a dalších požadavků bude vždy uvedena ve výzvě k podání nabídek dle § 141 ZZVZ a jejích přílohách. DNS je rozdělen do následujících pěti kategorií: - Kategorie 1 – Produkce audiovizuálního obsahu - Kategorie 2 – Organizace komunikačních a prezentačních akcí - Kategorie 3 – Tvorba informačních, edukačních a propagačních materiálů - Kategorie 4 – Mediální komunikace a marketingové kampaně - Kategorie 5 – Odborné kapacity pro komunikační a marketingové aktivity Kategorie 4 – Mediální komunikace a marketingové kampaně Předmětem kategorie je návrh, příprava, realizace a vyhodnocování komunikačních a marketingových kampaní, včetně komunikačních strategií, mediálního plánování, nákupu mediálního prostoru, správy kampaní, komunikace na sociálních sítích, public relations, media relations, monitoringu médií a vyhodnocování komunikačních aktivit. Kategorie 5 – Odborné kapacity pro komunikační a marketingové aktivity Předmětem kategorie je poskytování odborných kapacit pro zajištění komunikačních a marketingových aktivit zadavatele, zejména v oblasti komunikace a marketingu, tvorby obsahu, grafického a vizuálního zpracování, vzdělávání, e-learningu, médií a dalších souvisejících činností podle aktuálních potřeb zadavatele. Přehled odborných kapacit včetně požadavků na vlastnosti jednotlivých odborných kapacit zadavatel stanoví v příloze č. 2 zadávací dokumentace pro zadávání veřejných zakázek v dynamickém nákupním systému. V této příloze jsou definovány minimální požadavky zadavatele na vlastnosti odborných kapacit a způsob jejich splnění (prokázání) dodavatelem v rámci jednotlivých výzev k podání nabídek v rámci DNS. Zadavatel upozorňuje, že jednotlivé odborné kapacity mohou být požadovány jako jednotlivec nebo tým. Každá fyzická osoba, prostřednictvím které dodavatel prokazuje splnění požadavků na vlastnosti konkrétní odborné kapacity, musí kumulativně splňovat všechny požadavky stanovené pro danou odbornou kapacitu. Kategorie 3 – Tvorba informačních, edukačních a propagačních materiálů Předmětem kategorie je návrh, grafické zpracování, výroba a distribuce informačních, edukačních a propagačních materiálů v tištěné i elektronické podobě, zejména letáků, brožur, plakátů, infografik, prezentací, uživatelských návodů, instruktážních materiálů, metodických podkladů a dalších komunikačních výstupů. Kategorie 2 – Organizace komunikačních a prezentačních akcí Předmětem kategorie je příprava, organizační, produkční a technické zajištění konferencí, seminářů, workshopů, kulatých stolů, webinářů, tiskových konferencí, prezentačních akcí, infostánků a dalších obdobných akcí. Kategorie 1 – Produkce audiovizuálního obsahu Předmětem kategorie je tvorba audiovizuálních výstupů, zejména edukačních, instruktážních a propagačních videí, animací, podcastů a dalších multimediálních materiálů, včetně scénáře, produkce, natáčení, postprodukce, grafického zpracování, ozvučení, titulkování a dalších souvisejících služeb.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": null,
-      "deadline": null,
-      "deadlineTimeKnown": false,
-      "value": null,
-      "valueSource": null,
-      "documentsUrl": null,
-      "documents": [],
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "79340000",
-        "92110000",
-        "79341100",
-        "79341200",
-        "79341400",
-        "79342200",
-        "79413000",
-        "79416000",
-        "79822500",
-        "79823000",
-        "79952000"
-      ],
-      "procedureType": "services, services, services, services, services, services",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "status": "inactive",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "verified",
-      "originConfidence": null,
-      "candidateProfileUrls": [],
-      "fingerprint": "884fc572f557f10f9e71",
-      "signature": "0e296e3e6202e9665260dc04c84a2e51d45aee12674b7d2df8a6d0d6662f6edf",
-      "error": "Rámec DNS bez doložené otevřené lhůty. Samostatnou výzvu posuzujeme zvlášť.",
-      "attempts": 0,
-      "firstQueuedAt": "2026-10-27T09:54:11.118Z",
-      "lastAttemptAt": null,
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z",
-      "archivedAt": "2026-12-01T22:52:24.746Z"
-    },
-    {
-      "id": "nen:N006/26/P00000240",
-      "source": "nen",
-      "sourceId": "N006/26/P00000240",
-      "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000240",
-      "title": "PTK Eventy - Zajištění mediálního prostoru a marketingového plnění v rámci významných sportovních a kulturních akcí v roce 2027",
-      "buyer": "Česká centrála cestovního ruchu - CzechTourism",
-      "summary": "Česká centrála cestovního ruchu – CzechTourism, se sídlem Štěpánská 567/15, 120 00 Praha 2, IČO: 49 27 76 00 (dále také jen jako „zadavatel“) zastoupené společností Advien tender s.r.o., se sídlem Bezručova 17a/81, 602 00 Brno, IČO: 29315719, tímto informuje širokou veřejnost, že aktuálně v souladu s ustanovením § 33 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších předpisů (dále jen „ZZVZ“ nebo též „zákon“) provádí předběžnou tržní konzultací (dále jen „PTK“), jejímž předmětem jsou vybrané otázkyv souvislosti s přípravou minitendrů a zajištění efektivního využití zavedeného dynamického nákupního systému na zajištění mediálního prostoru a marketingového plnění v rámci významných sportovních a kulturních akcí.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-11-03T09:45:00.000Z",
-      "deadline": null,
-      "deadlineTimeKnown": false,
-      "value": null,
-      "valueSource": null,
-      "documentsUrl": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-P00000240/zadavaci-dokumentace",
-      "documents": [
-        {
-          "name": "Předběžná tržní konzultace_DNS_eventy_sign.pdf",
-          "type": "Výzva k poskytnutí informací v rámci předběžné tržní konzultace",
-          "url": "https://nen.nipez.cz/file?id=4810200133"
-        },
-        {
-          "name": "REGISTRAČNÍ FORMULÁŘ K PTK.docx",
-          "type": "Výzva k poskytnutí informací v rámci předběžné tržní konzultace",
-          "url": "https://nen.nipez.cz/file?id=4810200107"
-        }
-      ],
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "79340000"
-      ],
-      "procedureType": "Předběžná tržní konzultace",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "status": "inactive",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "verified",
-      "originConfidence": null,
-      "candidateProfileUrls": [],
-      "fingerprint": "50b502344f9c30a0a0b9",
-      "signature": "65f3b1853cdb866659931d104a3b0146dc203a9fb6229c3284a9ce9eb18a1891",
-      "error": "NEN nedokládá otevřenou lhůtu pro podání.",
-      "attempts": 0,
-      "firstQueuedAt": "2026-11-03T12:04:45.535Z",
-      "lastAttemptAt": null,
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z",
-      "archivedAt": "2026-12-01T22:52:24.746Z"
-    },
-    {
-      "id": "ted:774958-2026",
-      "source": "ted",
-      "sourceId": "774958-2026",
-      "url": "https://ted.europa.eu/cs/notice/-/detail/774958-2026",
-      "title": "DNS – Komunikační a marketingové aktivity",
-      "buyer": "Ministerstvo zdravotnictví",
-      "summary": "Předmětem této veřejné zakázky je zavedení dynamického nákupního systému za účelem zajišťování komunikačních a marketingových aktivit podporujících informovanost, vzdělávání a osvětu odborné i laické veřejnosti v oblasti digitalizace zdravotnictví a projektů realizovaných Národním centrem elektronického zdravotnictví (NCEZ). Předmětem plnění dílčích veřejných zakázek zadávaných v rámci DNS bude poskytování služeb odpovídajících jednotlivým kategoriím DNS dle aktuálních potřeb zadavatele. Jednotlivé kategorie DNS představují okruhy komunikačních a marketingových aktivit, jejichž podrobnější vymezení je uvedeno v kapitole 3.2 této zadávací dokumentace. Dílčí veřejné zakázky budou zadávány v rámci jednotlivých kategorií DNS podle aktuálních potřeb zadavatele. Zadavatel může současně zadávat veřejné zakázky ve více kategoriích DNS. Podrobná specifikace předmětu plnění, rozsahu požadovaných služeb, technických podmínek, obchodních podmínek a dalších požadavků bude vždy uvedena ve výzvě k podání nabídek dle § 141 ZZVZ a jejích přílohách. DNS je rozdělen do následujících pěti kategorií: - Kategorie 1 – Produkce audiovizuálního obsahu - Kategorie 2 – Organizace komunikačních a prezentačních akcí - Kategorie 3 – Tvorba informačních, edukačních a propagačních materiálů - Kategorie 4 – Mediální komunikace a marketingové kampaně - Kategorie 5 – Odborné kapacity pro komunikační a marketingové aktivity Kategorie 4 – Mediální komunikace a marketingové kampaně Předmětem kategorie je návrh, příprava, realizace a vyhodnocování komunikačních a marketingových kampaní, včetně komunikačních strategií, mediálního plánování, nákupu mediálního prostoru, správy kampaní, komunikace na sociálních sítích, public relations, media relations, monitoringu médií a vyhodnocování komunikačních aktivit. Kategorie 5 – Odborné kapacity pro komunikační a marketingové aktivity Předmětem kategorie je poskytování odborných kapacit pro zajištění komunikačních a marketingových aktivit zadavatele, zejména v oblasti komunikace a marketingu, tvorby obsahu, grafického a vizuálního zpracování, vzdělávání, e-learningu, médií a dalších souvisejících činností podle aktuálních potřeb zadavatele. Přehled odborných kapacit včetně požadavků na vlastnosti jednotlivých odborných kapacit zadavatel stanoví v příloze č. 2 zadávací dokumentace pro zadávání veřejných zakázek v dynamickém nákupním systému. V této příloze jsou definovány minimální požadavky zadavatele na vlastnosti odborných kapacit a způsob jejich splnění (prokázání) dodavatelem v rámci jednotlivých výzev k podání nabídek v rámci DNS. Zadavatel upozorňuje, že jednotlivé odborné kapacity mohou být požadovány jako jednotlivec nebo tým. Každá fyzická osoba, prostřednictvím které dodavatel prokazuje splnění požadavků na vlastnosti konkrétní odborné kapacity, musí kumulativně splňovat všechny požadavky stanovené pro danou odbornou kapacitu. Kategorie 3 – Tvorba informačních, edukačních a propagačních materiálů Předmětem kategorie je návrh, grafické zpracování, výroba a distribuce informačních, edukačních a propagačních materiálů v tištěné i elektronické podobě, zejména letáků, brožur, plakátů, infografik, prezentací, uživatelských návodů, instruktážních materiálů, metodických podkladů a dalších komunikačních výstupů. Kategorie 2 – Organizace komunikačních a prezentačních akcí Předmětem kategorie je příprava, organizační, produkční a technické zajištění konferencí, seminářů, workshopů, kulatých stolů, webinářů, tiskových konferencí, prezentačních akcí, infostánků a dalších obdobných akcí. Kategorie 1 – Produkce audiovizuálního obsahu Předmětem kategorie je tvorba audiovizuálních výstupů, zejména edukačních, instruktážních a propagačních videí, animací, podcastů a dalších multimediálních materiálů, včetně scénáře, produkce, natáčení, postprodukce, grafického zpracování, ozvučení, titulkování a dalších souvisejících služeb.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": null,
-      "deadline": null,
-      "deadlineTimeKnown": false,
-      "value": {
-        "amount": 40000000,
-        "currency": "CZK"
-      },
-      "valueSource": null,
-      "documentsUrl": null,
-      "documents": [],
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "79340000",
-        "92110000",
-        "79341100",
-        "79341200",
-        "79341400",
-        "79342200",
-        "79413000",
-        "79416000",
-        "79822500",
-        "79823000",
-        "79952000"
-      ],
-      "procedureType": "services, services, services, services, services, services",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "status": "inactive",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "verified",
-      "originConfidence": null,
-      "candidateProfileUrls": [],
-      "fingerprint": "884fc572f557f10f9e71",
-      "signature": "0e296e3e6202e9665260dc04c84a2e51d45aee12674b7d2df8a6d0d6662f6edf",
-      "error": "Rámec DNS bez doložené otevřené lhůty. Samostatnou výzvu posuzujeme zvlášť.",
-      "attempts": 0,
-      "firstQueuedAt": "2026-11-06T12:15:04.866Z",
-      "lastAttemptAt": null,
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z",
-      "archivedAt": "2026-12-01T22:52:24.746Z"
-    },
-    {
-      "id": "mediaguru:https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
-      "source": "mediaguru",
-      "sourceId": "https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
-      "url": "https://www.mediaguru.cz/pivovary-zubr-hledaji-pr-agenturu-pro-cesky-a-slovensky-trh",
-      "title": "Pivovary Zubr hledají PR agenturu pro český a slovenský trh",
-      "buyer": "Komerční zadavatel",
-      "summary": "Pivovary Zubr vyhlásily tendr na PR agenturu, která bude zajišťovat komunikaci značek Zubr, Holba a Litovel v Česku a na Slovensku. Výběrové řízení má dvě kola, přihlášky mohou agentury podávat do 13. listopadu. Výsledek chce společnost oznámit 17. prosince 2026.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-11-06T13:05:00.000Z",
-      "deadline": null,
-      "deadlineTimeKnown": false,
-      "value": null,
-      "valueSource": null,
-      "documentsUrl": null,
-      "documents": [],
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [],
-      "procedureType": "Komerční výběrové řízení — mediální signál",
-      "opportunityType": "market-signal",
-      "firstSeenAt": "2026-12-01T22:52:24.746Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "status": "expired",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "media-report",
-      "originConfidence": null,
-      "candidateProfileUrls": [],
-      "fingerprint": "60494647f08012b9aa3b",
-      "signature": "7c1dcfb11148e0e1f429d936d2330b24e77f83553db664aa6ebb04a5787f4512",
-      "error": "Bez doložené lhůty a mimo období pro nové příležitosti.",
-      "attempts": 0,
-      "firstQueuedAt": "2026-11-07T11:11:24.717Z",
-      "lastAttemptAt": null,
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z",
-      "archivedAt": "2026-12-01T22:52:24.746Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600298143",
@@ -532,7 +313,7 @@
       "firstQueuedAt": "2026-11-10T12:48:31.920Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00036742",
@@ -580,7 +361,7 @@
       "firstQueuedAt": "2026-11-19T13:33:00.018Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00037809",
@@ -669,7 +450,7 @@
       "firstQueuedAt": "2026-11-23T14:57:51.375Z",
       "lastAttemptAt": "2026-12-17T11:05:44.728Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00038439",
@@ -719,7 +500,7 @@
       "firstQueuedAt": "2026-11-24T14:59:57.100Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600301861",
@@ -762,7 +543,7 @@
       "firstQueuedAt": "2026-11-25T14:38:40.534Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00038638",
@@ -838,7 +619,7 @@
       "firstQueuedAt": "2026-11-26T14:02:01.324Z",
       "lastAttemptAt": "2026-12-03T20:39:10.895Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600302572",
@@ -883,66 +664,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
-    },
-    {
-      "id": "ted:813301-2026",
-      "source": "ted",
-      "sourceId": "813301-2026",
-      "url": "https://ted.europa.eu/cs/notice/-/detail/813301-2026",
-      "title": "Dynamický nákupní systém – Nákup mediálního prostoru",
-      "buyer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
-      "summary": "Nákup mediálního prostoru a vysílacího času (dále jen „mediální prostor“) pro komunikační aktivity a kampaně Zadavatele, zejména kampaně na podporu prevence a zdravého životního stylu, informování o službách a programech Zadavatele, pozvánky na preventivní a další akce Zadavatele a komunikaci ke stávajícím klientům Zadavatele i k ostatní populaci. Předmětem plnění je spolupráce s dodavateli (zejména mediálními agenturami a provozovateli médií a reklamních nosičů), kteří na základě strategického mediálního plánu Zadavatele, případně i taktického mediálního plánu Zadavatele, zpracují nákupní mediální plán, rezervují a nakoupí pro Zadavatele mediální prostor, zajistí nasazení reklamy (inzerce) v offline i online médiích, průběžně kampaň optimalizují a ověřitelným způsobem doloží dosažené výsledky. Reklamní spoty, sponzoring a další formáty v celoplošném i regionálním televizním vysílání, včetně reklamy v aplikacích a na připojených televizích (HbbTV, CTV) a ve videotékách (VOD) provozovatelů televizního vysílání. Nákup mediálního prostoru pro ucelenou kampaň nebo komunikační aktivitu ve dvou nebo více mediatypech podle kategorií B až G na základě Strategického mediálního plánu Zadavatele, včetně koordinace nákupu a nasazení napříč mediatypy a společného vyhodnocení kampaně. Kategorie je určena zejména pro hlavní kampaně Zadavatele. Nákup reklamního prostoru na internetu, zejména na sociálních sítích (např. Facebook, Instagram, YouTube, TikTok, LinkedIn), ve vyhledávačích a obsahových sítích, ve zpravodajských a jiných online médiích (včetně nativní reklamy a komerčních článků), online videoreklama, programatický nákup, bannerová, výkonová a mobilní reklama a reklama v aplikacích. Plošná a jiná inzerce v periodickém i neperiodickém tisku, zejména v celostátních a regionálních denících, týdenících, časopisech (včetně odborných a resortních periodik), suplementech a denících zdarma, včetně vkládané inzerce, speciálních formátů a komerčních článků a včetně inzerce v elektronických vydáních nabízené společně s tištěným vydáním. Reklamní spoty, sponzoring a další formáty v celoplošném i regionálním rozhlasovém vysílání a v digitálním audiu (např. internetová rádia, hudební streamovací služby, podcasty). Outdoorová i indoorová reklama na pevných i mobilních nosičích, zejména billboardy, bigboardy, CLV, plakátovací plochy, reklama v prostředcích a prostorách veřejné dopravy, na nádražích a letištích a v obchodních centrech, digitální venkovní reklama (DOOH) a ambientní formáty. Nákup mediálního prostoru v mediatypech a formátech, které nelze podřadit pod kategorie B až F, zejména kinoreklama, reklama v herním prostředí, reklama v čekárnách a prostorách poskytovatelů zdravotních služeb, retail media, jakož i v nových mediatypech a formátech, které se na trhu objeví v průběhu trvání DNS.",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "deadline": null,
-      "deadlineTimeKnown": false,
-      "value": {
-        "amount": 40910000,
-        "currency": "CZK"
-      },
-      "valueSource": null,
-      "documentsUrl": null,
-      "documents": [
-        {
-          "name": "Zadávací oznámení TED.pdf",
-          "type": "",
-          "url": "https://ted.europa.eu/cs/notice/813301-2026/pdf"
-        }
-      ],
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "79341000",
-        "79341400",
-        "92220000",
-        "79341200",
-        "92210000"
-      ],
-      "procedureType": "services, services, services, services, services, services, services, services",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-11-27T14:00:38.286Z",
-      "lastSeenAt": "2026-12-01T22:52:24.746Z",
-      "status": "inactive",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "verified",
-      "originConfidence": 0,
-      "candidateProfileUrls": [
-        "https://nen.nipez.cz/profily-zadavatelu-platne/detail-profilu/zpmvcr_profil"
-      ],
-      "fingerprint": "0a7ec4b57f8437e0c658",
-      "signature": "c172b1f54f81000371577134526288b077bfdd774a750b1b650b28c8f5171aa3",
-      "error": "Rámec DNS bez doložené otevřené lhůty. Samostatnou výzvu posuzujeme zvlášť.",
-      "attempts": 1,
-      "firstQueuedAt": "2026-11-27T14:00:38.286Z",
-      "lastAttemptAt": "2026-12-02T22:41:09.378Z",
-      "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z",
-      "archivedAt": "2026-12-01T22:52:24.746Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00038139",
@@ -1025,9 +747,9 @@
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-31T12:30:34.192Z",
-      "lastSeenAt": "2026-12-31T12:30:34.192Z",
-      "status": "retry",
+      "firstSeenAt": "2027-01-01T12:58:14.068Z",
+      "lastSeenAt": "2027-01-01T12:58:14.068Z",
+      "status": "reviewed",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
@@ -1035,13 +757,13 @@
       "candidateProfileUrls": [],
       "fingerprint": "02912075eef4d6738437",
       "signature": "4bd2c39529b30e2907f90c6a68b3314b4ca1000be2cc2c25c916c9f43f2c2e30",
-      "error": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038139/zadavaci-dokumentace: HTTP 503",
+      "error": null,
       "attempts": 2,
       "archivedAt": null,
       "firstQueuedAt": "2026-12-02T22:41:09.378Z",
       "lastAttemptAt": "2026-12-31T12:30:34.192Z",
-      "nextAttemptAt": "2026-12-31T16:30:34.192Z",
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "nextAttemptAt": null,
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "ted:840616-2026",
@@ -1103,7 +825,7 @@
       "firstQueuedAt": "2026-12-03T04:00:38.112Z",
       "lastAttemptAt": "2026-12-11T21:05:28.236Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00039332",
@@ -1166,8 +888,8 @@
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-31T12:30:34.192Z",
-      "lastSeenAt": "2026-12-31T12:30:34.192Z",
+      "firstSeenAt": "2027-01-01T12:58:14.068Z",
+      "lastSeenAt": "2027-01-01T12:58:14.068Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -1182,7 +904,7 @@
       "firstQueuedAt": "2026-12-03T20:39:10.895Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "ted:768375-2026",
@@ -1241,7 +963,7 @@
       "firstQueuedAt": "2026-12-05T13:30:31.781Z",
       "lastAttemptAt": "2026-12-05T13:30:31.781Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600304645",
@@ -1284,7 +1006,7 @@
       "firstQueuedAt": "2026-12-07T15:46:19.318Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600305043",
@@ -1329,7 +1051,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00039897",
@@ -1408,7 +1130,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600304843",
@@ -1453,7 +1175,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00040051",
@@ -1512,7 +1234,7 @@
       "firstQueuedAt": "2026-12-09T18:03:45.408Z",
       "lastAttemptAt": "2026-12-28T13:26:49.620Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00039019",
@@ -1560,8 +1282,8 @@
       ],
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2026-12-31T12:30:34.192Z",
-      "lastSeenAt": "2026-12-31T12:30:34.192Z",
+      "firstSeenAt": "2027-01-01T12:58:14.068Z",
+      "lastSeenAt": "2027-01-01T12:58:14.068Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -1576,7 +1298,7 @@
       "firstQueuedAt": "2026-12-14T21:13:15.416Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "ted:864731-2026",
@@ -1631,7 +1353,7 @@
       "firstQueuedAt": "2026-12-14T21:13:15.416Z",
       "lastAttemptAt": "2026-12-14T21:13:15.416Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600306471",
@@ -1676,7 +1398,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600306342",
@@ -1721,7 +1443,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "mediaguru:https://www.mediaguru.cz/unilever-chysta-v-roce-2027-globalni-tendr-na-medialni-agentury",
@@ -1764,7 +1486,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307231",
@@ -1820,7 +1542,7 @@
       "firstQueuedAt": "2026-12-18T10:39:38.196Z",
       "lastAttemptAt": "2026-12-19T10:10:47.341Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "ted:880459-2026",
@@ -1877,7 +1599,7 @@
       "firstQueuedAt": "2026-12-18T10:39:38.196Z",
       "lastAttemptAt": "2026-12-18T10:39:38.196Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307530",
@@ -1920,7 +1642,7 @@
       "firstQueuedAt": "2026-12-21T12:01:35.341Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307787",
@@ -1963,7 +1685,7 @@
       "firstQueuedAt": "2026-12-22T11:50:15.497Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "ted:893679-2026",
@@ -2023,7 +1745,7 @@
       "firstQueuedAt": "2026-12-22T11:50:15.497Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00041121",
@@ -2107,7 +1829,7 @@
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
       "lastAttemptAt": "2026-12-24T11:43:50.984Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "nen:N006/26/V00038069",
@@ -2189,7 +1911,9 @@
         "found": 10,
         "truncated": 0
       },
-      "reviewWarnings": [],
+      "reviewWarnings": [
+        "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069/zadavaci-dokumentace: HTTP 503"
+      ],
       "cpv": [
         "79341000"
       ],
@@ -2197,7 +1921,7 @@
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-22T11:50:15.497Z",
       "lastSeenAt": "2026-12-23T11:39:53.435Z",
-      "status": "retry",
+      "status": "reviewed",
       "discoverySource": "poptavej",
       "discoveryUrl": "https://www.poptavej.cz/verejna-zakazka/VZ528886/ramcova-dohoda-strategie-a-planovani",
       "originStatus": "resolved",
@@ -2205,13 +1929,13 @@
       "candidateProfileUrls": [],
       "fingerprint": "8a7184598f18ed9b3a55",
       "signature": "777e5ffdb783066fceef807306654cef15428424c220bd0d116215e8e17716a2",
-      "error": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069/zadavaci-dokumentace: HTTP 503",
+      "error": null,
       "attempts": 2,
       "archivedAt": null,
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
       "lastAttemptAt": "2026-12-31T12:30:34.192Z",
-      "nextAttemptAt": "2026-12-31T16:30:34.192Z",
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "nextAttemptAt": null,
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     },
     {
       "id": "ted:896544-2026",
@@ -2251,7 +1975,7 @@
       "opportunityType": "public-tender",
       "firstSeenAt": "2026-12-31T12:30:34.192Z",
       "lastSeenAt": "2026-12-31T12:30:34.192Z",
-      "status": "needs-review",
+      "status": "inactive",
       "discoverySource": null,
       "discoveryUrl": null,
       "originStatus": "verified",
@@ -2261,13 +1985,13 @@
       ],
       "fingerprint": "30167c2ebc19a1903b7d",
       "signature": "8fc694cc95727afbbf925d7c5f136a403df50b644330af6f9660a5a8a73bc0d1",
-      "error": "Zadávací oznámení TED.pdf: Nepodporovaný formát přílohy.",
+      "error": "Zdroj zakázku v aktuálním sběru nepotvrdil.",
       "attempts": 1,
-      "archivedAt": null,
+      "archivedAt": "2026-12-31T12:30:34.192Z",
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
       "lastAttemptAt": "2026-12-23T11:39:53.435Z",
       "nextAttemptAt": null,
-      "updatedAt": "2026-12-31T12:30:34.192Z"
+      "updatedAt": "2027-01-01T12:58:14.068Z"
     }
   ]
 }
