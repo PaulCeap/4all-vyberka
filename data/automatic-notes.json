@@ -1,29 +1,4 @@
 {
-  "official-profile:P26V00000072": {
-    "reviewedAt": "2026-12-02T22:41:09.378Z",
-    "documentSnapshot": [
-      "https://www.e-zakazky.cz/stazenisouboru/a9cd3950-7ce6-41a0-bfb3-05096e1ba5c9",
-      "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c",
-      "https://www.e-zakazky.cz/stazenisouboru/e6fa8036-ba19-488a-b9e5-0e28aaf5e874"
-    ],
-    "method": "automatic-extraction",
-    "reviewVersion": "2026-12-02-1",
-    "summary": "Předmětem plnění této veřejné zakázky je poskytování služeb souvisejících s realizací marketingové strategie objednatele, zejména nákup a administrace reklamy, tvorba mediálních plánů, tisk reklamních a propagačních materiálů, zajištění cen do soutěží, realizace kampaňových průzkumů a poskytování kreativních, produkčních a dalších souvisejících marketingových služeb.",
-    "facts": [
-      {
-        "text": "Předmětem plnění této veřejné zakázky je poskytování služeb souvisejících s realizací marketingové strategie objednatele, zejména nákup a administrace reklamy, tvorba mediálních plánů, tisk reklamních a propagačních materiálů, zajištění cen do soutěží, realizace kampaňových průzkumů a poskytování kreativních, produkčních a dalších souvisejících marketingových služeb.",
-        "url": "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c",
-        "kind": "scope"
-      },
-      {
-        "text": "Kč bez DPH v rámci jedné objednávky a současně souhrnná hodnota plnění požadovaného v rámci postupu bez obnovení soutěže nesmí přesáhnout 2 mil.",
-        "url": "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c",
-        "kind": "price"
-      }
-    ],
-    "complete": true,
-    "warnings": []
-  },
   "nen:N006/26/V00021404": {
     "reviewedAt": "2026-12-03T20:39:10.895Z",
     "documentSnapshot": [

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T12:58:14.068Z",
+  "updatedAt": "2027-01-02T11:38:14.232Z",
   "counts": {
     "pending": 0,
     "retry": 0,
     "needs-review": 10,
     "reviewed": 2,
-    "expired": 14,
+    "expired": 13,
     "inactive": 5
   },
   "reviewedCount": 0,
@@ -14,161 +14,6 @@
   "failedCount": 5,
   "sourceErrors": [],
   "tenders": [
-    {
-      "id": "official-profile:P26V00000072",
-      "source": "official-profile",
-      "sourceId": "P26V00000072",
-      "url": "https://www.e-zakazky.cz/profil-zadavatele/01d47fe3-916b-4869-bc75-c097dc0eefe1/zakazka/P26V00000072",
-      "title": "Zajištění realizace marketingové strategie pro rok 2027",
-      "buyer": "Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví",
-      "summary": "",
-      "country": "CZ",
-      "region": "Česko",
-      "publishedAt": "2026-09-29T10:00:00.000Z",
-      "deadline": "2026-12-03T09:00:00.000Z",
-      "deadlineTimeKnown": true,
-      "value": null,
-      "valueSource": null,
-      "documentsUrl": "https://www.e-zakazky.cz/profil-zadavatele/01d47fe3-916b-4869-bc75-c097dc0eefe1/zakazka/P26V00000072",
-      "documents": [
-        {
-          "name": "sifrovaninabidek_publickey.txt",
-          "type": "Veřejný klíč pro šifrování nabídek",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/9277893e-6892-4c8d-ab37-8c83c83ec35e"
-        },
-        {
-          "name": "00_Zadavaci_dokumentace.pdf",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/e643955b-a247-43d0-8e5c-6a381f39630c"
-        },
-        {
-          "name": "01_Krycí list nabídky.docx",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/63a7d75b-f3ae-47a3-8072-209526ec4a06"
-        },
-        {
-          "name": "02_Soupis plnění.xlsx",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/ab3f0d32-7f46-46f4-bf73-0151aed0292f"
-        },
-        {
-          "name": "03_Závazný vzor rámcove dohody.pdf",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/9b51f6d7-c775-4fdc-b012-721a267afa81"
-        },
-        {
-          "name": "03a_Vzor dílčí smlouvy.pdf",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/f8934113-0402-4ba3-b52c-d4b074ba0378"
-        },
-        {
-          "name": "04_Požadavky na prokázání kvalifikace.docx",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/0fbe2a09-ffc3-4d88-ae37-3bbfed798836"
-        },
-        {
-          "name": "05_Seznam poddodavatelů.docx",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/665cc605-ee67-4aa0-aad9-3ced2c9f55f6"
-        },
-        {
-          "name": "06_ČP o neexistenci dopadu mezinárodních sankcí.docx",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/59b975c1-80f1-4bde-b866-df84fee9e6d0"
-        },
-        {
-          "name": "07_ČP o neexistenci střetu zájmů.docx",
-          "type": "Zadávací dokumentace (podle § 53 odstavce 3, § 96 odstavce 1 a § 164 odstavce 2 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/3a70f275-7590-490e-a788-05e4b9b39014"
-        },
-        {
-          "name": "Vysvětlení zadávací dokumentace č. 1-3.pdf",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/a9cd3950-7ce6-41a0-bfb3-05096e1ba5c9"
-        },
-        {
-          "name": "02_Soupis plnění_oprava.xlsx",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/30779b49-090d-45b1-91f8-8df7355feb5d"
-        },
-        {
-          "name": "Vysvětlení zadávací dokumentace č. 4-6.pdf",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/e6fa8036-ba19-488a-b9e5-0e28aaf5e874"
-        },
-        {
-          "name": "02_Soupis plnění_oprava 2.xlsx",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/ca34957f-9e52-40fd-9770-b5eef539a58c"
-        },
-        {
-          "name": "03_Závazný vzor rámcove dohody_oprava.pdf",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/e4e51efe-2b71-4001-bcd2-4117bde5851b"
-        },
-        {
-          "name": "Vysvětlení zadávací dokumentace č. 7-13.pdf",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/b6582871-e71d-46f8-a1aa-9d1c6323d60f"
-        },
-        {
-          "name": "02_Soupis plnění_oprava 3.xlsx",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/4a4c8809-35d3-4f1e-83c8-44af146579ef"
-        },
-        {
-          "name": "03_Závazný vzor rámcove dohody_oprava 2.pdf",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/ecd6a9f9-b61c-4511-8405-23a9638af669"
-        },
-        {
-          "name": "Vysvětlení zadávací dokumentace č. 14-17.pdf",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/25fccf76-a450-488e-8cdb-97218a794712"
-        },
-        {
-          "name": "02_Soupis plnění_oprava 4.xlsx",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/832e87d6-6666-4325-a482-50a89975d62d"
-        },
-        {
-          "name": "Vysvětlení zadávací dokumentace č. 18-20.pdf",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/4896b9ce-c106-4b96-9a43-87748e927c34"
-        },
-        {
-          "name": "Vysvětlení zadávací dokumentace č. 21.pdf",
-          "type": "Vysvětlení zadávací dokumentace (podle § 98 zákona)",
-          "url": "https://www.e-zakazky.cz/stazenisouboru/8f5ed2ee-7339-4fed-b07c-97ce8bd03093"
-        }
-      ],
-      "verifiedFacts": [],
-      "factsReviewedAt": null,
-      "reviewComplete": true,
-      "reviewWarnings": [],
-      "cpv": [
-        "79340000"
-      ],
-      "procedureType": "Otevřené řízení",
-      "opportunityType": "public-tender",
-      "firstSeenAt": "2026-09-28T11:02:59.792Z",
-      "lastSeenAt": "2026-10-17T22:29:26.802Z",
-      "status": "expired",
-      "discoverySource": null,
-      "discoveryUrl": null,
-      "originStatus": "verified",
-      "originConfidence": 0,
-      "candidateProfileUrls": [],
-      "fingerprint": "f08c89c0a081eed6226d",
-      "signature": "fb9876a06bf394e041ae8eb4bc4c5c325fef3f726a31441c91a5bd3539fc0aa6",
-      "error": "Lhůta již uplynula.",
-      "attempts": 0,
-      "firstQueuedAt": "2026-10-24T09:34:04.116Z",
-      "lastAttemptAt": null,
-      "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z",
-      "archivedAt": "2026-12-03T09:00:00.000Z"
-    },
     {
       "id": "nen:N006/26/V00021404",
       "source": "nen",
@@ -268,7 +113,7 @@
       "firstQueuedAt": "2026-10-24T09:34:04.116Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600298143",
@@ -313,7 +158,7 @@
       "firstQueuedAt": "2026-11-10T12:48:31.920Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00036742",
@@ -361,7 +206,7 @@
       "firstQueuedAt": "2026-11-19T13:33:00.018Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00037809",
@@ -450,7 +295,7 @@
       "firstQueuedAt": "2026-11-23T14:57:51.375Z",
       "lastAttemptAt": "2026-12-17T11:05:44.728Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00038439",
@@ -500,7 +345,7 @@
       "firstQueuedAt": "2026-11-24T14:59:57.100Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600301861",
@@ -543,7 +388,7 @@
       "firstQueuedAt": "2026-11-25T14:38:40.534Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00038638",
@@ -619,7 +464,7 @@
       "firstQueuedAt": "2026-11-26T14:02:01.324Z",
       "lastAttemptAt": "2026-12-03T20:39:10.895Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600302572",
@@ -664,7 +509,7 @@
       "firstQueuedAt": "2026-11-27T14:00:38.286Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00038139",
@@ -747,8 +592,8 @@
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2027-01-01T12:58:14.068Z",
-      "lastSeenAt": "2027-01-01T12:58:14.068Z",
+      "firstSeenAt": "2027-01-02T11:38:14.232Z",
+      "lastSeenAt": "2027-01-02T11:38:14.232Z",
       "status": "reviewed",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -763,7 +608,7 @@
       "firstQueuedAt": "2026-12-02T22:41:09.378Z",
       "lastAttemptAt": "2026-12-31T12:30:34.192Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "ted:840616-2026",
@@ -825,7 +670,7 @@
       "firstQueuedAt": "2026-12-03T04:00:38.112Z",
       "lastAttemptAt": "2026-12-11T21:05:28.236Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00039332",
@@ -888,8 +733,8 @@
       ],
       "procedureType": "Sluzby / Otevřené řízení",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2027-01-01T12:58:14.068Z",
-      "lastSeenAt": "2027-01-01T12:58:14.068Z",
+      "firstSeenAt": "2027-01-02T11:38:14.232Z",
+      "lastSeenAt": "2027-01-02T11:38:14.232Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -904,7 +749,7 @@
       "firstQueuedAt": "2026-12-03T20:39:10.895Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "ted:768375-2026",
@@ -963,7 +808,7 @@
       "firstQueuedAt": "2026-12-05T13:30:31.781Z",
       "lastAttemptAt": "2026-12-05T13:30:31.781Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600304645",
@@ -1006,7 +851,7 @@
       "firstQueuedAt": "2026-12-07T15:46:19.318Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600305043",
@@ -1051,7 +896,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00039897",
@@ -1130,7 +975,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600304843",
@@ -1175,7 +1020,7 @@
       "firstQueuedAt": "2026-12-08T15:42:11.459Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00040051",
@@ -1234,7 +1079,7 @@
       "firstQueuedAt": "2026-12-09T18:03:45.408Z",
       "lastAttemptAt": "2026-12-28T13:26:49.620Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00039019",
@@ -1282,8 +1127,8 @@
       ],
       "procedureType": "Sluzby / Jednací řízení s uveřejněním",
       "opportunityType": "public-tender",
-      "firstSeenAt": "2027-01-01T12:58:14.068Z",
-      "lastSeenAt": "2027-01-01T12:58:14.068Z",
+      "firstSeenAt": "2027-01-02T11:38:14.232Z",
+      "lastSeenAt": "2027-01-02T11:38:14.232Z",
       "status": "needs-review",
       "discoverySource": null,
       "discoveryUrl": null,
@@ -1298,7 +1143,7 @@
       "firstQueuedAt": "2026-12-14T21:13:15.416Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "ted:864731-2026",
@@ -1353,7 +1198,7 @@
       "firstQueuedAt": "2026-12-14T21:13:15.416Z",
       "lastAttemptAt": "2026-12-14T21:13:15.416Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600306471",
@@ -1398,7 +1243,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600306342",
@@ -1443,7 +1288,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "mediaguru:https://www.mediaguru.cz/unilever-chysta-v-roce-2027-globalni-tendr-na-medialni-agentury",
@@ -1486,7 +1331,7 @@
       "firstQueuedAt": "2026-12-16T00:33:22.255Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307231",
@@ -1542,7 +1387,7 @@
       "firstQueuedAt": "2026-12-18T10:39:38.196Z",
       "lastAttemptAt": "2026-12-19T10:10:47.341Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "ted:880459-2026",
@@ -1599,7 +1444,7 @@
       "firstQueuedAt": "2026-12-18T10:39:38.196Z",
       "lastAttemptAt": "2026-12-18T10:39:38.196Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307530",
@@ -1642,7 +1487,7 @@
       "firstQueuedAt": "2026-12-21T12:01:35.341Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "zakazky-gov:RVZ2600307787",
@@ -1685,7 +1530,7 @@
       "firstQueuedAt": "2026-12-22T11:50:15.497Z",
       "lastAttemptAt": null,
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "ted:893679-2026",
@@ -1745,7 +1590,7 @@
       "firstQueuedAt": "2026-12-22T11:50:15.497Z",
       "lastAttemptAt": "2026-12-22T11:50:15.497Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00041121",
@@ -1829,7 +1674,7 @@
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
       "lastAttemptAt": "2026-12-24T11:43:50.984Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "nen:N006/26/V00038069",
@@ -1911,9 +1756,7 @@
         "found": 10,
         "truncated": 0
       },
-      "reviewWarnings": [
-        "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038069/zadavaci-dokumentace: HTTP 503"
-      ],
+      "reviewWarnings": [],
       "cpv": [
         "79341000"
       ],
@@ -1935,7 +1778,7 @@
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
       "lastAttemptAt": "2026-12-31T12:30:34.192Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     },
     {
       "id": "ted:896544-2026",
@@ -1991,7 +1834,7 @@
       "firstQueuedAt": "2026-12-23T11:39:53.435Z",
       "lastAttemptAt": "2026-12-23T11:39:53.435Z",
       "nextAttemptAt": null,
-      "updatedAt": "2027-01-01T12:58:14.068Z"
+      "updatedAt": "2027-01-02T11:38:14.232Z"
     }
   ]
 }
